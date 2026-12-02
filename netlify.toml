@@ -2,8 +2,10 @@
 [build]
   command = ""
   publish = "public"
-  # Skip a Netlify build (and its credits) when a push changes nothing that is published
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- public/ netlify.toml"
+  # Skip a Netlify build (and its credits) when a push changes nothing that is published.
+  # When Netlify's build cache has expired (a few weeks without a deploy) it sets
+  # CACHED_COMMIT_REF to the new commit itself, so the diff looks empty. Always build then.
+  ignore = "[ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- public/ netlify.toml"
 
 # Long cache for assets that never change name
 [[headers]]
