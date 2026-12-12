@@ -1168,6 +1168,17 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
 .np-h, .pr-group, #aboutpage > .railed > .lab { padding-top: 0; }
 .pr-group { margin-top: 24px; }
 .page-end { padding-top: 0; }
+
+/* Press kit: biography and photos to download */
+#presskit .ob-note { font-size: var(--fs-body); }
+.kit-links { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 18px 0 24px; }
+.kit-links a { font-weight: 600; padding: 4px 0 3px; border-bottom: 1px solid currentColor; transition: color var(--fast) var(--ease), border-color var(--fast) var(--ease); }
+.kit-links a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.kit-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 639px) { .kit-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.kit-ph { display: block; }
+.kit-ph img { display: block; width: 100%; height: auto; transition: opacity var(--fast) var(--ease); }
+.kit-ph:hover img { opacity: 0.85; }
 </style>
 
 <header class="bar">
@@ -1403,7 +1414,9 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
   </div>
   <div class="railed" id="presskit">
     <span class="label lab rise">Biography and photos</span>
-    <p class="ob-note rise">For the official biography and high-resolution photos, please <a href="#contact" class="kit-ask">get in touch</a>.</p>
+    <p class="ob-note rise">For concert programs and press. Please credit the photos to Todd Rosenberg Photography.</p>
+    <div class="kit-links rise"><a href="files/Oliver-Herbert-Biography.pdf" download>Biography (PDF)</a><a href="files/Oliver-Herbert-Press-Photos.zip" download>All photos (ZIP, 12 MB)</a></div>
+    <div class="kit-grid rise"><a class="kit-ph" href="files/photos/Oliver-Herbert-Todd-Rosenberg-040.jpg" download><img src="img/press-040.jpg" alt="Oliver Herbert, press photo 1" loading="lazy"></a><a class="kit-ph" href="files/photos/Oliver-Herbert-Todd-Rosenberg-113.jpg" download><img src="img/press-113.jpg" alt="Oliver Herbert, press photo 2" loading="lazy"></a><a class="kit-ph" href="files/photos/Oliver-Herbert-Todd-Rosenberg-119.jpg" download><img src="img/press-119.jpg" alt="Oliver Herbert, press photo 3" loading="lazy"></a><a class="kit-ph" href="files/photos/Oliver-Herbert-Todd-Rosenberg-190.jpg" download><img src="img/press-190.jpg" alt="Oliver Herbert, press photo 4" loading="lazy"></a></div>
   </div>
 <div class="page-end rise"><button class="pe-home" type="button"><svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M7 1 L2 6 L7 11 M2 6 H16" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg><span>Home</span></button><button class="loop-next pe-next" type="button" id="ab-next"><span class="label muted">Next</span><span class="nx"><b>Concerts</b><svg width="28" height="16" viewBox="0 0 28 16" aria-hidden="true"><path d="M19 1 L26 8 L19 15 M26 8 H1" stroke="currentColor" stroke-width="1.6" fill="none"></path></svg></span></button></div>
 </article>
