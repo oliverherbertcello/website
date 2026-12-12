@@ -1193,6 +1193,10 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
 @media (min-width: 900px) {
   .hero-img img { width: 100% !important; min-width: 100% !important; height: 100%; object-fit: cover; object-position: 50% 38%; -webkit-mask-image: none !important; mask-image: none !important; }
 }
+
+/* Rail labels (Contact and elsewhere): set in the serif like the bio section names, not small grey sans */
+.railed > .lab, .ab-pair .lab { font-family: var(--serif); font-size: 21px; font-weight: 400; letter-spacing: -0.005em; line-height: 1.15; text-transform: none; color: inherit; }
+@media (max-width: 899px) { .railed > .lab { font-size: 22px; margin-bottom: 10px; display: block; } }
 </style>
 
 <header class="bar">
