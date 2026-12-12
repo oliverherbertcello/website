@@ -1078,7 +1078,7 @@ button.p-listen { background: none; border-left: 0; border-right: 0; border-bott
 /* ---- Hand-set details ---- */
 /* Bio section names: set in the serif, as marginal headings. On desktop they hang in the margin, set flush right against the text, on the first line. */
 #aboutpage .bb-lab { font-family: var(--serif); font-size: 21px; font-weight: 400; letter-spacing: -0.005em; line-height: 1.15; text-transform: none; }
-@media (min-width: 900px) { #aboutpage .bb-lab { margin-top: 0.08em; text-align: right; } }
+@media (min-width: 900px) { #aboutpage .bb-lab { margin-top: 0.08em; text-align: left; } }
 @media (max-width: 899px) { #aboutpage .bb-lab { font-size: 24px; margin-bottom: 18px; } }
 /* Names in the bio: people, orchestras and festivals only */
 #aboutpage .bb-text .nm { font-weight: 560; }
@@ -1133,6 +1133,8 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
 #contact .social, .pro-social { margin-left: 0 !important; }
 #contact .btn, form .btn { width: fit-content !important; align-self: flex-start; }
 .menu-social { margin: 0 !important; }
+/* A paragraph that starts beside a photo stays in its column instead of running a stray line under the photo */
+@media (min-width: 640px) { #aboutpage .bb-text > p { display: flow-root; } }
 </style>
 
 <header class="bar">
