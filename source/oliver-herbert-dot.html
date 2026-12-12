@@ -1158,6 +1158,16 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
 .js .name.go span { animation: none; }
 .js .name.go { animation: hn-fade 1100ms var(--ease) 300ms both; }
 .cy-home svg { display: none; }
+
+/* ---- Fewer lines: space separates sections; lines stay only inside lists ---- */
+.bb, .np-h, .pr-group, #aboutpage > .railed > .lab, .page-end, .p-prog, .p-aside, .np-q { border-top: 0 !important; }
+.np-q { border-bottom: 0 !important; }
+.bb.ln::before, .page-end.ln::before { display: none; }
+@media (min-width: 900px) { .bb { padding-top: 56px !important; } }
+.bb { padding-top: 44px; }
+.np-h, .pr-group, #aboutpage > .railed > .lab { padding-top: 0; }
+.pr-group { margin-top: 24px; }
+.page-end { padding-top: 0; }
 </style>
 
 <header class="bar">
