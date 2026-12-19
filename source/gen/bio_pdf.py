@@ -24,10 +24,16 @@ SIZES = [9.75, 9.5, 9.25, 9.0]  # 9.75 pt (13 px) is the original; smaller only 
 _fonts = False
 
 
+# Left side bearings of Schibsted Grotesk 500 capitals, as a share of the em (from SchibstedGrotesk-Medium.ttf)
+LSB_HEAD = {"A": 0.008, "B": 0.077, "C": 0.041, "D": 0.077, "E": 0.077, "F": 0.077, "G": 0.042, "H": 0.077, "I": 0.04, "J": 0.023, "K": 0.077, "L": 0.077, "M": 0.058, "N": 0.077, "O": 0.042, "P": 0.077, "Q": 0.042, "R": 0.077, "S": 0.029, "T": 0.024, "U": 0.065, "V": 0.021, "W": 0.027, "X": 0.021, "Y": 0.019, "Z": 0.028}
+def lsb(text, size):
+    """How far the first letter's ink sits right of its origin, in points."""
+    return LSB_HEAD.get(text[:1].upper(), 0) * size
+
 def fonts():
     global _fonts
     if _fonts: return
-    for name, f in [('OH-Serif', 'DMSerifDisplay-Regular'), ('OH-Sans', 'SchibstedGrotesk-Regular'), ('OH-Sans-It', 'SchibstedGrotesk-Oblique')]:
+    for name, f in [('OH-Head', 'SchibstedGrotesk-Medium'), ('OH-Sans', 'SchibstedGrotesk-Regular'), ('OH-Sans-It', 'SchibstedGrotesk-Oblique')]:
         pdfmetrics.registerFont(TTFont(name, os.path.join(HERE, 'fonts', f + '.ttf')))
     addMapping('OH-Sans', 0, 0, 'OH-Sans'); addMapping('OH-Sans', 0, 1, 'OH-Sans-It')
     addMapping('OH-Sans', 1, 0, 'OH-Sans'); addMapping('OH-Sans', 1, 1, 'OH-Sans-It')
@@ -76,8 +82,10 @@ def build(paragraphs, out_path, title, note, mono, lang='en', name='Oliver Herbe
             c.drawString(x, H - 811.46, t); x += w + gap
         if doc.page == 1:
             draw_mono(c, ops, viewbox, LEFT, 49.08, 24.7)
-            c.setFillColor(INK); c.setFont('OH-Serif', 15); c.drawString(94.02, H - 63.75, name)
-            c.setFont('OH-Serif', 30); c.drawString(LEFT, H - 111.72, title)
+            # Name and title in Schibsted Grotesk 500, as on the site; the title drawn back by its first letter's
+            # left side bearing so its edge lines up with the text below, and tracked a little tighter at size.
+            c.setFillColor(INK); c.setFont('OH-Head', 15); c.drawString(94.02, H - 63.75, name, charSpace=-0.15)
+            c.setFont('OH-Head', 30); c.drawString(LEFT - lsb(title, 30), H - 111.72, title, charSpace=-0.66)
         c.restoreState()
 
     for i, size in enumerate(SIZES):

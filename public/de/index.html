@@ -9,8 +9,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Oliver Herbert","jobTitle":"Cellist","url":"https://oliverherbertcello.com/","sameAs":["https://www.youtube.com/@OliverHerbertCello","https://www.instagram.com/oliverherbert_/"]}</script>
 <style>[hidden]{display:none!important}body{margin:0}</style></head><body>
 <style>
-@font-face { font-family: 'DM Serif Display'; font-style: normal; font-weight: 400; font-display: swap; src: url(../webfonts/dm-serif-display-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
-@font-face { font-family: 'DM Serif Display'; font-style: normal; font-weight: 400; font-display: swap; src: url(../webfonts/dm-serif-display-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 @font-face { font-family: 'Schibsted Grotesk'; font-style: normal; font-weight: 400 800; font-display: swap; src: url(../webfonts/schibsted-grotesk-latin-ext-wght-normal.woff2) format('woff2-variations'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
 @font-face { font-family: 'Schibsted Grotesk'; font-style: normal; font-weight: 400 800; font-display: swap; src: url(../webfonts/schibsted-grotesk-latin-wght-normal.woff2) format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 
@@ -85,7 +83,6 @@ body.on-about .topnav .nav-about { border-bottom-color: var(--accent); }
 .list-more .mt-sign::before { font-size: 18px; line-height: 1; }
 </style>
 <link rel="preload" href="../webfonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../webfonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* Layout: one quiet column of three lists with full-width photographs between them; the motion carries the identity. Single committed look, by choice. */
 :root {
@@ -96,7 +93,7 @@ body.on-about .topnav .nav-about { border-bottom-color: var(--accent); }
   --bg: var(--paper);
   --fg: var(--ink);
   --accent: var(--orange);
-  --serif: 'DM Serif Display', Georgia, 'Times New Roman', serif;   /* the name, headings, quotes: short and large only */
+  --serif: var(--display);      /* one typeface throughout since Dec 2026; the name kept so the rules that use it still read */
   --display: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;   /* everything else */
   --text: var(--display);
   --ease: cubic-bezier(0.45, 0, 0.15, 1);
@@ -111,14 +108,17 @@ body.on-about .topnav .nav-about { border-bottom-color: var(--accent); }
   --p: 0;                       /* 0 = arrived, 1 = settled; set from scroll */
   --prog: 0%;
   --mw: 48px;                   /* room for the monogram in the corner */
-  /* The system: five type sizes, one spacing scale, one rail. Every section is built from these. */
-  --fs-list: clamp(36px, 4.2vw, 60px);   /* the Explore titles, one size between lead and display */
+  /* The system: one type scale, a perfect fourth (4:3) up from the 17px text: 13 · 17 · 23 · 30 · 40 · 54 · 72.
+     Fixed steps, not sizes that slide with the window; phones sit one step lower at the top of the scale. */
+  --fs-list: 30px;              /* the Explore titles */
   --fs-label: 13px;             /* labels, captions, small print */
-  --fs-body: 17px;              /* reading text, dates, form fields */
-  --fs-title: clamp(22px, 2vw, 28px);      /* concert, project and film titles */
-  --fs-lead: clamp(26px, 2.8vw, 38px);     /* the About sentence, the email address */
-  --fs-display: clamp(52px, 7vw, 100px);   /* every section heading and project title */
-  --fs-quote: var(--fs-display);         /* press quotes sit on the display tier */
+  --fs-body: 17px;              /* reading text, dates, form fields, buttons */
+  --fs-title: 23px;             /* concert, album, video and film titles */
+  --fs-lead: 23px;              /* the About sentence, the email address (30 on wide screens) */
+  --fs-sub: 30px;               /* sub-headings: Upcoming, Albums, Videos, the About section names */
+  --fs-display: 40px;           /* section headings (54 on wide screens) */
+  --fs-page: 54px;              /* page titles (72 on wide screens) */
+  --fs-quote: var(--fs-display);         /* press quotes sit on the section-heading step */
   --section: 80px;              /* space between sections */
   --head: 32px;                 /* heading to what follows */
   --block: 48px;                /* between groups inside a section */
@@ -128,7 +128,7 @@ body.on-about .topnav .nav-about { border-bottom-color: var(--accent); }
   --btn: 48px;
   color-scheme: light;
 }
-@media (min-width: 900px) { :root { --gutter: 64px; --k: 6; --dy: 84px; --fs-body: 17px; --fs-title: clamp(20px, 1.65vw, 24px); --fs-lead: clamp(24px, 2.25vw, 32px); --fs-list: clamp(34px, 3.5vw, 50px); --fs-display: clamp(52px, 5.8vw, 84px); --section: 112px; --head: 48px; --block: 56px; --row: 24px; --rail: 216px; --rail-gap: 32px; } }
+@media (min-width: 900px) { :root { --gutter: 64px; --k: 6; --dy: 84px; --fs-body: 17px; --fs-title: 23px; --fs-lead: 30px; --fs-list: 40px; --fs-display: 54px; --fs-page: 72px; --section: 112px; --head: 48px; --block: 56px; --row: 24px; --rail: 216px; --rail-gap: 32px; } }
 
 html { scroll-behavior: smooth; }
 body {
@@ -1212,8 +1212,61 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
 .railed > .lab, .ab-pair .lab { font-family: var(--serif); font-size: 21px; font-weight: 400; letter-spacing: -0.005em; line-height: 1.15; text-transform: none; color: inherit; }
 @media (max-width: 899px) { .railed > .lab { font-size: 22px; margin-bottom: 10px; display: block; } }
 
-/* Home page press quotes: one step below the section headings */
-.quote blockquote { font-size: clamp(40px, 4.6vw, 66px); line-height: 1.02; max-width: 14em; }
+
+/* ---- One typeface, one scale (Dec 2026) ----
+   Every size is a step of the scale in :root. Tiers, top down: page title (72/54), section heading (54/40),
+   sub-heading (30), item title (23), text and buttons (17), labels (13). No text is set larger than the heading above it.
+   Line heights fall on a 4px grid. Headings drop their extra left side space (see "Optical left edge" in the script). */
+:root section > h2:not(.sr-only), :root h2.big {
+  font-family: var(--display); font-size: var(--fs-display); font-weight: 500; letter-spacing: -0.022em; line-height: 44px;
+  margin: 0 0 32px; padding-top: 0; border-top: 0; text-transform: none; color: inherit; }
+@media (min-width: 900px) { :root section > h2:not(.sr-only), :root h2.big { line-height: 56px; margin-bottom: 40px; } }
+:root :is(#calendar h1, #aboutpage h1, article#aboutpage > h1, .legal h1, .p-head h1) { font-size: var(--fs-page); font-weight: 500; letter-spacing: -0.025em; line-height: 56px; overflow-wrap: break-word; hyphens: auto; }
+@media (min-width: 900px) { :root :is(#calendar h1, #aboutpage h1, article#aboutpage > h1, .legal h1, .p-head h1) { line-height: 76px; letter-spacing: -0.028em; } }
+/* Sub-headings: one step below the section heading, everywhere. On the About page, under its title, every section name is a sub-heading. */
+:root :is(.list h3, .vhead h3, #calendar h2, .legal-text h2, .ch-y.word, #aboutpage .bb-lab, #aboutpage .np-sec > .np-h, #aboutpage > .railed > .lab) {
+  font-family: var(--display); font-style: normal; font-size: var(--fs-sub); font-weight: 400; letter-spacing: -0.015em; line-height: 36px;
+  text-transform: none; opacity: 1; }
+:root .list h3, :root .vhead { margin: var(--block) 0 16px; }
+:root section.list > h2 + h3 { margin-top: 0; }
+:root .list .vhead h3 { margin: 0; }
+:root .np-h, :root #aboutpage > .railed > .lab { padding-top: 0; border-top: 0; color: inherit; }
+:root .np-h { margin: 0 0 24px; }
+:root .pr-group { border-top: 0; padding-top: 0; font-family: var(--display); font-size: var(--fs-title); font-weight: 500; letter-spacing: -0.01em; line-height: 28px; }
+:root #aboutpage .bb-lab { margin: 0 0 16px; }
+@media (min-width: 900px) { :root #aboutpage .bb-lab { margin: 0; } }
+/* Rail labels beside content (Contact): item-title step */
+:root :is(.railed > .lab, .ab-pair .lab) { font-family: var(--display); font-size: var(--fs-title); font-weight: 500; letter-spacing: -0.01em; line-height: 28px; }
+/* Item titles: concerts, albums, videos, cards, films, timeline. A video's composer and work read as one title. */
+:root :is(.row-title, .card-title, .film, .tn-title, .ch-y, .ab-door, .rc-t) { font-size: var(--fs-title); line-height: 28px; letter-spacing: -0.01em; }
+:root .vs .row-kick { font-family: var(--display); font-size: var(--fs-title); font-weight: 600; letter-spacing: -0.01em; line-height: 28px; margin-bottom: 0; }
+:root .vs .row-title { font-weight: 400; }
+:root :is(.tn-title, .ch-y, .ab-door, .pl-who, .pl-work) { font-weight: 500; }
+:root :is(.pl-who, .pl-work) { font-size: var(--fs-title); line-height: 28px; letter-spacing: -0.01em; }
+/* Explore titles, leads and quotes */
+:root :is(.xt, .xlist .xt) { font-size: var(--fs-list); font-weight: 500; letter-spacing: -0.02em; line-height: 36px; }
+@media (min-width: 900px) { :root :is(.xt, .xlist .xt) { line-height: 44px; } }
+:root :is(.about .lead, .np-lead .ab-lead, .bio .lead, .hn-what, .nx b, .p-next b) { font-size: var(--fs-lead); letter-spacing: -0.015em; line-height: 28px; }
+@media (min-width: 900px) { :root :is(.about .lead, .np-lead .ab-lead, .bio .lead, .hn-what, .nx b, .p-next b) { line-height: 36px; } }
+:root :is(.hn-what, .nx b, .p-next b) { font-weight: 500; }
+:root .quote blockquote { font-size: var(--fs-quote); font-weight: 400; letter-spacing: -0.022em; line-height: 44px; max-width: 14em; }
+@media (min-width: 900px) { :root .quote blockquote { line-height: 56px; } }
+/* Pull quotes inside the About text: never above the section names */
+:root :is(.np-q p, .ab-pull p) { font-size: var(--fs-title); font-weight: 400; letter-spacing: -0.01em; line-height: 32px; }
+@media (min-width: 900px) { :root :is(.np-q p, .ab-pull p) { font-size: var(--fs-sub); line-height: 40px; letter-spacing: -0.015em; } }
+:root :is(.press blockquote, .press .pr-item blockquote, .qq, .ab-q, .ab-quote p, .p-press blockquote, .am-q p) { font-size: var(--fs-title); font-weight: 400; letter-spacing: -0.01em; line-height: 32px; }
+:root :is(.pp-h, .ch-link, .progs .ch-link, .np-progs .ch-link) { font-size: 1em; font-weight: 600; }
+:root .menu-links a { font-size: var(--fs-display); font-weight: 500; letter-spacing: -0.022em; line-height: 44px; }
+:root .name { font-size: var(--fs-title); font-weight: 600; letter-spacing: -0.015em; }
+:root .pl-num { font-size: var(--fs-body); }
+:root .qdots button { font-size: var(--fs-body); font-family: var(--display); }
+/* Labels: the small step */
+:root .label, :root .pn-body p.label, :root .pp-forces { font-size: var(--fs-label); }
+:root .pl-head .label { font-size: var(--fs-label); }
+/* Buttons and "more" links: words at the text size, bold, with a 44px tap area around them */
+:root :is(.list-more, .list-more.more-toggle, .vhead .yt-more, .more-toggle, .a-more summary, .fullbio summary, .btn, .btn.fill) { position: relative; font-size: var(--fs-body); font-weight: 600; letter-spacing: 0; }
+:root :is(.list-more, .vhead .yt-more, .more-toggle, .a-more summary, .fullbio summary, .btn)::before { content: ""; position: absolute; inset: -12px -8px; }
+:root .list-more-row { margin-top: 40px; }
 </style>
 
 <header class="bar">
@@ -2322,6 +2375,29 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
       .then(function (r) { if (!r.ok) throw new Error(r.status); form.querySelectorAll('.field, .cform .btn').forEach(function (el) { el.hidden = true; }); $('c-sent').hidden = false; })
       .catch(function () { if (sendBtn) sendBtn.disabled = false; var m = $('c-err'); if (!m) { m = document.createElement('p'); m.id = 'c-err'; m.setAttribute('role', 'alert'); form.appendChild(m); } m.textContent = 'Die Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie an contact@oliverherbertcello.com.'; });
   });
+})();
+</script>
+<script>
+/* Optical left edge: a large letter carries more empty space on its left than small text does, so a big heading looks
+   indented. Each heading is drawn back by its own first letter's side bearing (measured from Schibsted Grotesk at
+   400, 500 and 600, as a share of the em) so its ink lines up with the text edge below. */
+(function () {
+  var LSB = { "400": { "A": 0.01, "B": 0.08, "C": 0.044, "D": 0.08, "E": 0.08, "F": 0.08, "G": 0.044, "H": 0.08, "I": 0.04, "J": 0.026, "K": 0.08, "L": 0.08, "M": 0.061, "N": 0.08, "O": 0.044, "P": 0.08, "Q": 0.044, "R": 0.08, "S": 0.031, "T": 0.026, "U": 0.068, "V": 0.024, "W": 0.03, "X": 0.023, "Y": 0.021, "Z": 0.029, "Ä": 0.01, "Ö": 0.044, "Ü": 0.068, "É": 0.08, "Á": 0.01, "Ó": 0.044, "Ú": 0.068, "Í": 0.04, "Ñ": 0.08, "0": 0.049, "1": 0.03, "2": 0.034, "3": 0.036, "4": 0.03, "5": 0.041, "6": 0.048, "7": 0.026, "8": 0.042, "9": 0.046 }, "500": { "A": 0.008, "B": 0.077, "C": 0.041, "D": 0.077, "E": 0.077, "F": 0.077, "G": 0.042, "H": 0.077, "I": 0.04, "J": 0.023, "K": 0.077, "L": 0.077, "M": 0.058, "N": 0.077, "O": 0.042, "P": 0.077, "Q": 0.042, "R": 0.077, "S": 0.029, "T": 0.024, "U": 0.065, "V": 0.021, "W": 0.027, "X": 0.021, "Y": 0.019, "Z": 0.028, "Ä": 0.008, "Ö": 0.042, "Ü": 0.065, "É": 0.077, "Á": 0.008, "Ó": 0.042, "Ú": 0.065, "Í": 0.04, "Ñ": 0.077, "0": 0.046, "1": 0.028, "2": 0.033, "3": 0.032, "4": 0.028, "5": 0.039, "6": 0.045, "7": 0.024, "8": 0.039, "9": 0.043 }, "600": { "A": 0.006, "B": 0.074, "C": 0.038, "D": 0.074, "E": 0.074, "F": 0.074, "G": 0.038, "H": 0.074, "I": 0.04, "J": 0.02, "K": 0.074, "L": 0.074, "M": 0.054, "N": 0.074, "O": 0.038, "P": 0.074, "Q": 0.038, "R": 0.074, "S": 0.025, "T": 0.022, "U": 0.061, "V": 0.018, "W": 0.023, "X": 0.018, "Y": 0.015, "Z": 0.026, "Ä": 0.006, "Ö": 0.038, "Ü": 0.061, "É": 0.074, "Á": 0.006, "Ó": 0.038, "Ú": 0.061, "Í": 0.04, "Ñ": 0.074, "0": 0.042, "1": 0.027, "2": 0.029, "3": 0.028, "4": 0.025, "5": 0.036, "6": 0.042, "7": 0.022, "8": 0.036, "9": 0.04 } };
+  var SEL = 'section > h2:not(.sr-only), h2.big, .np-h, #aboutpage > .railed > .lab, #calendar h1, #aboutpage h1, .legal h1, .p-head h1, .list h3, .vhead h3, #aboutpage .bb-lab, .pr-group, .xt';
+  function fit() {
+    document.querySelectorAll(SEL).forEach(function (h) {
+      var cs = getComputedStyle(h), w = parseInt(cs.fontWeight, 10);
+      var t = LSB[w >= 550 ? '600' : w >= 450 ? '500' : '400'];
+      var b = t[(h.textContent || '').trim().charAt(0).toUpperCase()];
+      h.style.textIndent = b == null ? '' : Math.min(0, 1 - b * parseFloat(cs.fontSize)).toFixed(2) + 'px';
+    });
+  }
+  window.fitEdges = fit;
+  if (document.readyState !== 'loading') fit(); else document.addEventListener('DOMContentLoaded', fit);
+  addEventListener('load', fit); addEventListener('resize', fit);
+  addEventListener('hashchange', function () { setTimeout(fit, 60); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  setTimeout(fit, 1500);
 })();
 </script>
 </body></html>
