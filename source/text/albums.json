@@ -29,8 +29,8 @@
  },
  {
   "cover": "album",
-  "title": {"en": "Frame of Mind", "de": "Frame of Mind", "de_from": "Frame of Mind", "es": "Frame of Mind", "es_from": "Frame of Mind"},
-  "detail": {"en": "Fauré and Janáček", "de": "Fauré und Janáček", "de_from": "Fauré and Janáček", "es": "Fauré y Janáček", "es_from": "Fauré and Janáček"},
+  "title": {"en": "Frame of Mind: Fauré and Janáček", "de": "Frame of Mind: Fauré and Janáček", "de_from": "Frame of Mind: Fauré and Janáček", "es": "Frame of Mind: Fauré and Janáček", "es_from": "Frame of Mind: Fauré and Janáček"},
+  "detail": {"en": "Independent release, 2020", "de": "Eigenproduktion, 2020", "de_from": "Independent release, 2020", "es": "Producción independiente, 2020", "es_from": "Independent release, 2020"},
   "with": {"en": "Xiaohui Yang, piano", "de": "Xiaohui Yang, Klavier", "de_from": "Xiaohui Yang, piano", "es": "Xiaohui Yang, piano", "es_from": "Xiaohui Yang, piano"},
   "links": [
    [
