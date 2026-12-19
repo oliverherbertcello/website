@@ -18,7 +18,7 @@ import html, json, os, re, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SRC = os.path.join(ROOT, 'source', 'oliver-herbert-dot.html')
 TEXT = os.path.join(ROOT, 'source', 'text')
-LANGS = os.environ.get('LANGS', 'en').split()   # published languages, English first. Later: 'en de es'
+LANGS = os.environ.get('LANGS', 'en de').split()   # published languages, English first. Later: 'en de es'
 ALL_LANGS = ['en', 'de', 'es']
 URL = 'https://oliverherbertcello.com/'
 DATA = ['concerts', 'films', 'albums', 'projects', 'chrono', 'tracks']
@@ -112,6 +112,42 @@ def js_str(s):
     return s.replace('\\', '\\\\').replace("'", "\\'").replace('"', '\\"').replace('\n', '\\n').replace('</', '<\\/')
 
 
+LANG_NAMES = {'en': 'English', 'de': 'Deutsch', 'es': 'Español'}
+
+
+def lang_href(here, to):
+    """Relative link from one language's page to another's (relative, so a local or preview copy works too)."""
+    if here == to: return './'
+    return (to + '/' if to != 'en' else '') if here == 'en' else ('../' + (to + '/' if to != 'en' else ''))
+
+
+def lang_links(T, lang, where):
+    """The language switcher: EN · DE · ES, one link per published language. Empty while only English is published."""
+    if len(LANGS) < 2: return ''
+    links = ''.join('<a href="%s" hreflang="%s" lang="%s" data-lang="%s" aria-label="%s"%s>%s</a>' % (
+        lang_href(lang, l), l, l, l, LANG_NAMES[l], ' aria-current="page"' if l == lang else '', l.upper()) for l in LANGS)
+    if where == 'top': return '<span class="top-langs" role="group" aria-label="%s">%s</span>' % (T.text('nav.language', lang), links)
+    return links
+
+
+def remember_script(lang):
+    """In the head: a returning visitor who picked another language goes to it, before anything is drawn.
+    Only a pick made on the switcher counts (never the browser's language), and not when moving within the site."""
+    if len(LANGS) < 2: return ''
+    to = json.dumps({l: lang_href(lang, l) for l in LANGS})
+    return ('<script>try{var l=localStorage.getItem("oh-lang"),u=%s[l];if(l&&l!=="%s"&&u&&document.referrer.indexOf(location.origin)!==0)'
+            'location.replace(u+location.hash)}catch(e){}</script>' % (to, lang))
+
+
+def sitemap():
+    url = lambda l: URL if l == 'en' else URL + l + '/'
+    if len(LANGS) < 2:
+        return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>%s</loc></url></urlset>\n' % URL
+    alt = ''.join('<xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (l, url(l)) for l in LANGS)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
+            + ''.join('<url><loc>%s</loc>%s</url>' % (url(l), alt) for l in LANGS) + '</urlset>\n')
+
+
 def relocate(page):
     """For /de/ and /es/: point relative asset paths one folder up."""
     page = re.sub(r'''(?<=["'(,\s])(img|files|audio|webfonts)/''', r'../\1/', page)
@@ -132,6 +168,7 @@ def render(T, lang):
     have = {(s, str(i + 1)) for s, ps in site.items() for i in range(len(ps))}
     if used != have: sys.exit('build: bio paragraphs in the template %s and in bio.json "site" %s differ' % (sorted(used - have), sorted(have - used)))
     markup = re.sub(r'\{\{bio:(\w+) (\d+)\}\}', bio_par, markup)
+    markup = re.sub(r'\{\{langs:(top|menu)\}\}', lambda m: lang_links(T, lang, m.group(1)), markup)
     markup = re.sub(r'\{\{([\w.-]+)\}\}', lambda m: T.text(m.group(1), lang), markup)
     script = re.sub(r'\{\{data:(\w+)\}\}', lambda m: js_value(m.group(1), T.resolve(T.data[m.group(1)], lang, m.group(1))), script)
     script = re.sub(r'\{\{([\w.-]+)\}\}', lambda m: js_str(T.text(m.group(1), lang)), script)
@@ -147,7 +184,7 @@ def render(T, lang):
         '<!doctype html><html lang="%s"><head><meta charset="utf-8">' % lang,
         '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
         '<title>%s</title><meta name="robots" content="index, follow">' % title,
-        '<meta name="description" content="%s"><link rel="canonical" href="%s">%s' % (desc, url, alt),
+        '<meta name="description" content="%s"><link rel="canonical" href="%s">%s%s' % (desc, url, alt, remember_script(lang)),
         '<link rel="icon" href="img/favicon.svg" type="image/svg+xml">',
         '<meta property="og:type" content="website"><meta property="og:site_name" content="Oliver Herbert"><meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">' % (title, desc, url),
         '<meta property="og:image" content="%sog.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="%s">' % (URL, title),
@@ -198,6 +235,8 @@ def main():
         open(out, 'w', encoding='utf-8').write(page)
         pdf, changed = make_pdf(T, lang)
         print('built %s%s' % (os.path.relpath(out, ROOT), ', updated ' + os.path.relpath(pdf, ROOT) if changed else ''))
+    sm = os.path.join(ROOT, 'public', 'sitemap.xml')
+    if open(sm, encoding='utf-8').read() != sitemap(): open(sm, 'w', encoding='utf-8').write(sitemap())
     bad = {l: p for l, p in T.problems.items() if l in LANGS}
     if bad:
         for l, p in bad.items():

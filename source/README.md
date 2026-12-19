@@ -67,14 +67,27 @@ rewritten when its text changes. If a language runs long, the type steps down sl
 - Uncropped photos where possible. Don't highlight Kronberg Academy in captions. No "based in X".
 - No postal address in the Impressum (his decision, risk accepted).
 
-## German and Spanish (decided 2 Nov 2026; restructure done 19 Dec 2026, translations not started)
+## German and Spanish (decided 2 Nov 2026; restructure done 19 Dec 2026; German translated 19 Dec 2026, Spanish not started)
 - Spanish: neutral Latin American. German: the restrained register of German concert programs.
   Translate for meaning and register, not word for word; keep a glossary so recurring terms stay uniform.
 - Everything is translated, including the Explore program notes. The Impressum stays German in every language.
-- Press quotes: original language plus translation, without crowding (decide the cleanest display).
-- Language switcher EN · DE · ES in the top bar and menu; must not crowd the phone header next to the player pill.
-- Done: every text is in `source/text/` with room for `de`/`es` beside the English, and translations remember their English.
+- Translation guide (style guides, glossary, check sheet for proofreaders): the project folder `i18n/` (outside this repo).
+  German follows it: Präteritum for career facts, English orchestra names kept and neuter ("dem San Francisco Symphony"),
+  work forms in German ("Cellokonzert Nr. 1", "op.", "Es-Dur"), „ “ quotation marks, "Sie".
+- Press quotes: on German and Spanish pages, in translation only, with the publication named (Oliver's choice, 19 Dec 2026).
+  The English original stays in `"en"`. Translate faithfully, same meaning and length.
+- People's gender is not guessed in German: where a role noun would need it, the text names the instrument instead
+  ("mit Dora Bratchkova (Violine)") or rephrases.
+- Every text is in `source/text/` with room for `de`/`es` beside the English, and translations remember their English.
   The build makes `/de/` and `/es/` from the same design (asset paths one folder up, `lang`, canonical and hreflang tags)
-  once they are in `LANGS` (`LANGS="en de es"`, in build.py or the environment). English only stays possible: keep `LANGS="en"`.
-- Still to do when translations come: the language switcher; date order per language (month names are `date.*` in `page.json`,
-  but "9 Apr" order is in the script's `when()`); a look at `/de/` in a browser; sitemap entries.
+  for each language in `LANGS` (default `"en de"` in build.py; `LANGS="en de es"` once Spanish is done). English only stays possible: `LANGS="en"`.
+- Language switcher: the build writes it from `LANGS` into `{{langs:top}}` (top bar, desktop) and `{{langs:menu}}` (the phone menu),
+  one link per published language, current one marked. With one language it is empty. Spanish appears by itself once it is in `LANGS`.
+  Switching keeps the place (About, Impressum, Privacy, or the section in view) by adding its `#` to the address.
+- A visitor's pick is remembered (`localStorage` "oh-lang", mentioned on the Privacy page): a small script in the head sends a returning
+  visitor to the language they picked, unless they arrived from another page of the site. Never by browser language.
+- Dates: month names are `date.*`, the day is `date.day` ("{d}" in English, "{d}." in German: "9.–11. Apr.").
+  Quotation marks built by the script: `quote.open` / `quote.close`. Press kit on non-English pages: `pdf.other` (the English PDF link).
+  Each language's Biography PDF is named by `pdf.file` (German: `Oliver-Herbert-Biografie.pdf`).
+- `sitemap.xml` is written by the build, with each language and its alternates.
+- Still to do: Spanish; a look at `/de/` in a browser (check.py cannot run in Claude's cloud sessions).

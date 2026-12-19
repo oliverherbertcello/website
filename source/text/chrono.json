@@ -1,9 +1,9 @@
 [
  [
-  {"en": "Beginnings"},
+  {"en": "Beginnings", "de": "Anfänge", "de_from": "Beginnings"},
   [
    [
-    {"en": "Grows up in San Francisco in a family of musicians: his mother a violinist and his first teacher, his father a timpanist. Violin first, then the cello."}
+    {"en": "Grows up in San Francisco in a family of musicians: his mother a violinist and his first teacher, his father a timpanist. Violin first, then the cello.", "de": "Wächst in San Francisco in einer Musikerfamilie auf: die Mutter Geigerin und seine erste Lehrerin, der Vater Paukist. Zuerst die Geige, dann das Cello.", "de_from": "Grows up in San Francisco in a family of musicians: his mother a violinist and his first teacher, his father a timpanist. Violin first, then the cello."}
    ]
   ]
  ],
@@ -11,7 +11,7 @@
   "2013",
   [
    [
-    {"en": "First appearance as a concerto soloist, with the Prometheus Symphony."}
+    {"en": "First appearance as a concerto soloist, with the Prometheus Symphony.", "de": "Erster Auftritt als Konzertsolist, mit dem Prometheus Symphony.", "de_from": "First appearance as a concerto soloist, with the Prometheus Symphony."}
    ]
   ]
  ],
@@ -19,7 +19,7 @@
   "2014",
   [
    [
-    {"en": "Colburn School, with Clive Greensmith. Soloist with the San Francisco Symphony Youth Orchestra."}
+    {"en": "Colburn School, with Clive Greensmith. Soloist with the San Francisco Symphony Youth Orchestra.", "de": "Colburn School, bei Clive Greensmith. Solist mit dem San Francisco Symphony Youth Orchestra.", "de_from": "Colburn School, with Clive Greensmith. Soloist with the San Francisco Symphony Youth Orchestra."}
    ]
   ]
  ],
@@ -27,7 +27,7 @@
   "2015",
   [
    [
-    {"en": "Curtis Institute of Music, with Carter Brey, Peter Wiley and Pamela Frank."}
+    {"en": "Curtis Institute of Music, with Carter Brey, Peter Wiley and Pamela Frank.", "de": "Curtis Institute of Music, bei Carter Brey, Peter Wiley und Pamela Frank.", "de_from": "Curtis Institute of Music, with Carter Brey, Peter Wiley and Pamela Frank."}
    ]
   ]
  ],
@@ -35,7 +35,7 @@
   "2016",
   [
    [
-    {"en": "First summers of chamber music: ChamberFest Cleveland, Caramoor, Music in the Vineyards."}
+    {"en": "First summers of chamber music: ChamberFest Cleveland, Caramoor, Music in the Vineyards.", "de": "Erste Kammermusiksommer: ChamberFest Cleveland, Caramoor, Music in the Vineyards.", "de_from": "First summers of chamber music: ChamberFest Cleveland, Caramoor, Music in the Vineyards."}
    ]
   ]
  ],
@@ -43,7 +43,7 @@
   "2017",
   [
    [
-    {"en": "Strauss’ Don Quixote with the Chicago Symphony Orchestra, on its Family Matinee Series. Verbier Festival Academy."}
+    {"en": "Strauss’ Don Quixote with the Chicago Symphony Orchestra, on its Family Matinee Series. Verbier Festival Academy.", "de": "Strauss’ Don Quixote mit dem Chicago Symphony Orchestra in dessen Family-Matinee-Reihe. Verbier Festival Academy.", "de_from": "Strauss’ Don Quixote with the Chicago Symphony Orchestra, on its Family Matinee Series. Verbier Festival Academy."}
    ]
   ]
  ],
@@ -51,7 +51,7 @@
   "2018",
   [
    [
-    {"en": "Debut with the San Francisco Symphony at the All San Francisco Concert: Tchaikovsky’s Rococo Variations."}
+    {"en": "Debut with the San Francisco Symphony at the All San Francisco Concert: Tchaikovsky’s Rococo Variations.", "de": "Debüt beim San Francisco Symphony im All San Francisco Concert: Tschaikowskys Rokoko-Variationen.", "de_from": "Debut with the San Francisco Symphony at the All San Francisco Concert: Tchaikovsky’s Rococo Variations."}
    ]
   ]
  ],
@@ -59,22 +59,22 @@
   "2019",
   [
    [
-    {"en": "Subscription debut with the San Francisco Symphony and Michael Tilson Thomas: Haydn’s Concerto in D major. Graduates from Curtis."}
+    {"en": "Subscription debut with the San Francisco Symphony and Michael Tilson Thomas: Haydn’s Concerto in D major. Graduates from Curtis.", "de": "Abonnementdebüt beim San Francisco Symphony mit Michael Tilson Thomas: Haydns Konzert D-Dur. Abschluss am Curtis Institute.", "de_from": "Subscription debut with the San Francisco Symphony and Michael Tilson Thomas: Haydn’s Concerto in D major. Graduates from Curtis."}
    ]
   ],
   [
    "chrono-sfs",
-   {"en": "With Michael Tilson Thomas and the San Francisco Symphony"}
+   {"en": "With Michael Tilson Thomas and the San Francisco Symphony", "de": "Mit Michael Tilson Thomas und dem San Francisco Symphony", "de_from": "With Michael Tilson Thomas and the San Francisco Symphony"}
   ]
  ],
  [
   "2020",
   [
    [
-    {"en": "Debut album, Frame of Mind: Fauré and Janáček, with Xiaohui Yang."}
+    {"en": "Debut album, Frame of Mind: Fauré and Janáček, with Xiaohui Yang.", "de": "Debütalbum Frame of Mind: Fauré und Janáček, mit Xiaohui Yang.", "de_from": "Debut album, Frame of Mind: Fauré and Janáček, with Xiaohui Yang."}
    ],
    [
-    {"en": "Haydn’s Concerto in D major with the San Francisco Symphony and Michael Tilson Thomas, on Warner Classics."}
+    {"en": "Haydn’s Concerto in D major with the San Francisco Symphony and Michael Tilson Thomas, on Warner Classics.", "de": "Haydns Konzert D-Dur mit dem San Francisco Symphony und Michael Tilson Thomas, bei Warner Classics.", "de_from": "Haydn’s Concerto in D major with the San Francisco Symphony and Michael Tilson Thomas, on Warner Classics."}
    ]
   ]
  ],
@@ -82,7 +82,7 @@
   "2021",
   [
    [
-    {"en": "First summer at Marlboro Music. The complete Bach suites in one program."}
+    {"en": "First summer at Marlboro Music. The complete Bach suites in one program.", "de": "Erster Sommer bei Marlboro Music. Sämtliche Bach-Suiten in einem Programm.", "de_from": "First summer at Marlboro Music. The complete Bach suites in one program."}
    ]
   ]
  ],
@@ -90,7 +90,7 @@
   "2022",
   [
    [
-    {"en": "The complete Beethoven sonatas with Xiaohui Yang, Chicago."},
+    {"en": "The complete Beethoven sonatas with Xiaohui Yang, Chicago.", "de": "Sämtliche Beethoven-Sonaten mit Xiaohui Yang, Chicago.", "de_from": "The complete Beethoven sonatas with Xiaohui Yang, Chicago."},
     "beethoven"
    ]
   ]
@@ -99,58 +99,58 @@
   "2023",
   [
    [
-    {"en": "Kronberg Academy, with Frans Helmerson."}
+    {"en": "Kronberg Academy, with Frans Helmerson.", "de": "Kronberg Academy, bei Frans Helmerson.", "de_from": "Kronberg Academy, with Frans Helmerson."}
    ],
    [
-    {"en": "German concerto debut: Schnittke’s First Concerto in Erfurt."},
+    {"en": "German concerto debut: Schnittke’s First Concerto in Erfurt.", "de": "Deutsches Konzertdebüt: Schnittkes erstes Cellokonzert in Erfurt.", "de_from": "German concerto debut: Schnittke’s First Concerto in Erfurt."},
     "schnittke"
    ],
    [
-    {"en": "World premiere of Andrew Moses’ Ecstatic Immanence, Hong Kong."},
+    {"en": "World premiere of Andrew Moses’ Ecstatic Immanence, Hong Kong.", "de": "Uraufführung von Andrew Moses’ Ecstatic Immanence, Hongkong.", "de_from": "World premiere of Andrew Moses’ Ecstatic Immanence, Hong Kong."},
     "tica"
    ]
   ],
   [
    "schnittke",
-   {"en": "With Alexander Prior in Erfurt"}
+   {"en": "With Alexander Prior in Erfurt", "de": "Mit Alexander Prior in Erfurt", "de_from": "With Alexander Prior in Erfurt"}
   ]
  ],
  [
   "2024",
   [
    [
-    {"en": "Wo Licht ist…, a program on light and shadow, Kronberg Academy."},
+    {"en": "Wo Licht ist…, a program on light and shadow, Kronberg Academy.", "de": "Wo Licht ist…, ein Programm über Licht und Schatten, Kronberg Academy.", "de_from": "Wo Licht ist…, a program on light and shadow, Kronberg Academy."},
     "desenne"
    ],
    [
-    {"en": "On tour with Mitsuko Uchida and musicians from Marlboro, ending at Carnegie Hall."}
+    {"en": "On tour with Mitsuko Uchida and musicians from Marlboro, ending at Carnegie Hall.", "de": "Tournee mit Mitsuko Uchida und Musikern von Marlboro, mit Abschluss in der Carnegie Hall.", "de_from": "On tour with Mitsuko Uchida and musicians from Marlboro, ending at Carnegie Hall."}
    ],
    [
-    {"en": "A program for Deutschlandfunk on the music of the Americas and Europe."},
+    {"en": "A program for Deutschlandfunk on the music of the Americas and Europe.", "de": "Ein Programm für den Deutschlandfunk über die Musik Amerikas und Europas.", "de_from": "A program for Deutschlandfunk on the music of the Americas and Europe."},
     "raderberg"
    ],
    [
-    {"en": "Trio Saye’s first concert, in Brussels, with Helena Winkelman’s Diurne."},
+    {"en": "Trio Saye’s first concert, in Brussels, with Helena Winkelman’s Diurne.", "de": "Erstes Konzert des Trio Saye in Brüssel, mit Helena Winkelmans Diurne.", "de_from": "Trio Saye’s first concert, in Brussels, with Helena Winkelman’s Diurne."},
     "trio"
    ]
   ],
   [
    "chrono-uchida",
-   {"en": "With Mitsuko Uchida"}
+   {"en": "With Mitsuko Uchida", "de": "Mit Mitsuko Uchida", "de_from": "With Mitsuko Uchida"}
   ]
  ],
  [
   "2025",
   [
    [
-    {"en": "Tchaikovsky’s Rococo Variations with the Nashville Symphony and, under Giancarlo Guerrero, the Sarasota Orchestra."}
+    {"en": "Tchaikovsky’s Rococo Variations with the Nashville Symphony and, under Giancarlo Guerrero, the Sarasota Orchestra.", "de": "Tschaikowskys Rokoko-Variationen mit dem Nashville Symphony und, unter Giancarlo Guerrero, dem Sarasota Orchestra.", "de_from": "Tchaikovsky’s Rococo Variations with the Nashville Symphony and, under Giancarlo Guerrero, the Sarasota Orchestra."}
    ],
    [
-    {"en": "Pressure / Druck, with silent film, Kronberg Academy."},
+    {"en": "Pressure / Druck, with silent film, Kronberg Academy.", "de": "Pressure / Druck, mit Stummfilm, Kronberg Academy.", "de_from": "Pressure / Druck, with silent film, Kronberg Academy."},
     "pressure"
    ],
    [
-    {"en": "“The Chamber Cello” at the New World Symphony, with music by Paul Desenne."},
+    {"en": "“The Chamber Cello” at the New World Symphony, with music by Paul Desenne.", "de": "„The Chamber Cello“ beim New World Symphony, mit Musik von Paul Desenne.", "de_from": "“The Chamber Cello” at the New World Symphony, with music by Paul Desenne."},
     "desenne"
    ]
   ]
@@ -159,20 +159,20 @@
   "2026",
   [
    [
-    {"en": "Shostakovich’s First Concerto with Giancarlo Guerrero at the Grant Park Music Festival, Chicago."}
+    {"en": "Shostakovich’s First Concerto with Giancarlo Guerrero at the Grant Park Music Festival, Chicago.", "de": "Schostakowitschs erstes Cellokonzert mit Giancarlo Guerrero beim Grant Park Music Festival, Chicago.", "de_from": "Shostakovich’s First Concerto with Giancarlo Guerrero at the Grant Park Music Festival, Chicago."}
    ],
    [
-    {"en": "John Williams’ Cello Concerto for the first time."}
+    {"en": "John Williams’ Cello Concerto for the first time.", "de": "Erstmals das Cellokonzert von John Williams.", "de_from": "John Williams’ Cello Concerto for the first time."}
    ],
    [
-    {"en": "Wie Bitte?, a concert about hearing again."},
+    {"en": "Wie Bitte?, a concert about hearing again.", "de": "Wie Bitte?, ein Konzert über das Wiederhören.", "de_from": "Wie Bitte?, a concert about hearing again."},
     "wiebitte"
    ],
    [
-    {"en": "The complete Brahms piano quartets with Kirill Gerstein, Carnegie Hall."}
+    {"en": "The complete Brahms piano quartets with Kirill Gerstein, Carnegie Hall.", "de": "Sämtliche Klavierquartette von Brahms mit Kirill Gerstein, Carnegie Hall.", "de_from": "The complete Brahms piano quartets with Kirill Gerstein, Carnegie Hall."}
    ],
    [
-    {"en": "Graduates from Kronberg Academy."}
+    {"en": "Graduates from Kronberg Academy.", "de": "Abschluss an der Kronberg Academy.", "de_from": "Graduates from Kronberg Academy."}
    ]
   ]
  ]
