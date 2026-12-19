@@ -132,10 +132,12 @@ def lang_links(T, lang, where):
 
 def remember_script(lang):
     """In the head: a returning visitor who picked another language goes to it, before anything is drawn.
-    Only a pick made on the switcher counts (never the browser's language), and not when moving within the site."""
+    Only a pick made on the switcher counts (never the browser's language); not when moving within the site,
+    and not on Back, Forward or reload (those keep the page the visitor was on)."""
     if len(LANGS) < 2: return ''
     to = json.dumps({l: lang_href(lang, l) for l in LANGS})
-    return ('<script>try{var l=localStorage.getItem("oh-lang"),u=%s[l];if(l&&l!=="%s"&&u&&document.referrer.indexOf(location.origin)!==0)'
+    return ('<script>try{var l=localStorage.getItem("oh-lang"),u=%s[l],n=performance.getEntriesByType("navigation")[0];'
+            'if(l&&l!=="%s"&&u&&(!n||n.type==="navigate")&&document.referrer.indexOf(location.origin)!==0)'
             'location.replace(u+location.hash)}catch(e){}</script>' % (to, lang))
 
 

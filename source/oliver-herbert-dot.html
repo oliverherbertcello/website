@@ -179,6 +179,10 @@ img { display: block; }
 .menu-langs { display: flex; gap: 22px; margin-top: 22px; font-weight: 600; }
 .menu-langs a { padding: 10px 0; border-bottom: 2px solid transparent; }
 .menu-langs a[aria-current="page"] { border-bottom-color: var(--accent); }
+/* Language links in the phone menu: each one a full finger-sized target, so a tap can't land on its neighbour */
+.menu-langs a[data-lang] { display: inline-flex; align-items: center; justify-content: center; min-width: 48px; min-height: 48px; padding: 0 4px; margin-right: -16px; border-bottom: 0; text-decoration: none; touch-action: manipulation; }
+.menu-langs a[data-lang] + .menu-social { margin-left: auto; }
+.menu-langs a[data-lang][aria-current="page"] { text-decoration: underline 2px var(--accent); text-underline-offset: 7px; }
 .menu-links a, .menu-next, .menu-langs { opacity: 0; transform: translateY(16px); transition: opacity var(--slow) var(--ease), transform var(--slow) var(--ease); transition-delay: calc(var(--i) * 55ms); }
 .menu.open .menu-links a, .menu.open .menu-next, .menu.open .menu-langs { opacity: 1; transform: none; }
 .menu-links .ml, .menu-next, .menu-langs { opacity: 0; transform: translateX(-10px); transition: opacity var(--slow) var(--ease), transform var(--slow) var(--ease); transition-delay: calc(420ms + var(--i) * 55ms); }

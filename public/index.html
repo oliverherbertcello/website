@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Oliver Herbert, cellist</title><meta name="robots" content="index, follow">
-<meta name="description" content="Oliver Herbert is a cellist from San Francisco. Concerts, recordings, videos and projects."><link rel="canonical" href="https://oliverherbertcello.com/"><link rel="alternate" hreflang="en" href="https://oliverherbertcello.com/"><link rel="alternate" hreflang="de" href="https://oliverherbertcello.com/de/"><link rel="alternate" hreflang="es" href="https://oliverherbertcello.com/es/"><link rel="alternate" hreflang="x-default" href="https://oliverherbertcello.com/"><script>try{var l=localStorage.getItem("oh-lang"),u={"en": "./", "de": "de/", "es": "es/"}[l];if(l&&l!=="en"&&u&&document.referrer.indexOf(location.origin)!==0)location.replace(u+location.hash)}catch(e){}</script>
+<meta name="description" content="Oliver Herbert is a cellist from San Francisco. Concerts, recordings, videos and projects."><link rel="canonical" href="https://oliverherbertcello.com/"><link rel="alternate" hreflang="en" href="https://oliverherbertcello.com/"><link rel="alternate" hreflang="de" href="https://oliverherbertcello.com/de/"><link rel="alternate" hreflang="es" href="https://oliverherbertcello.com/es/"><link rel="alternate" hreflang="x-default" href="https://oliverherbertcello.com/"><script>try{var l=localStorage.getItem("oh-lang"),u={"en": "./", "de": "de/", "es": "es/"}[l],n=performance.getEntriesByType("navigation")[0];if(l&&l!=="en"&&u&&(!n||n.type==="navigate")&&document.referrer.indexOf(location.origin)!==0)location.replace(u+location.hash)}catch(e){}</script>
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Oliver Herbert"><meta property="og:title" content="Oliver Herbert, cellist"><meta property="og:description" content="Oliver Herbert is a cellist from San Francisco. Concerts, recordings, videos and projects."><meta property="og:url" content="https://oliverherbertcello.com/">
 <meta property="og:image" content="https://oliverherbertcello.com/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Oliver Herbert, cellist">
@@ -187,6 +187,10 @@ img { display: block; }
 .menu-langs { display: flex; gap: 22px; margin-top: 22px; font-weight: 600; }
 .menu-langs a { padding: 10px 0; border-bottom: 2px solid transparent; }
 .menu-langs a[aria-current="page"] { border-bottom-color: var(--accent); }
+/* Language links in the phone menu: each one a full finger-sized target, so a tap can't land on its neighbour */
+.menu-langs a[data-lang] { display: inline-flex; align-items: center; justify-content: center; min-width: 48px; min-height: 48px; padding: 0 4px; margin-right: -16px; border-bottom: 0; text-decoration: none; touch-action: manipulation; }
+.menu-langs a[data-lang] + .menu-social { margin-left: auto; }
+.menu-langs a[data-lang][aria-current="page"] { text-decoration: underline 2px var(--accent); text-underline-offset: 7px; }
 .menu-links a, .menu-next, .menu-langs { opacity: 0; transform: translateY(16px); transition: opacity var(--slow) var(--ease), transform var(--slow) var(--ease); transition-delay: calc(var(--i) * 55ms); }
 .menu.open .menu-links a, .menu.open .menu-next, .menu.open .menu-langs { opacity: 1; transform: none; }
 .menu-links .ml, .menu-next, .menu-langs { opacity: 0; transform: translateX(-10px); transition: opacity var(--slow) var(--ease), transform var(--slow) var(--ease); transition-delay: calc(420ms + var(--i) * 55ms); }

@@ -85,7 +85,8 @@ rewritten when its text changes. If a language runs long, the type steps down sl
   one link per published language, current one marked. With one language it is empty.
   Switching keeps the place (About, Impressum, Privacy, or the section in view) by adding its `#` to the address.
 - A visitor's pick is remembered (`localStorage` "oh-lang", mentioned on the Privacy page): a small script in the head sends a returning
-  visitor to the language they picked, unless they arrived from another page of the site. Never by browser language.
+  visitor to the language they picked, unless they arrived from another page of the site or came back by Back, Forward or reload.
+  Never by browser language. In the phone menu each language link is a 48px tap target.
 - Dates: month names are `date.*`, the day is `date.day` ("{d}" in English, "{d}." in German: "9.–11. Apr.").
   Quotation marks built by the script: `quote.open` / `quote.close`. Press kit on non-English pages: `pdf.other` (the English PDF link).
   Each language's Biography PDF is named by `pdf.file` (German: `Oliver-Herbert-Biografie.pdf`).
