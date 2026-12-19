@@ -1,0 +1,75 @@
+{
+ "sentences": {
+  "intro": {"in": "both", "en": "Oliver Herbert is a cellist from San Francisco."},
+  "orchestras": {"in": "both", "en": "The recipient of a 2021 Avery Fisher Career Grant, he has appeared as soloist with orchestras including the <span class=\"nm\">San Francisco Symphony</span>, <span class=\"nm\">Nashville Symphony</span>, <span class=\"nm\">Grant Park Orchestra</span>, <site><span class=\"nm\">Sarasota Orchestra</span>, <span class=\"nm\">Buffalo Philharmonic</span>, </site><span class=\"nm\">New World Symphony</span>, <span class=\"nm\">Edmonton Symphony</span>, <site><span class=\"nm\">Rhode Island Philharmonic</span>, </site>and <span class=\"nm\">Colombia National Symphony</span>, as well as the <span class=\"nm\">Warsaw Philharmonic</span>, <span class=\"nm\">Mannheimer Philharmoniker</span>, <span class=\"nm\">Württembergisches Kammerorchester Heilbronn</span>, and <span class=\"nm\">Philharmonisches Orchester Erfurt</span>."},
+  "conductors": {"in": "both", "en": "Conductors he has worked with include <span class=\"nm\">Michael Tilson Thomas</span>, <span class=\"nm\">Giancarlo Guerrero</span>, <span class=\"nm\">Juanjo Mena</span>, <span class=\"nm\">Teddy Abrams</span>, <span class=\"nm\">Alexander Shelley</span>, and <span class=\"nm\">Reinhard Goebel</span>."},
+  "concerto-repertoire": {"in": "site", "en": "His concerto repertoire ranges from the standard works to less-played ones such as Schnittke’s First Concerto and John Williams’ Concerto."},
+  "sfcv-debut": {"in": "both", "en": "Of his subscription debut with the San Francisco Symphony under Tilson Thomas, <cite>San Francisco Classical Voice</cite> wrote: “His technical command, full-throated but never indulgent tone, crisp yet expressive phrasing, and tactful use of vibrato flowed together… youthful but magisterial.”"},
+  "festivals": {"in": "both", "en": "As a chamber musician, he has appeared at festivals and series such as <span class=\"nm\">ChamberFest Cleveland</span>, <span class=\"nm\">Marlboro Music</span>, <span class=\"nm\">Caramoor</span>, <site><span class=\"nm\">Capital Region Classical</span>, </site>the <span class=\"nm\">Schwetzinger SWR Festspiele</span>, <span class=\"nm\">Moritzburg Festival</span>, <span class=\"nm\">Rheingau Musik Festival</span>, <span class=\"nm\">Ravinia</span>, <span class=\"nm\">La Jolla SummerFest</span>, and the <span class=\"nm\">Philadelphia Chamber Music Society</span>."},
+  "uchida-tour": {"in": "both", "en": "With <span class=\"nm\">Mitsuko Uchida</span> and musicians from Marlboro Music, he toured the United States in a series of concerts culminating at Carnegie Hall."},
+  "carnegie-return": {"in": "both", "en": "A return to Carnegie Hall followed with <span class=\"nm\">Kirill Gerstein</span> and the Young Soloists of the Kronberg Academy."},
+  "tonhalle": {"in": "both", "en": "At the Tonhalle Zürich, presented by the Orpheum Foundation, he performed with <span class=\"nm\">Julia Fischer</span>."},
+  "collaborators": {"in": "both", "en": "Other musicians he has collaborated with include <span class=\"nm\">Jonathan Biss</span>, <span class=\"nm\">Martin Helmchen</span>, <span class=\"nm\">Janine Jansen</span>, and <span class=\"nm\">Tabea Zimmermann</span>."},
+  "recital-cycles": {"in": "both", "en": "His recital work includes complete cycles of the Bach suites and the Beethoven sonatas, the sonatas also on historical instruments with <span class=\"nm\">Arash Rokni</span>."},
+  "familiar-and-new": {"in": "both", "en": "He often sets familiar works beside new or rarely heard ones, casting them in a new light."},
+  "programs": {"in": "pdf", "en": "His programs include <cite>Wie Bitte?</cite>, a concert about repetition and re-hearing, and <cite>Pressure / Druck</cite>, which set music by Hindemith, Shostakovich, and Schoenberg alongside literary texts and silent film scenes prepared with filmmaker Mimi Pfahler."},
+  "curations": {"in": "pdf", "en": "He has curated concerts for Deutschlandfunk’s Raderbergkonzerte and the TICA Festival in Hong Kong."},
+  "desenne": {"in": "both", "en": "The music of the Venezuelan composer and cellist <span class=\"nm\">Paul Desenne</span> has become an ongoing focus, including the German premiere of his <cite>Jaguar Songs</cite><site> in 2024</site>."},
+  "recent-projects": {"in": "site", "en": "Recent projects include <cite>Wie Bitte?</cite> (2026), a concert about repetition and re-hearing with music by Bach, Helena Winkelman, Andrew Moses, and John Adams, as well as concert curations for Deutschlandfunk’s <span class=\"nm\"><a href=\"https://www.deutschlandfunk.de/raderbergkonzerte-100.html\" target=\"_blank\" rel=\"noopener\">Raderbergkonzerte</a></span> and the <span class=\"nm\">TICA Festival</span> in Hong Kong."},
+  "premieres": {"in": "both", "en": "Among his premieres are works by <span class=\"nm\">Andrew Moses</span>, <span class=\"nm\">Chelsea Komschlies</span>, and <span class=\"nm\">Helena Winkelman</span>, including Moses’ <cite>Absconditus</cite> and <cite>Ecstatic Immanence</cite>, which he commissioned<pdf>, as well as Žibuoklė Martinaitytė’s <cite>Spiral Spin</cite> and <cite>Zeitgeber</cite>, the latter at the opening of the Max Planck Center for Physics and Medicine in Erlangen</pdf>."},
+  "martinaityte": {"in": "site", "en": "He has also given two premieres by <span class=\"nm\">Žibuoklė Martinaitytė</span>, <cite>Spiral Spin</cite> and <cite>Zeitgeber</cite>, the latter at the opening of the Max Planck Center for Physics and Medicine in Erlangen in 2024."},
+  "pressure": {"in": "site", "en": "<a href=\"https://www.youtube.com/watch?v=W2--KrUIkkc\" data-title=\"Pressure / Druck: Aftermovie\">Pressure / Druck</a>, a program about the pursuit of power, set music by Hindemith, Shostakovich, and Schoenberg alongside literary texts and silent film scenes prepared with filmmaker <span class=\"nm\">Mimi Pfahler</span>, continuing their earlier collaboration around <a href=\"https://www.youtube.com/watch?v=s_lDfbhrEGc\" data-title=\"Janáček: Pohádka, I. Con moto\">Janáček’s Pohádka</a>."},
+  "courage": {"in": "site", "en": "For the 2026 <span class=\"nm\">Kronberg Festival</span> he curated a program on the theme of courage with actor <span class=\"nm\">Michael Rotschopf</span>, with music by Dawn Avery, Xenakis, and Henze."},
+  "eastman": {"in": "site", "en": "At <span class=\"nm\">New World Symphony</span>, he performed Julius Eastman’s <cite>The Holy Presence of Joan d’Arc</cite> with the orchestra’s cello section and <span class=\"nm\">Kyle Marshall Choreography</span>."},
+  "recording-haydn": {"in": "site", "en": "Oliver’s recordings include Haydn’s Cello Concerto in D major with the <span class=\"nm\">San Francisco Symphony</span> and <span class=\"nm\">Michael Tilson Thomas</span>, released by Warner Classics as part of highlights from Tilson Thomas’s final season as music director."},
+  "recording-frame": {"in": "site", "en": "His debut album with pianist <span class=\"nm\">Xiaohui Yang</span>, <a href=\"https://www.youtube.com/watch?v=FBCgctRSBBs\" data-title=\"Frame of Mind: album trailer\">Frame of Mind</a> (2020), pairs the two cello sonatas of Gabriel Fauré with Leoš Janáček’s <cite>Pohádka (Fairy Tale)</cite>."},
+  "recording-triple": {"in": "site", "en": "In 2026 the <span class=\"nm\">Mannheimer Philharmoniker</span> released his recording of Beethoven’s Triple Concerto with violinist <span class=\"nm\">Dora Bratchkova</span>, pianist <span class=\"nm\">Olga Zado</span>, and conductor <span class=\"nm\">Boian Videnoff</span>."},
+  "recordings-short": {"in": "pdf", "en": "Oliver’s recordings include Haydn’s Cello Concerto in D major with the San Francisco Symphony and Michael Tilson Thomas, released by Warner Classics; <cite>Frame of Mind</cite>, his debut album with pianist Xiaohui Yang, pairing the two cello sonatas of Fauré with Janáček’s <cite>Pohádka</cite>; and Beethoven’s Triple Concerto with the Mannheimer Philharmoniker, released in 2026."},
+  "broadcasts": {"in": "site", "en": "Broadcasts include PBS’s <cite>Now Hear This</cite>, NPR’s <cite>From the Top</cite>, WQXR, and German radio including WDR, Deutschlandfunk, HR, and ARD, as well as the interview series <cite>Living the Classical Life</cite>."},
+  "broadcasts-short": {"in": "pdf", "en": "He has been heard on PBS, NPR’s <cite>From the Top</cite>, WQXR, and German radio, and has given masterclasses at institutions including Brown University and Hong Kong University."},
+  "masterclasses": {"in": "site", "en": "In addition to regular teaching and performances in public schools, he has given masterclasses across the US and abroad, at institutions including Brown University and Hong Kong University, and has mentored young chamber musicians at the YARO Exzellenz Forum in Rostock and the <span class=\"nm\">Janigro Festival</span>."},
+  "mit-musik-2027": {"in": "site", "en": "In 2027 he will be a chamber music mentor for Kronberg Academy’s Mit Musik – Miteinander."},
+  "studies": {"in": "both", "en": "Born into a family of musicians, he studied with <span class=\"nm\">Clive Greensmith</span> at the <span class=\"nm\">Colburn School</span> and with <span class=\"nm\">Carter Brey</span>, <span class=\"nm\">Pamela Frank</span>, and <span class=\"nm\">Peter Wiley</span> at the <span class=\"nm\">Curtis Institute of Music</span>."},
+  "chicago-debut": {"in": "both", "en": "Early recognition came when he was invited, through open audition, to perform Strauss’s <cite>Don Quixote</cite> on the <span class=\"nm\">Chicago Symphony Orchestra</span>’s Family Matinee Series."},
+  "curtis-inquirer": {"in": "both", "en": "He performed the work the same season with the <span class=\"nm\">Curtis Symphony Orchestra</span>, and the <cite>Philadelphia Inquirer</cite> praised playing that took on “deeply moving vocal inflections in extreme ranges” with “all the depth of an established soloist.”"},
+  "kronberg": {"in": "both", "en": "In 2026 he completed the Professional Studies Program at <span class=\"nm\">Kronberg Academy</span><site>, where he studied</site> with <span class=\"nm\">Frans Helmerson</span><pdf>,</pdf> with the support of the Nanno Lenz Patronage."},
+  "prizes": {"in": "pdf", "en": "His prizes include the Verbier Festival’s Prix Jean-Nicolas Firmenich and awards at the Lutosławski International Cello Competition, and in 2025 he was selected for the Orpheum Foundation’s program for young soloists."},
+  "janigro-cello": {"in": "both", "en": "He plays a Guadagnini cello that once belonged to the Italian cellist Antonio Janigro, on loan from the Janigro family."}
+ },
+ "site": {
+  "orchestras": [
+   ["intro", "orchestras", "conductors"],
+   ["concerto-repertoire", "sfcv-debut"]
+  ],
+  "chamber": [
+   ["festivals"],
+   ["uchida-tour", "carnegie-return", "tonhalle", "collaborators"]
+  ],
+  "repertoire": [
+   ["recital-cycles", "familiar-and-new", "desenne"],
+   ["recent-projects", "premieres", "martinaityte"]
+  ],
+  "across": [
+   ["pressure"],
+   ["courage", "eastman"]
+  ],
+  "recordings": [
+   ["recording-haydn", "recording-frame", "recording-triple"],
+   ["broadcasts"]
+  ],
+  "teaching": [
+   ["masterclasses", "mit-musik-2027"]
+  ],
+  "beginnings": [
+   ["studies", "chicago-debut", "curtis-inquirer"],
+   ["kronberg", "janigro-cello"]
+  ]
+ },
+ "pdf": [
+  ["intro", "orchestras", "conductors", "sfcv-debut"],
+  ["festivals", "uchida-tour", "carnegie-return", "tonhalle", "collaborators"],
+  ["recital-cycles", "familiar-and-new", "programs", "curations", "desenne", "premieres"],
+  ["recordings-short", "broadcasts-short"],
+  ["studies", "chicago-debut", "curtis-inquirer", "kronberg", "prizes", "janigro-cello"]
+ ]
+}

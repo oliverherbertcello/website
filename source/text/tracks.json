@@ -1,0 +1,56 @@
+[
+ {
+  "comp": "Gabriel Fauré",
+  "work": {"en": "Cello Sonata No. 1 in D minor, Op. 109"},
+  "mvt": {"en": "III. Final: Allegro commodo"},
+  "with": {"en": "Xiaohui Yang, piano · Frame of Mind"},
+  "short": {"en": "Fauré: Sonata No. 1, III"},
+  "len": 397,
+  "src": "audio/faure-sonata-1-iii.mp3"
+ },
+ {
+  "comp": "Leoš Janáček",
+  "work": {"en": "Pohádka"},
+  "mvt": {"en": "III. Allegro"},
+  "with": {"en": "Xiaohui Yang, piano · Frame of Mind"},
+  "short": {"en": "Janáček: Pohádka, III"},
+  "len": 158,
+  "src": "audio/janacek-pohadka-iii.mp3"
+ },
+ {
+  "comp": "Gabriel Fauré",
+  "work": {"en": "Cello Sonata No. 2 in G minor"},
+  "mvt": {"en": "I. Allegro"},
+  "with": {"en": "Xiaohui Yang, piano · Frame of Mind"},
+  "short": {"en": "Fauré: Sonata No. 2, I"},
+  "len": 360,
+  "src": "audio/faure-sonata-2-i.mp3"
+ },
+ {
+  "comp": "Joseph Haydn",
+  "work": {"en": "Cello Concerto No. 2 in D"},
+  "mvt": {"en": "III. Rondo. Allegro"},
+  "with": {"en": "San Francisco Symphony, Michael Tilson Thomas · Warner Classics"},
+  "short": {"en": "Haydn: Concerto No. 2, III"},
+  "len": 296,
+  "src": "audio/haydn-concerto-2-iii.mp3"
+ },
+ {
+  "comp": "Witold Lutosławski",
+  "work": {"en": "Cello Concerto"},
+  "mvt": {"en": "Complete"},
+  "with": {"en": "Live · Warsaw, 2018"},
+  "short": {"en": "Lutosławski: Cello Concerto"},
+  "len": 1652,
+  "src": "audio/lutoslawski-concerto.mp3"
+ },
+ {
+  "comp": "Paul Desenne",
+  "work": {"en": "Pizziquitiplas"},
+  "mvt": {"en": "for eight cellos"},
+  "with": {"en": "Live, 2025"},
+  "short": {"en": "Desenne: Pizziquitiplas"},
+  "len": 411,
+  "src": "audio/desenne-pizziquitiplas.mp3"
+ }
+]

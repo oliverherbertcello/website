@@ -5,20 +5,61 @@ Live at https://oliverherbertcello.com (Netlify, publishes `public/`). Domain re
 forwards to Oliver's Gmail via ImprovMX (free plan, receive only). Contact form: Netlify Forms, notifications to his Gmail.
 
 ## Editing
-- The whole site is one file: `source/oliver-herbert-dot.html` (all views: home, full calendar, About, Explore pages,
-  Impressum, Privacy; texts, data and styles). Edit this file, never `public/index.html`.
-- Concerts: the `CONCERTS` array, newest first. Each entry:
-  `[start "YYYY-MM-DD", end or "", presenter/title, place, program in one line, details (performers. venue.), presenter URL or ""]`.
-  Upcoming/past and the homepage "next concert" are computed from today's date. Upcoming links read "Details and tickets", past ones "Presenter".
-- Videos: `FILMS`; albums: `ALBUMS`; audio player: `TRACKS` (files in `public/audio/`); Explore: `PROJECTS`.
+The design and the words are kept apart, so English, German and Spanish can share one design.
+- **Design:** `source/oliver-herbert-dot.html` (all views: home, full calendar, About, Explore pages, Impressum, Privacy;
+  markup, styles and script). Where a text goes, it holds a placeholder: `{{key}}` for a text from `page.json`,
+  `{{bio:section n}}` for an About paragraph, `{{data:name}}` for a data list. Never edit `public/index.html`.
+- **Words:** `source/text/`, the one place for every text on the site:
+  - `page.json`: every label, heading, caption, alt text, review and page text, by key (`common.concerts`, `privacy.hosting` …).
+    Values are HTML (entities and inline tags allowed); the few used by the script are plain text.
+  - `concerts.json`, newest first, one entry per concert: `start` "YYYY-MM-DD", `end` or "", `title`, `place`, `program`
+    (one line), `details` (performers. venue.), `url` (presenter page or ""), optional `link` (label for that link).
+    Upcoming/past and the homepage "next concert" are computed from today's date. Upcoming links read "Details and tickets", past ones "Presenter".
+  - `films.json` (videos), `albums.json`, `tracks.json` (audio player; files in `public/audio/`), `projects.json` (Explore pages), `chrono.json` (timeline).
+  - `bio.json`: the biography, shared by the About page and the Biography PDF (below).
+- **A text that can differ by language** is an object:
+  `{"en": "Concerts", "de": "Konzerte", "de_from": "Concerts", "es": "Conciertos", "es_from": "Concerts"}`.
+  `de_from` and `es_from` hold the English each translation was made from. A plain string (a name, date, link or file name)
+  is the same in every language; wrap it as `{"en": …}` the day it needs a translation.
 - Images in `public/img/`, fonts in `public/webfonts/` (self-hosted; no Google requests), downloads in `public/files/`.
 
+## How a text change reaches every language and the PDF
+1. Change the English (`"en"`) in `source/text/`.
+2. In the same edit, update `"de"` and `"es"` beside it, and set `"de_from"` and `"es_from"` to the new English.
+3. Build. A translation whose `*_from` no longer matches its English counts as out of date.
+   `python3 source/gen/build.py --status de` lists each one with the English then, the English now and the German.
+   The build refuses a published language (one in `LANGS`) with any text missing or out of date, so a stale translation cannot go live.
+4. The Biography PDF is rebuilt from the same sentences on every build, so an edit to a shared bio sentence reaches the About page
+   and the PDF, in every language, in one publish.
+
+## The biography: one set of sentences, two versions
+`bio.json` has three parts:
+- `sentences`: each sentence once, with `"in"`: `"site"`, `"pdf"` or `"both"`. Fix a `"both"` sentence once and it changes on the page and in the PDF.
+- `site`: for each About section (orchestras, chamber, repertoire, across, recordings, teaching, beginnings), its paragraphs as
+  lists of sentence ids. The design holds one `{{bio:section n}}` per paragraph, so a new paragraph needs a placeholder there too.
+- `pdf`: the PDF's paragraphs as lists of sentence ids. The PDF is the tighter version.
+
+Inside a sentence: `<site>…</site>` marks words only the page has (such as orchestras left out of the PDF list),
+`<pdf>…</pdf>` words only the PDF has, `<cite>…</cite>` a title (italic in the PDF, plain on the page, as before).
+Names keep `<span class="nm">` (bold on the page, plain in the PDF). The build checks that each sentence's `"in"` matches
+where the layouts use it. Translations keep the same tags.
+
+## The Biography PDF
+`source/gen/bio_pdf.py` draws `public/files/Oliver-Herbert-Biography.pdf` (other languages: the file name in `page.json` `pdf.file`)
+with reportlab: A4, the monogram (taken from the design's footer logo) and name, "Biography", the bio paragraphs, and the footer
+(site · email · "Please do not alter without permission."). Fonts: `source/gen/fonts/`, static copies of the site's own fonts made by
+`make_fonts.py` (titles in a slanted Schibsted, as in the earlier browser-made PDF). Output is deterministic, so the file is only
+rewritten when its text changes. If a language runs long, the type steps down slightly to stay on one page before flowing to a second.
+
 ## Publishing
-1. `NOPUSH=1 source/gen/deploy.sh x` builds `public/index.html` (adds the head: title, description, link previews, schema).
+1. `NOPUSH=1 source/gen/deploy.sh x` runs `source/gen/build.py`: builds `public/index.html` (adds the head: title, description,
+   link previews, schema) and the Biography PDF, and checks the bio layout, the translations of published languages and em-dashes.
 2. `python3 source/gen/check.py` must print ALL CLEAR (accessibility on home/calendar/About, no failed requests,
-   no broken images, no script errors, no em-dashes).
+   no broken images, no script errors, no em-dashes). It needs Playwright's Chromium, which cannot be downloaded in Claude's
+   cloud sessions; there, check instead that the build passes, `node --check` accepts the page script, and no local file is missing.
 3. `source/gen/deploy.sh "what changed"` builds, commits and pushes. Netlify publishes in about a minute.
    Netlify builds only when `public/` or `netlify.toml` changes (saves build credits). Batch changes; don't redeploy needlessly.
+   Needs Python 3 with reportlab.
 
 ## House rules (from Oliver)
 - No em-dashes. Short-to-medium sentences. Facts over adjectives; direct, never pretentious.
@@ -26,12 +67,14 @@ forwards to Oliver's Gmail via ImprovMX (free plan, receive only). Contact form:
 - Uncropped photos where possible. Don't highlight Kronberg Academy in captions. No "based in X".
 - No postal address in the Impressum (his decision, risk accepted).
 
-## Planned next: German and Spanish (decided 2 Nov 2026)
+## German and Spanish (decided 2 Nov 2026; restructure done 19 Dec 2026, translations not started)
 - Spanish: neutral Latin American. German: the restrained register of German concert programs.
   Translate for meaning and register, not word for word; keep a glossary so recurring terms stay uniform.
-- Everything is translated, including the Explore program notes.
+- Everything is translated, including the Explore program notes. The Impressum stays German in every language.
 - Press quotes: original language plus translation, without crowding (decide the cleanest display).
 - Language switcher EN · DE · ES in the top bar and menu; must not crowd the phone header next to the player pill.
-- Architecture plan: move every text into one table with en/de/es side by side; each translation stores the English
-  it was made from, so a changed English line flags its translations; /de/ and /es/ are built from the same design;
-  hreflang tags. English-only stays possible: stop building /de/ and /es/ and redirect them to /.
+- Done: every text is in `source/text/` with room for `de`/`es` beside the English, and translations remember their English.
+  The build makes `/de/` and `/es/` from the same design (asset paths one folder up, `lang`, canonical and hreflang tags)
+  once they are in `LANGS` (`LANGS="en de es"`, in build.py or the environment). English only stays possible: keep `LANGS="en"`.
+- Still to do when translations come: the language switcher; date order per language (month names are `date.*` in `page.json`,
+  but "9 Apr" order is in the script's `when()`); a look at `/de/` in a browser; sitemap entries.

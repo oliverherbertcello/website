@@ -1,0 +1,957 @@
+[
+ {
+  "start": "2027-04-09",
+  "end": "2027-04-11",
+  "title": {"en": "Kronberg Academy: Mit Musik – Miteinander"},
+  "place": {"en": "Kronberg"},
+  "program": {"en": "Chamber music workshop, as tutor"},
+  "details": {"en": "A weekend workshop for prizewinners of Jugend musiziert, prima la musica and the Swiss Youth Music Competition, with Sarah Jégou-Sageman and Sara Ferrández as fellow tutors. Public rehearsals in the Carl Bechstein Saal; workshop concert on 11 April, 3 pm, Großer Saal, Casals Forum."},
+  "url": "https://www.kronbergacademy.de/en/concerts-projects/calendar/detail/werkstattkonzert-11-04-2027"
+ },
+ {
+  "start": "2027-03-18",
+  "end": "",
+  "title": {"en": "Chamber Music Society of Palm Beach"},
+  "place": {"en": "West Palm Beach, Florida"},
+  "program": {"en": "Beethoven and Dvořák string quintets"},
+  "details": {"en": "Beethoven: String Quintet in C major, Op. 29. Dvořák: String Quintet No. 3 in E-flat, Op. 97 “American”. With Karen Gomyo, Arnaud Sussmann, Matthew Lipman and Ettore Causa. Kravis Center."},
+  "url": "https://www.cmspb.org/event/beethoven-dvorak/"
+ },
+ {
+  "start": "2027-03-07",
+  "end": "",
+  "title": {"en": "Kulturkreis Springe"},
+  "place": {"en": "Springe, Germany"},
+  "program": {"en": "Brücken: recital with Martin Klett, piano"},
+  "details": {"en": "Beethoven: Sonata in F major, Op. 5 No. 1. Debussy: Sonata in D minor. Bach: Sonata in G minor, BWV 1029. Bridge: Sonata in D minor. Jagdschloss Springe."},
+  "url": "https://kulturkreis-springe.de/portfolio-item/bruecken/"
+ },
+ {
+  "start": "2027-02-12",
+  "end": "",
+  "title": {"en": "Details to be announced"},
+  "place": {"en": "Wrocław, Poland"},
+  "program": "",
+  "details": "",
+  "url": ""
+ },
+ {
+  "start": "2027-02-06",
+  "end": "",
+  "title": {"en": "Berlin Confidential: An evening with Christian Jost"},
+  "place": {"en": "Berlin"},
+  "program": {"en": "World premiere: Christian Jost, Die Marquise von O...."},
+  "details": {"en": "A mono-opera for soprano and eight cellos, after Kleist. With Anna Lena Elbert, soprano. Also works by Villa-Lobos. Villa Elisabeth."},
+  "url": "https://www.berlinconfidential.de/"
+ },
+ {
+  "start": "2027-01-10",
+  "end": "2027-01-17",
+  "title": {"en": "Festival de Musique de Saint-Barthélemy"},
+  "place": {"en": "St. Barthélemy"},
+  "program": {"en": "Saint-Saëns: Cello Concerto No. 1"},
+  "details": {"en": "With the Festival Orchestra. Further programs to be announced."},
+  "url": ""
+ },
+ {
+  "start": "2026-12-15",
+  "end": "2026-12-20",
+  "title": {"en": "Vašulka Kitchen Brno"},
+  "place": {"en": "Brno, Czech Republic"},
+  "program": {"en": "Residency with composer Andrew Moses"},
+  "details": {"en": "A collaboration with Andrew Moses during his residency at the center for new media art."},
+  "url": "https://vasulkakitchen.org/",
+  "link": {"en": "Website"}
+ },
+ {
+  "start": "2026-11-14",
+  "end": "2026-11-16",
+  "title": {"en": "Santa Rosa Symphony"},
+  "place": {"en": "Rohnert Park, California"},
+  "program": {"en": "Saint-Saëns: Cello Concerto No. 1"},
+  "details": {"en": "Francesco Lecce-Chong, conductor. Weill Hall, Green Music Center, Sonoma State University."},
+  "url": "https://www.srsymphony.org/event/echoes-of-innocence/"
+ },
+ {
+  "start": "2026-11-01",
+  "end": "",
+  "title": {"en": "Noe Music"},
+  "place": {"en": "San Francisco"},
+  "program": {"en": "Smith · Schnittke · Beethoven"},
+  "details": {"en": "Gabriella Smith: Carrot Revolution. Schnittke: String Quartet No. 3. Beethoven: String Quartet in B-flat, Op. 130, with the Grosse Fuge. With Alexi Kenney, Owen Dalby and Milena Pajaro-van de Stadt. Noe Valley Ministry."},
+  "url": "https://www.noemusic.org/"
+ },
+ {
+  "start": "2026-10-04",
+  "end": "",
+  "title": {"en": "Kronberg Festival: Barock Gala, Cello Stravaganza"},
+  "place": {"en": "Kronberg"},
+  "program": {"en": "C.P.E. Bach: Cello Concerto in B-flat"},
+  "details": {"en": "Reinhard Goebel, conductor. Casals Forum."},
+  "url": "https://festival.kronbergacademy.de/"
+ },
+ {
+  "start": "2026-09-29",
+  "end": "",
+  "title": {"en": "Kronberg Festival: Löwenherz"},
+  "place": {"en": "Kronberg"},
+  "program": {"en": "Erzähl mir von Courage"},
+  "details": {"en": "Solo cello works by Casals, Dawn Avery, Henze and Xenakis, woven into a literary collage with the actor Michael Rotschopf. Casals Forum."},
+  "url": "https://festival.kronbergacademy.de/"
+ },
+ {
+  "start": "2026-09-13",
+  "end": "2026-09-20",
+  "title": {"en": "Utah Chamber Music Festival"},
+  "place": {"en": "Logan, Salt Lake City, Provo, St. George, Park City"},
+  "program": {"en": "Schubert · Brahms · Schoenberg · Ravel"},
+  "details": {"en": "Six concerts with Martin Helmchen, William Hagen, Stephen Waarts, Milena Pajaro-van de Stadt and others: Schubert Piano Trio in E-flat, Brahms String Quintet No. 2 and Piano Quintet, Schoenberg Verklärte Nacht, Schumann Fantasiestücke, Ravel Sonata for Violin and Cello."},
+  "url": "https://www.ucmf.org/"
+ },
+ {
+  "start": "2026-08-14",
+  "end": "2026-08-16",
+  "title": {"en": "Tippet Rise Art Center"},
+  "place": {"en": "Fishtail, Montana"},
+  "program": {"en": "Schubert Octet · Beethoven Septet · Tabakova"},
+  "details": {"en": "Tabakova: Moreni. Beethoven: Septet in E-flat, Op. 20, with works by Caroline Shaw and Svante Henryson, at the Domo. Schubert: Octet in F, D. 803. With Yasmina Spiegelberg, Stephen Waarts, Yura Lee, Natalie Loughran and others. The Olivier Music Barn."},
+  "url": "https://tippetrise.org/"
+ },
+ {
+  "start": "2026-07-23",
+  "end": "",
+  "title": {"en": "Copenhagen Summer Festival"},
+  "place": {"en": "Copenhagen"},
+  "program": {"en": "Bach: Goldberg Variations for string trio"},
+  "details": {"en": "Cloud String Trio, with Claire Wells, violin, and Nicholas Swensen, viola. Kunsthal Charlottenborg."},
+  "url": "https://www.copenhagensummerfestival.dk/en"
+ },
+ {
+  "start": "2026-07-14",
+  "end": "",
+  "title": {"en": "ChamberFest West"},
+  "place": {"en": "Calgary"},
+  "program": {"en": "Season 5: Continental Drifts"},
+  "details": "",
+  "url": "https://chamberfestwest.com/"
+ },
+ {
+  "start": "2026-06-22",
+  "end": "2026-06-29",
+  "title": {"en": "ChamberFest Cleveland"},
+  "place": {"en": "Cleveland"},
+  "program": {"en": "Season 14: Continental Drifts"},
+  "details": {"en": "Including a concert at the Chautauqua Institution."},
+  "url": "https://chamberfestcleveland.com/"
+ },
+ {
+  "start": "2026-06-17",
+  "end": "",
+  "title": {"en": "Grant Park Music Festival"},
+  "place": {"en": "Chicago"},
+  "program": {"en": "Shostakovich: Cello Concerto No. 1"},
+  "details": {"en": "Giancarlo Guerrero, conductor. Jay Pritzker Pavilion."},
+  "url": "https://www.grantparkmusicfestival.com/"
+ },
+ {
+  "start": "2026-05-30",
+  "end": "2026-05-31",
+  "title": {"en": "Marin Symphony"},
+  "place": {"en": "San Rafael, California"},
+  "program": {"en": "Shostakovich: Cello Concerto No. 1"},
+  "details": {"en": "Fawzi Haimor, conductor. Three performances. Marin Veterans’ Memorial Auditorium."},
+  "url": "https://marinsymphony.org/"
+ },
+ {
+  "start": "2026-05-19",
+  "end": "",
+  "title": {"en": "Carnegie Hall, Zankel Hall"},
+  "place": {"en": "New York"},
+  "program": {"en": "The complete Brahms piano quartets"},
+  "details": {"en": "With Kirill Gerstein and the Young Soloists of the Kronberg Academy."},
+  "url": "https://www.carnegiehall.org/Calendar/2026/05/19/Soloists-of-the-Kronberg-Academy-Kirill-Gerstein-Piano-0700PM"
+ },
+ {
+  "start": "2026-05-13",
+  "end": "",
+  "title": {"en": "Studio Teatr"},
+  "place": {"en": "Warsaw"},
+  "program": {"en": "Chamber music"},
+  "details": {"en": "With Veriko Tchumburidze, Claire Wells and Piotr Szumiel. Palace of Culture and Science."},
+  "url": "https://teatrstudio.pl/"
+ },
+ {
+  "start": "2026-04-26",
+  "end": "",
+  "title": {"en": "FreundschaftsSpiele III: Christian Tetzlaff & Friends"},
+  "place": {"en": "Kronberg"},
+  "program": {"en": "Widmann · Bartók · Brahms"},
+  "details": {"en": "Widmann: String Quartet No. 2 “Choralquartett”. Bartók: from 44 Duos. Brahms: Piano Trio No. 3 in C minor, Op. 101. With Christian Tetzlaff, Hana Chang, Julian Rhee, Charlotte Spruit, Dmytro Udovychenko, Brian Isaacs, Benjamin Kruithof and Kiveli Dörken. Casals Forum."},
+  "url": "https://www.kronbergacademy.de/"
+ },
+ {
+  "start": "2026-04-17",
+  "end": "",
+  "title": {"en": "Capital Region Classical: Spring Benefit"},
+  "place": {"en": "Schenectady, New York"},
+  "program": {"en": "Solo recital"},
+  "details": "",
+  "url": ""
+ },
+ {
+  "start": "2026-04-12",
+  "end": "",
+  "title": {"en": "Elgin Symphony"},
+  "place": {"en": "Elgin, Illinois"},
+  "program": {"en": "Schumann: Cello Concerto"},
+  "details": {"en": "Chad Goodman, conductor. The Hemmens."},
+  "url": "https://elginsymphony.org/"
+ },
+ {
+  "start": "2026-03-25",
+  "end": "",
+  "title": {"en": "Mittwochskonzerte"},
+  "place": {"en": "Kronberg"},
+  "program": {"en": "Wie Bitte?: a curated program"},
+  "details": {"en": "Casals Forum."},
+  "url": "https://www.kronbergacademy.de/"
+ },
+ {
+  "start": "2026-03-05",
+  "end": "",
+  "title": {"en": "Bach im Fluss: Marcel Ponseele"},
+  "place": {"en": "Kronberg"},
+  "program": {"en": "Bach: Suite No. 5 in C minor"},
+  "details": {"en": "Casals Forum."},
+  "url": "https://www.kronbergacademy.de/"
+ },
+ {
+  "start": "2026-02-27",
+  "end": "2026-02-28",
+  "title": {"en": "Amarillo Symphony"},
+  "place": {"en": "Amarillo, Texas"},
+  "program": {"en": "John Williams: Cello Concerto"},
+  "details": {"en": "George Jackson, conductor. Globe-News Center for the Performing Arts."},
+  "url": "https://www.amarillosymphony.org/"
+ },
+ {
+  "start": "2026-02-06",
+  "end": "",
+  "title": {"en": "Macalester College, Mairs Concert Hall"},
+  "place": {"en": "St. Paul, Minnesota"},
+  "program": {"en": "Dawn Avery · Passamaquoddy music · Dvořák"},
+  "details": {"en": "Music by Dawn Avery, Passamaquoddy traditional music, and Dvořák: String Sextet."},
+  "url": "https://www.macalester.edu/"
+ },
+ {
+  "start": "2026-01-31",
+  "end": "",
+  "title": {"en": "Brahms Piano Quartets"},
+  "place": {"en": "Kronberg"},
+  "program": {"en": "With Kirill Gerstein and the Young Soloists of the Kronberg Academy"},
+  "details": {"en": "Casals Forum."},
+  "url": "https://www.kronbergacademy.de/"
+ },
+ {
+  "start": "2026-01-10",
+  "end": "",
+  "title": {"en": "Festival de Musique de Saint-Barthélemy"},
+  "place": {"en": "St. Barthélemy"},
+  "program": "",
+  "details": "",
+  "url": ""
+ },
+ {
+  "start": "2025-12-13",
+  "end": "2025-12-15",
+  "title": {"en": "Martin Helmchen & Friends"},
+  "place": {"en": "Kronberg"},
+  "program": {"en": "Dvořák: Piano Quartet in E-flat"},
+  "details": {"en": "With Martin Helmchen, Antje Weithaas and Brian Isaacs. Casals Forum."},
+  "url": "https://www.kronbergacademy.de/"
+ },
+ {
+  "start": "2025-11-29",
+  "end": "",
+  "title": {"en": "Württembergisches Kammerorchester Heilbronn"},
+  "place": {"en": "Kronberg"},
+  "program": {"en": "Lutosławski: Grave"},
+  "details": {"en": "Concerti Brillanti series. Casals Forum."},
+  "url": "https://www.kronbergacademy.de/"
+ },
+ {
+  "start": "2025-11-19",
+  "end": "",
+  "title": {"en": "Philadelphia Chamber Music Society"},
+  "place": {"en": "Philadelphia"},
+  "program": {"en": "Haydn · Schumann · Schubert"},
+  "details": {"en": "Haydn: Piano Trio Hob. XV:22. Schumann: Canonic Etudes. Schubert: Piano Trio in E-flat, D. 929. With Alexi Kenney, violin, and Eric Lu, piano."},
+  "url": "https://www.pcmsconcerts.org/"
+ },
+ {
+  "start": "2025-11-15",
+  "end": "2025-11-24",
+  "title": {"en": "Musicians from Marlboro tour"},
+  "place": {"en": "London (Ontario), Brattleboro, Washington, New York, Greenwich"},
+  "program": {"en": "Including Carnegie Hall, Weill Recital Hall"},
+  "details": {"en": "Western University, London, Ontario (15 Nov). Brattleboro Music Center (17 Nov). Freer Gallery, National Museum of Asian Art, Washington (20 Nov). Weill Recital Hall, Carnegie Hall, New York (22 Nov). Friends Performing Arts Series, Greenwich (24 Nov)."},
+  "url": "https://www.marlboromusic.org/"
+ },
+ {
+  "start": "2025-10-05",
+  "end": "",
+  "title": {"en": "Sarasota Orchestra"},
+  "place": {"en": "Sarasota, Florida"},
+  "program": {"en": "Tchaikovsky: Rococo Variations (original version)"},
+  "details": {"en": "Giancarlo Guerrero, conductor."},
+  "url": "https://www.sarasotaorchestra.org/"
+ },
+ {
+  "start": "2025-09-15",
+  "end": "",
+  "title": {"en": "IMS Prussia Cove: Open Chamber Music"},
+  "place": {"en": "Cornwall"},
+  "program": "",
+  "details": "",
+  "url": "https://www.i-m-s.org.uk/"
+ },
+ {
+  "start": "2025-08-10",
+  "end": "",
+  "title": {"en": "Moritzburg Festival"},
+  "place": {"en": "Moritzburg, Germany"},
+  "program": {"en": "Three weeks of chamber music"},
+  "details": "",
+  "url": "https://www.moritzburgfestival.de/"
+ },
+ {
+  "start": "2025-07-14",
+  "end": "",
+  "title": {"en": "ChamberFest West"},
+  "place": {"en": "Calgary"},
+  "program": "",
+  "details": "",
+  "url": "https://chamberfestwest.com/"
+ },
+ {
+  "start": "2025-07-07",
+  "end": "",
+  "title": {"en": "Festival Janigro"},
+  "place": {"en": "Montagano, Italy"},
+  "program": {"en": "Performances and teaching"},
+  "details": "",
+  "url": ""
+ },
+ {
+  "start": "2025-06-16",
+  "end": "",
+  "title": {"en": "ChamberFest Cleveland"},
+  "place": {"en": "Cleveland"},
+  "program": {"en": "Schubert · Schoenberg · Errollyn Wallen"},
+  "details": "",
+  "url": "https://chamberfestcleveland.com/"
+ },
+ {
+  "start": "2025-05-17",
+  "end": "",
+  "title": {"en": "Tonhalle Zürich"},
+  "place": {"en": "Zurich"},
+  "program": {"en": "Schubert: String Quintet and “Trout” Quintet"},
+  "details": {"en": "With Julia Fischer and others."},
+  "url": "https://www.tonhalle-orchester.ch/"
+ },
+ {
+  "start": "2025-04-27",
+  "end": "",
+  "title": {"en": "Nashville Symphony"},
+  "place": {"en": "Nashville"},
+  "program": {"en": "Tchaikovsky: Rococo Variations (original version)"},
+  "details": {"en": "Giancarlo Guerrero, conductor. Schermerhorn Symphony Center."},
+  "url": "https://www.nashvillesymphony.org/"
+ },
+ {
+  "start": "2025-03-19",
+  "end": "",
+  "title": {"en": "Mittwochskonzerte"},
+  "place": {"en": "Kronberg"},
+  "program": {"en": "A curated program"},
+  "details": "",
+  "url": "https://www.kronbergacademy.de/"
+ },
+ {
+  "start": "2025-02-28",
+  "end": "",
+  "title": {"en": "Tabea Zimmermann & Friends"},
+  "place": {"en": "Kronberg"},
+  "program": {"en": "Chamber music"},
+  "details": {"en": "With Tabea Zimmermann, Kanneh-Mason, Hoppe and Kronberg Academy students. Casals Forum."},
+  "url": "https://www.kronbergacademy.de/"
+ },
+ {
+  "start": "2025-02-23",
+  "end": "",
+  "title": {"en": "Omaha Symphony"},
+  "place": {"en": "Omaha"},
+  "program": {"en": "Dvořák: Cello Concerto"},
+  "details": {"en": "Alasdair Neale, conductor. Holland Performing Arts Center."},
+  "url": "https://www.omahasymphony.org/"
+ },
+ {
+  "start": "2025-01-26",
+  "end": "",
+  "title": {"en": "New World Symphony: The Chamber Cello"},
+  "place": {"en": "Miami Beach"},
+  "program": {"en": "García · Yi · Desenne · Brahms"},
+  "details": {"en": "García: Prohibido. Yi: Suite for Cello and Chamber Winds. Desenne: Pizziquitiplas. Brahms: Piano Trio No. 1. New World Center."},
+  "url": "https://www.nws.edu/"
+ },
+ {
+  "start": "2025-01-17",
+  "end": "",
+  "title": {"en": "St Barts Music Festival"},
+  "place": {"en": "St. Barthélemy"},
+  "program": "",
+  "details": "",
+  "url": ""
+ },
+ {
+  "start": "2024-12-26",
+  "end": "",
+  "title": {"en": "Internationaal Kamermuziekfestival Utrecht"},
+  "place": {"en": "Utrecht"},
+  "program": {"en": "Including Gubaidulina: In Croce"},
+  "details": {"en": "With Janine Jansen and friends."},
+  "url": ""
+ },
+ {
+  "start": "2024-12-08",
+  "end": "",
+  "title": {"en": "Mihaela Martin, Frans Helmerson & Friends"},
+  "place": {"en": "Kronberg"},
+  "program": {"en": "Chamber music"},
+  "details": {"en": "Casals Forum."},
+  "url": "https://www.kronbergacademy.de/"
+ },
+ {
+  "start": "2024-11-24",
+  "end": "",
+  "title": {"en": "Hindemith Tage Hanau"},
+  "place": {"en": "Hanau, Germany"},
+  "program": {"en": "With Tabea Zimmermann"},
+  "details": "",
+  "url": ""
+ },
+ {
+  "start": "2024-11-19",
+  "end": "",
+  "title": {"en": "Deutschlandfunk Raderbergkonzerte"},
+  "place": {"en": "Cologne"},
+  "program": {"en": "Desenne · Crawford Seeger · Villa-Lobos · Fauré"},
+  "details": {"en": "A program curated by Oliver Herbert, with Kronberg Academy scholarship holders. Kammermusiksaal, Deutschlandfunk."},
+  "url": "https://www.deutschlandfunk.de/raderbergkonzerte-100.html"
+ },
+ {
+  "start": "2024-11-13",
+  "end": "",
+  "title": {"en": "Carnegie Hall: Chamber Sessions"},
+  "place": {"en": "New York"},
+  "program": {"en": "Schumann · Kurtág · Beethoven"},
+  "details": {"en": "Schumann: Piano Quartet. Kurtág. Beethoven: Piano Trio, Op. 70 No. 2. With Mitsuko Uchida, Stephanie Zyzak and Beth Guterman Chu."},
+  "url": "https://www.carnegiehall.org/"
+ },
+ {
+  "start": "2024-11-10",
+  "end": "",
+  "title": {"en": "Capital Region Classical"},
+  "place": {"en": "Albany, New York"},
+  "program": {"en": "With Mitsuko Uchida and Musicians from Marlboro"},
+  "details": {"en": "Schumann: Piano Quartet, Op. 47. Kurtág. Beethoven: Piano Trio, Op. 70 No. 2."},
+  "url": ""
+ },
+ {
+  "start": "2024-11-09",
+  "end": "",
+  "title": {"en": "Philadelphia Chamber Music Society"},
+  "place": {"en": "Philadelphia"},
+  "program": "",
+  "details": "",
+  "url": "https://www.pcmsconcerts.org/"
+ },
+ {
+  "start": "2024-10-13",
+  "end": "",
+  "title": {"en": "Mannheimer Philharmoniker"},
+  "place": {"en": "Mannheim"},
+  "program": {"en": "Beethoven: Triple Concerto"},
+  "details": {"en": "With Dora Bratchkova, violin, and Olga Zado, piano. Boian Videnoff, conductor. Rosengarten."},
+  "url": "https://www.mannheimerphilharmoniker.de/"
+ },
+ {
+  "start": "2024-09-20",
+  "end": "",
+  "title": {"en": "Max-Planck-Zentrum für Physik und Medizin"},
+  "place": {"en": "Erlangen, Germany"},
+  "program": {"en": "Inauguration concert"},
+  "details": "",
+  "url": ""
+ },
+ {
+  "start": "2024-09-07",
+  "end": "",
+  "title": {"en": "ARD International Music Competition"},
+  "place": {"en": "Munich"},
+  "program": "",
+  "details": "",
+  "url": "https://www.br.de/ard-musikwettbewerb/"
+ },
+ {
+  "start": "2024-08-22",
+  "end": "",
+  "title": {"en": "Sion Festival"},
+  "place": {"en": "Sion, Switzerland"},
+  "program": {"en": "Kodály · Dvořák · Arensky"},
+  "details": {"en": "With Janine Jansen. Théâtre de Valère."},
+  "url": "https://www.sion-festival.ch/"
+ },
+ {
+  "start": "2024-07-14",
+  "end": "",
+  "title": {"en": "Marlboro Music Festival"},
+  "place": {"en": "Marlboro, Vermont"},
+  "program": "",
+  "details": {"en": "Persons Auditorium."},
+  "url": "https://www.marlboromusic.org/"
+ },
+ {
+  "start": "2024-06-23",
+  "end": "",
+  "title": {"en": "Caramoor"},
+  "place": {"en": "Katonah, New York"},
+  "program": {"en": "Mendelssohn · Brahms"},
+  "details": {"en": "Mendelssohn: String Quintet No. 2, Op. 87. Brahms: Piano Quartet No. 3, Op. 60."},
+  "url": "https://caramoor.org/"
+ },
+ {
+  "start": "2024-06-13",
+  "end": "2024-06-18",
+  "title": {"en": "ChamberFest Cleveland"},
+  "place": {"en": "Cleveland"},
+  "program": {"en": "Five programs"},
+  "details": {"en": "Sacred and Profane. Mystical Reveries. Fantastic Tales. Music on the Path. Cello Dualities."},
+  "url": "https://chamberfestcleveland.com/"
+ },
+ {
+  "start": "2024-06-05",
+  "end": "",
+  "title": {"en": "Curtis on Tour"},
+  "place": {"en": "Paris"},
+  "program": "",
+  "details": "",
+  "url": "https://www.curtis.edu/"
+ },
+ {
+  "start": "2024-05-15",
+  "end": "2024-05-17",
+  "title": {"en": "SWR Schwetzinger Festspiele"},
+  "place": {"en": "Schwetzingen, Germany"},
+  "program": {"en": "Two programs with Tabea Zimmermann"},
+  "details": {"en": "Lamento: Ligeti, Kurtág, Hindemith, Britten, York Bowen. Debussy, Liebowitz, Beethoven."},
+  "url": ""
+ },
+ {
+  "start": "2024-02-24",
+  "end": "2024-03-12",
+  "title": {"en": "Curtis on Tour: String Sextets"},
+  "place": {"en": "Fort Worth, Philadelphia, Davis, Phoenix, Evanston, Bradenton"},
+  "program": "",
+  "details": "",
+  "url": "https://www.curtis.edu/"
+ },
+ {
+  "start": "2024-02-14",
+  "end": "",
+  "title": {"en": "Kronberg Academy: Wo Licht ist…"},
+  "place": {"en": "Kronberg"},
+  "program": "",
+  "details": "",
+  "url": "https://www.kronbergacademy.de/"
+ },
+ {
+  "start": "2024-02-02",
+  "end": "",
+  "title": {"en": "Eugene Symphony"},
+  "place": {"en": "Eugene, Oregon"},
+  "program": {"en": "Dvořák: Cello Concerto"},
+  "details": {"en": "Francesco Lecce-Chong, conductor. Silva Concert Hall, Hult Center."},
+  "url": "https://eugenesymphony.org/"
+ },
+ {
+  "start": "2024-01-25",
+  "end": "",
+  "title": {"en": "Yehudi Menuhin Forum"},
+  "place": {"en": "Bern"},
+  "program": {"en": "Recital with Olga Zado, piano"},
+  "details": {"en": "Lyatoshinsky, Lutosławski, Brahms, Gubaidulina, Schnittke, Shostakovich."},
+  "url": "https://www.menuhin-forum.ch/"
+ },
+ {
+  "start": "2023-12-10",
+  "end": "",
+  "title": {"en": "Capital Region Classical"},
+  "place": {"en": "Schenectady, New York"},
+  "program": "",
+  "details": "",
+  "url": ""
+ },
+ {
+  "start": "2023-12-07",
+  "end": "",
+  "title": {"en": "92nd Street Y"},
+  "place": {"en": "New York"},
+  "program": {"en": "Rachmaninoff: Sonata"},
+  "details": {"en": "With Conrad Tao, piano."},
+  "url": "https://www.92ny.org/"
+ },
+ {
+  "start": "2023-11-17",
+  "end": "",
+  "title": {"en": "Finest Classics"},
+  "place": {"en": "Mannheim"},
+  "program": {"en": "Recital with Olga Zado, piano"},
+  "details": {"en": "Lyatoshinsky, Lutosławski, Brahms, Gubaidulina, Schnittke, Shostakovich."},
+  "url": ""
+ },
+ {
+  "start": "2023-11-10",
+  "end": "",
+  "title": {"en": "Theater Erfurt"},
+  "place": {"en": "Erfurt, Germany"},
+  "program": {"en": "Schnittke: Cello Concerto No. 1"},
+  "details": {"en": "Alexander Prior, conductor."},
+  "url": "https://www.theater-erfurt.de/"
+ },
+ {
+  "start": "2023-09-23",
+  "end": "",
+  "title": {"en": "Kronberg Festival"},
+  "place": {"en": "Kronberg"},
+  "program": {"en": "World premiere: Žibuoklė Martinaitytė"},
+  "details": {"en": "A solo cello work in memoriam Pablo Casals. Casals Forum."},
+  "url": "https://festival.kronbergacademy.de/"
+ },
+ {
+  "start": "2023-08-19",
+  "end": "",
+  "title": {"en": "Krzyżowa Music"},
+  "place": {"en": "Krzyżowa, Poland"},
+  "program": "",
+  "details": "",
+  "url": "https://krzyzowa.pl/en/krzyzowa-music"
+ },
+ {
+  "start": "2023-08-16",
+  "end": "",
+  "title": {"en": "Salt Bay Chamberfest"},
+  "place": {"en": "Damariscotta, Maine"},
+  "program": "",
+  "details": {"en": "Darrows Barn at Round Top Farm."},
+  "url": "https://www.saltbaychamberfest.org/"
+ },
+ {
+  "start": "2023-08-01",
+  "end": "",
+  "title": {"en": "Music in the Vineyards"},
+  "place": {"en": "Napa Valley"},
+  "program": "",
+  "details": "",
+  "url": "https://www.musicinthevineyards.org/"
+ },
+ {
+  "start": "2023-07-26",
+  "end": "",
+  "title": {"en": "La Jolla SummerFest"},
+  "place": {"en": "La Jolla"},
+  "program": "",
+  "details": {"en": "The Baker-Baum Concert Hall, The Conrad."},
+  "url": "https://theconrad.org/"
+ },
+ {
+  "start": "2023-07-17",
+  "end": "",
+  "title": {"en": "ChamberFest West"},
+  "place": {"en": "Calgary"},
+  "program": "",
+  "details": "",
+  "url": "https://chamberfestwest.com/"
+ },
+ {
+  "start": "2023-07-05",
+  "end": "",
+  "title": {"en": "Janigro Festival"},
+  "place": {"en": "Montagano, Italy"},
+  "program": {"en": "With the Zagreb Soloists"},
+  "details": {"en": "Couperin, Hindemith, Vivaldi."},
+  "url": ""
+ },
+ {
+  "start": "2023-06-15",
+  "end": "",
+  "title": {"en": "Romanischer Sommer"},
+  "place": {"en": "Cologne"},
+  "program": {"en": "Bach: Suites No. 2 and No. 3"},
+  "details": "",
+  "url": ""
+ },
+ {
+  "start": "2023-06-06",
+  "end": "",
+  "title": {"en": "Piano Salon Christophori"},
+  "place": {"en": "Berlin"},
+  "program": {"en": "Recital with Olga Zado, piano"},
+  "details": {"en": "Lyatoshinsky, Lutosławski, Brahms, Gubaidulina, Schnittke, Shostakovich."},
+  "url": ""
+ },
+ {
+  "start": "2023-05-29",
+  "end": "",
+  "title": {"en": "Lieder Alive"},
+  "place": {"en": "San Francisco"},
+  "program": {"en": "South American music"},
+  "details": {"en": "With Carlos Ágrada and Esther Rayo."},
+  "url": "https://www.liederalive.org/"
+ },
+ {
+  "start": "2023-05-21",
+  "end": "",
+  "title": {"en": "Bridgehampton Chamber Music Festival"},
+  "place": {"en": "Bridgehampton, New York"},
+  "program": "",
+  "details": {"en": "Bridgehampton Presbyterian Church."},
+  "url": "https://www.bcmf.org/"
+ },
+ {
+  "start": "2023-04-23",
+  "end": "",
+  "title": {"en": "TICA Festival"},
+  "place": {"en": "Hong Kong"},
+  "program": {"en": "World premiere: Andrew Moses"},
+  "details": {"en": "A new work for cello and percussion, with Haruka Fujii. Kwai Tsing Theatre."},
+  "url": ""
+ },
+ {
+  "start": "2023-03-30",
+  "end": "",
+  "title": {"en": "Chamber Music Society of Palm Beach"},
+  "place": {"en": "West Palm Beach, Florida"},
+  "program": "",
+  "details": {"en": "With Alessio Bax, piano, and Arnaud Sussmann, violin."},
+  "url": "https://www.cmspb.org/"
+ },
+ {
+  "start": "2023-03-20",
+  "end": "",
+  "title": {"en": "Jupiter Chamber Players"},
+  "place": {"en": "New York"},
+  "program": {"en": "Haydn · Spohr · Mozart · Farrenc"},
+  "details": {"en": "Good Shepherd Church."},
+  "url": ""
+ },
+ {
+  "start": "2023-03-10",
+  "end": "",
+  "title": {"en": "Orquesta Sinfónica Nacional de Colombia"},
+  "place": {"en": "Bogotá"},
+  "program": "",
+  "details": "",
+  "url": ""
+ },
+ {
+  "start": "2023-02-21",
+  "end": "",
+  "title": {"en": "Jupiter Chamber Players"},
+  "place": {"en": "New York"},
+  "program": "",
+  "details": {"en": "Good Shepherd Church."},
+  "url": ""
+ },
+ {
+  "start": "2023-02-17",
+  "end": "",
+  "title": {"en": "Kravis Center"},
+  "place": {"en": "West Palm Beach, Florida"},
+  "program": {"en": "Recital: Saint-Saëns · Fauré · Rachmaninoff"},
+  "details": "",
+  "url": "https://www.kravis.org/"
+ },
+ {
+  "start": "2023-01-24",
+  "end": "",
+  "title": {"en": "Modelroom Musicales"},
+  "place": {"en": "New York"},
+  "program": {"en": "Beethoven and Dvořák"},
+  "details": {"en": "With Mira Wang, Chad Hoopes and others."},
+  "url": ""
+ },
+ {
+  "start": "2023-01-21",
+  "end": "",
+  "title": {"en": "Knoxville Symphony"},
+  "place": {"en": "Knoxville"},
+  "program": {"en": "Dvořák: Cello Concerto"},
+  "details": {"en": "Lidiya Yankovskaya, conductor. Tennessee Theatre."},
+  "url": "https://www.knoxvillesymphony.com/"
+ },
+ {
+  "start": "2023-01-09",
+  "end": "",
+  "title": {"en": "St Barts Music Festival"},
+  "place": {"en": "St. Barthélemy"},
+  "program": "",
+  "details": "",
+  "url": ""
+ },
+ {
+  "start": "2022-11-13",
+  "end": "",
+  "title": {"en": "Illinois Philharmonic"},
+  "place": {"en": "Park Forest, Illinois"},
+  "program": {"en": "Haydn: Cello Concerto in C"},
+  "details": {"en": "Stilian Kirov, conductor."},
+  "url": "https://ipomusic.org/"
+ },
+ {
+  "start": "2022-10-16",
+  "end": "",
+  "title": {"en": "Amarillo Symphony"},
+  "place": {"en": "Amarillo, Texas"},
+  "program": "",
+  "details": {"en": "Globe-News Center for the Performing Arts."},
+  "url": "https://www.amarillosymphony.org/"
+ },
+ {
+  "start": "2022-09-10",
+  "end": "",
+  "title": {"en": "Capital Region Classical"},
+  "place": {"en": "New Lebanon, New York"},
+  "program": "",
+  "details": "",
+  "url": ""
+ },
+ {
+  "start": "2022-09-03",
+  "end": "",
+  "title": {"en": "Beethoven Sonatas on fortepiano"},
+  "place": {"en": "Cologne"},
+  "program": {"en": "With Arash Rokni, fortepiano"},
+  "details": "",
+  "url": ""
+ },
+ {
+  "start": "2022-08-28",
+  "end": "",
+  "title": {"en": "Rheingau Musik Festival"},
+  "place": {"en": "Mainz"},
+  "program": {"en": "Schubert · Martinů · Mozart"},
+  "details": {"en": "With Chad Hoopes, violin, and Matthew Lipman, viola."},
+  "url": "https://www.rheingau-musik-festival.de/"
+ },
+ {
+  "start": "2022-08-17",
+  "end": "",
+  "title": {"en": "Peninsula Music Festival"},
+  "place": {"en": "Fish Creek, Wisconsin"},
+  "program": {"en": "Shostakovich: Cello Concerto No. 1"},
+  "details": {"en": "Yaniv Dinur, conductor. Door Community Auditorium."},
+  "url": "https://www.musicfestival.com/"
+ },
+ {
+  "start": "2022-06-27",
+  "end": "",
+  "title": {"en": "Marlboro Music"},
+  "place": {"en": "Marlboro, Vermont"},
+  "program": "",
+  "details": {"en": "Persons Auditorium."},
+  "url": "https://www.marlboromusic.org/"
+ },
+ {
+  "start": "2022-05-06",
+  "end": "",
+  "title": {"en": "Queen Elisabeth Competition"},
+  "place": {"en": "Brussels"},
+  "program": "",
+  "details": "",
+  "url": "https://www.concoursreineelisabeth.be/"
+ },
+ {
+  "start": "2022-04-23",
+  "end": "",
+  "title": {"en": "Atlantic Classical Orchestra"},
+  "place": {"en": "Palm Beach, Florida"},
+  "program": {"en": "Tchaikovsky: Rococo Variations (original version)"},
+  "details": {"en": "David Amado, conductor."},
+  "url": "https://atlanticclassicalorchestra.com/"
+ },
+ {
+  "start": "2022-04-13",
+  "end": "",
+  "title": {"en": "Guarneri Hall"},
+  "place": {"en": "Chicago"},
+  "program": {"en": "The complete Beethoven sonatas"},
+  "details": {"en": "Two programs with Xiaohui Yang, piano."},
+  "url": "https://guarnerihall.org/"
+ },
+ {
+  "start": "2022-04-03",
+  "end": "",
+  "title": {"en": "Buffalo Philharmonic"},
+  "place": {"en": "Buffalo"},
+  "program": {"en": "Schumann: Cello Concerto"},
+  "details": {"en": "Elizabeth Schulze, conductor. Kleinhans Music Hall."},
+  "url": "https://bpo.org/"
+ },
+ {
+  "start": "2022-03-26",
+  "end": "",
+  "title": {"en": "Lieder Alive"},
+  "place": {"en": "San Francisco"},
+  "program": {"en": "Recital: Beethoven and Schumann"},
+  "details": {"en": "With Peter Grunberg, piano."},
+  "url": "https://www.liederalive.org/"
+ },
+ {
+  "start": "2022-03-06",
+  "end": "",
+  "title": {"en": "Kitchener-Waterloo Symphony"},
+  "place": {"en": "Kitchener, Canada"},
+  "program": {"en": "Barber: Cello Concerto"},
+  "details": {"en": "Edwin Outwater, conductor. Centre In The Square."},
+  "url": "https://kwsymphony.ca/"
+ },
+ {
+  "start": "2022-02-13",
+  "end": "",
+  "title": {"en": "Rhode Island Philharmonic"},
+  "place": {"en": "Providence"},
+  "program": "",
+  "details": {"en": "The VETS."},
+  "url": "https://www.riphil.org/"
+ },
+ {
+  "start": "2022-02-08",
+  "end": "",
+  "title": {"en": "Jupiter Symphony Chamber Players"},
+  "place": {"en": "New York"},
+  "program": {"en": "Bach: Goldberg Variations (arr. Sitkovetsky)"},
+  "details": {"en": "With Robyn Scott, violin, and Milena Pajaro-van de Stadt, viola. Good Shepherd Church."},
+  "url": ""
+ },
+ {
+  "start": "2022-02-03",
+  "end": "",
+  "title": {"en": "Philadelphia Chamber Music Society"},
+  "place": {"en": "Philadelphia"},
+  "program": "",
+  "details": "",
+  "url": "https://www.pcmsconcerts.org/"
+ }
+]

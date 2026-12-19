@@ -1,0 +1,100 @@
+[
+ {
+  "cover": "haydn",
+  "title": {"en": "Haydn: Cello Concerto No. 2"},
+  "detail": {"en": "Warner Classics"},
+  "with": {"en": "San Francisco Symphony, Michael Tilson Thomas"},
+  "links": [
+   [
+    "Spotify",
+    "https://open.spotify.com/album/6D7xGgS5h4lccHJoCDZwbK"
+   ],
+   [
+    "Apple Music",
+    "https://music.apple.com/us/album/1492174721"
+   ],
+   [
+    "Qobuz",
+    "https://www.qobuz.com/us-en/album/haydn-cello-concerto-no-2-san-francisco-symphony-michael-tilson-thomas-oliver-herbert/f9qrojh7pmzuc"
+   ],
+   [
+    "Amazon Music",
+    "https://www.amazon.com/dp/B082S4SL1L"
+   ],
+   [
+    "Deezer",
+    "https://www.deezer.com/album/125667052"
+   ]
+  ]
+ },
+ {
+  "cover": "album",
+  "title": {"en": "Frame of Mind"},
+  "detail": {"en": "Fauré and Janáček"},
+  "with": {"en": "Xiaohui Yang, piano"},
+  "links": [
+   [
+    "Spotify",
+    "https://open.spotify.com/album/7knKvjQPJtunLibFXkWkjh"
+   ],
+   [
+    "Apple Music",
+    "https://music.apple.com/us/album/frame-of-mind-faur%C3%A9-and-jan%C3%A1%C4%8Dek/1511947144"
+   ],
+   [
+    "Qobuz",
+    "https://www.qobuz.com/us-en/album/frame-of-mind-faure-and-janacek-oliver-herbert-xiaohui-yang/hmempqsm36n6b"
+   ],
+   [
+    "Amazon Music",
+    "https://www.amazon.com/dp/B088PHK93S"
+   ],
+   [
+    "Bandcamp",
+    "https://oliverherbert.bandcamp.com/album/frame-of-mind-faur-and-jan-ek"
+   ]
+  ],
+  "more": {
+   "trailer": [
+    "FBCgctRSBBs",
+    {"en": "Frame of Mind: album trailer"}
+   ],
+   "program": [
+    {"en": "Fauré: Cello Sonata No. 1 in D minor, Op. 109"},
+    {"en": "Janáček: Pohádka (Fairy Tale)"},
+    {"en": "Fauré: Cello Sonata No. 2 in G minor, Op. 117"}
+   ],
+   "text": [
+    {"en": "Frame of Mind, released on 12 June 2020, is Oliver Herbert’s debut album, recorded with pianist Xiaohui Yang. An independent project, it was made with audio engineer Drew Schlegel, producer Ronaldo Rolim and visual artist Jeong Im Yi, who created the original artwork for the cover."}
+   ],
+   "quote": [
+    {"en": "Both Fauré and Janáček’s music is otherworldly, yet profoundly human… My hope is that listeners will be taken by surprise, finding themselves on a journey within their own minds."},
+    "Oliver Herbert"
+   ]
+  }
+ },
+ {
+  "cover": "triple",
+  "title": {"en": "Beethoven: Triple Concerto"},
+  "detail": {"en": "Live · MaPhil Records, 2026"},
+  "with": {"en": "Dora Bratchkova, Olga Zado, Mannheimer Philharmoniker, Boian Videnoff"},
+  "links": [
+   [
+    "Spotify",
+    "https://open.spotify.com/album/704NMp2EFsb3zA2cUThfKV"
+   ],
+   [
+    "Apple Music",
+    "https://music.apple.com/us/album/beethoven-triple-concerto-live/6805485312"
+   ],
+   [
+    "Qobuz",
+    "https://www.qobuz.com/us-en/album/beethoven-triple-concerto-dora-bratchkova-oliver-herbert-olga-zado-mannheimer-philharmoniker-boian-videnoff/q058ria004uf7"
+   ],
+   [
+    "Deezer",
+    "https://www.deezer.com/album/1062698051"
+   ]
+  ]
+ }
+]

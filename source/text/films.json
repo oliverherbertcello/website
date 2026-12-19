@@ -1,0 +1,74 @@
+[
+ {
+  "composer": "Beethoven",
+  "title": {"en": "Triple Concerto"},
+  "detail": {"en": "Live, Mannheimer Philharmoniker, Boian Videnoff"},
+  "with": {"en": "Dora Bratchkova, Olga Zado"},
+  "youtube": "I1UZpmasA6o",
+  "still": "v-triple",
+  "start": 175
+ },
+ {
+  "composer": "Debussy",
+  "title": {"en": "Cello Sonata in D minor"},
+  "detail": {"en": "Live"},
+  "with": {"en": "Martin Klett, piano"},
+  "youtube": "KOMrvubA6X8",
+  "still": "v-debussy",
+  "start": 372
+ },
+ {
+  "composer": "Bach",
+  "title": {"en": "Suite No. 4 in E‑flat major, Prelude"},
+  "detail": {"en": "Live"},
+  "with": "",
+  "youtube": "c3VFHXmxHQk",
+  "still": "v-bach",
+  "start": 0
+ },
+ {
+  "composer": "Schnittke",
+  "title": {"en": "Cello Concerto No. 1, IV"},
+  "detail": {"en": "Live, Philharmonisches Orchester Erfurt, Alexander Prior"},
+  "with": "",
+  "youtube": "ypj1zgKjIx0",
+  "still": "v-schnittke",
+  "start": 0
+ },
+ {
+  "composer": "Beethoven",
+  "title": {"en": "Sonata in G minor, Op. 5 No. 2"},
+  "detail": {"en": "On fortepiano"},
+  "with": {"en": "Arash Rokni, fortepiano"},
+  "youtube": "suTU3-AbS0Q",
+  "still": "v-beethoven",
+  "start": 670
+ },
+ {
+  "composer": "Desenne",
+  "title": {"en": "Jaguar Songs"},
+  "detail": {"en": "For solo cello, live"},
+  "with": "",
+  "youtube": "o55-bh9YSAQ",
+  "still": "v-desenne",
+  "start": 0
+ },
+ {
+  "composer": "Janáček",
+  "title": {"en": "Pohádka, I. Con moto"},
+  "detail": {"en": "Film by Mimi Pfahler"},
+  "with": {"en": "Xiaohui Yang, piano"},
+  "youtube": "s_lDfbhrEGc",
+  "still": "v-pohadka",
+  "start": 0
+ },
+ {
+  "composer": "Pressure / Druck",
+  "title": {"en": "Aftermovie"},
+  "detail": {"en": "Hindemith · Shostakovich · Schoenberg"},
+  "with": "",
+  "youtube": "W2--KrUIkkc",
+  "still": "v-aftermovie",
+  "start": 0
+ }
+]
