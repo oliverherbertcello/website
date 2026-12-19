@@ -89,6 +89,7 @@ rewritten when its text changes. If a language runs long, the type steps down sl
   for each language in `LANGS` (default `"en de es"` in build.py). English only stays possible: `LANGS="en"`.
 - Language switcher: the build writes it from `LANGS` into `{{langs:top}}` (top bar, desktop), `{{langs:menu}}` (the phone menu) and `{{langs:hero}}`
   (phones only: bottom right of the landing photo, level with the next concert; Oliver's pick, 19 Dec 2026),
+  kept above the next-concert link (z-index 2), whose box is as wide as its title and on narrow phones reaches under EN and DE,
   one link per published language, current one marked. With one language it is empty.
   Switching keeps the place (About, Impressum, Privacy, or the section in view) by adding its `#` to the address.
 - A visitor's pick is remembered (`localStorage` "oh-lang", mentioned on the Privacy page): a small script in the head sends a returning

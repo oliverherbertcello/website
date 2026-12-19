@@ -382,10 +382,13 @@ body { --k: 1; --dy: 0px; --mx: 0px; }
 /* Phones: the languages on the landing photo, bottom right, level with the next concert (desktop has them in the top bar) */
 .hero-langs { display: none; }
 @media (max-width: 899px) {
-  .hero-langs { position: absolute; z-index: 1; right: calc(var(--edge) - 12px); bottom: 24px; display: flex; align-items: center; color: var(--paper); font-size: 13px; font-weight: 600; letter-spacing: 0.06em; }
+  .hero-langs { position: absolute; z-index: 2; right: calc(var(--edge) - 12px); bottom: 24px; display: flex; align-items: center; color: var(--paper); font-size: 13px; font-weight: 600; letter-spacing: 0.06em; }
   .hero-langs a { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 40px; opacity: 0.72; touch-action: manipulation; }
   .hero-langs a[aria-current="page"] { opacity: 1; text-decoration: underline 1.5px; text-underline-offset: 5px; }
   .hero-langs .sep { opacity: 0.45; }
+  /* Above the next-concert link, whose box is as wide as its title and would otherwise take the taps;
+     a long place name wraps before it reaches the languages */
+  .hn-where { max-width: calc(100vw - 2 * var(--edge) - 140px); }
 }
 .hn-what { font-family: var(--serif); font-size: var(--fs-lead); line-height: 1.05; }
 .hn-where { display: inline-flex; align-items: center; gap: 12px; font-size: var(--fs-body); }
