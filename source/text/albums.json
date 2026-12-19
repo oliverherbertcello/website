@@ -1,9 +1,9 @@
 [
  {
   "cover": "haydn",
-  "title": {"en": "Haydn: Cello Concerto No. 2", "de": "Haydn: Cellokonzert Nr. 2", "de_from": "Haydn: Cello Concerto No. 2"},
-  "detail": {"en": "Warner Classics", "de": "Warner Classics", "de_from": "Warner Classics"},
-  "with": {"en": "San Francisco Symphony, Michael Tilson Thomas", "de": "San Francisco Symphony, Michael Tilson Thomas", "de_from": "San Francisco Symphony, Michael Tilson Thomas"},
+  "title": {"en": "Haydn: Cello Concerto No. 2", "de": "Haydn: Cellokonzert Nr. 2", "de_from": "Haydn: Cello Concerto No. 2", "es": "Haydn: Concierto para violonchelo n.º 2", "es_from": "Haydn: Cello Concerto No. 2"},
+  "detail": {"en": "Warner Classics", "de": "Warner Classics", "de_from": "Warner Classics", "es": "Warner Classics", "es_from": "Warner Classics"},
+  "with": {"en": "San Francisco Symphony, Michael Tilson Thomas", "de": "San Francisco Symphony, Michael Tilson Thomas", "de_from": "San Francisco Symphony, Michael Tilson Thomas", "es": "Sinfónica de San Francisco, Michael Tilson Thomas", "es_from": "San Francisco Symphony, Michael Tilson Thomas"},
   "links": [
    [
     "Spotify",
@@ -29,9 +29,9 @@
  },
  {
   "cover": "album",
-  "title": {"en": "Frame of Mind", "de": "Frame of Mind", "de_from": "Frame of Mind"},
-  "detail": {"en": "Fauré and Janáček", "de": "Fauré und Janáček", "de_from": "Fauré and Janáček"},
-  "with": {"en": "Xiaohui Yang, piano", "de": "Xiaohui Yang, Klavier", "de_from": "Xiaohui Yang, piano"},
+  "title": {"en": "Frame of Mind", "de": "Frame of Mind", "de_from": "Frame of Mind", "es": "Frame of Mind", "es_from": "Frame of Mind"},
+  "detail": {"en": "Fauré and Janáček", "de": "Fauré und Janáček", "de_from": "Fauré and Janáček", "es": "Fauré y Janáček", "es_from": "Fauré and Janáček"},
+  "with": {"en": "Xiaohui Yang, piano", "de": "Xiaohui Yang, Klavier", "de_from": "Xiaohui Yang, piano", "es": "Xiaohui Yang, piano", "es_from": "Xiaohui Yang, piano"},
   "links": [
    [
     "Spotify",
@@ -57,27 +57,27 @@
   "more": {
    "trailer": [
     "FBCgctRSBBs",
-    {"en": "Frame of Mind: album trailer", "de": "Frame of Mind: Album-Trailer", "de_from": "Frame of Mind: album trailer"}
+    {"en": "Frame of Mind: album trailer", "de": "Frame of Mind: Album-Trailer", "de_from": "Frame of Mind: album trailer", "es": "Frame of Mind: tráiler del álbum", "es_from": "Frame of Mind: album trailer"}
    ],
    "program": [
-    {"en": "Fauré: Cello Sonata No. 1 in D minor, Op. 109", "de": "Fauré: Cellosonate Nr. 1 d-Moll op. 109", "de_from": "Fauré: Cello Sonata No. 1 in D minor, Op. 109"},
-    {"en": "Janáček: Pohádka (Fairy Tale)", "de": "Janáček: Pohádka (Märchen)", "de_from": "Janáček: Pohádka (Fairy Tale)"},
-    {"en": "Fauré: Cello Sonata No. 2 in G minor, Op. 117", "de": "Fauré: Cellosonate Nr. 2 g-Moll op. 117", "de_from": "Fauré: Cello Sonata No. 2 in G minor, Op. 117"}
+    {"en": "Fauré: Cello Sonata No. 1 in D minor, Op. 109", "de": "Fauré: Cellosonate Nr. 1 d-Moll op. 109", "de_from": "Fauré: Cello Sonata No. 1 in D minor, Op. 109", "es": "Fauré: Sonata para violonchelo n.º 1 en re menor, op. 109", "es_from": "Fauré: Cello Sonata No. 1 in D minor, Op. 109"},
+    {"en": "Janáček: Pohádka (Fairy Tale)", "de": "Janáček: Pohádka (Märchen)", "de_from": "Janáček: Pohádka (Fairy Tale)", "es": "Janáček: Pohádka (Cuento de hadas)", "es_from": "Janáček: Pohádka (Fairy Tale)"},
+    {"en": "Fauré: Cello Sonata No. 2 in G minor, Op. 117", "de": "Fauré: Cellosonate Nr. 2 g-Moll op. 117", "de_from": "Fauré: Cello Sonata No. 2 in G minor, Op. 117", "es": "Fauré: Sonata para violonchelo n.º 2 en sol menor, op. 117", "es_from": "Fauré: Cello Sonata No. 2 in G minor, Op. 117"}
    ],
    "text": [
-    {"en": "Frame of Mind, released on 12 June 2020, is Oliver Herbert’s debut album, recorded with pianist Xiaohui Yang. An independent project, it was made with audio engineer Drew Schlegel, producer Ronaldo Rolim and visual artist Jeong Im Yi, who created the original artwork for the cover.", "de": "Frame of Mind, erschienen am 12. Juni 2020, ist Oliver Herberts Debütalbum, aufgenommen mit Xiaohui Yang am Klavier. Das unabhängige Projekt entstand mit Drew Schlegel (Ton), Ronaldo Rolim (Produktion) und Jeong Im Yi (bildende Kunst, Originalkunstwerk für das Cover).", "de_from": "Frame of Mind, released on 12 June 2020, is Oliver Herbert’s debut album, recorded with pianist Xiaohui Yang. An independent project, it was made with audio engineer Drew Schlegel, producer Ronaldo Rolim and visual artist Jeong Im Yi, who created the original artwork for the cover."}
+    {"en": "Frame of Mind, released on 12 June 2020, is Oliver Herbert’s debut album, recorded with pianist Xiaohui Yang. An independent project, it was made with audio engineer Drew Schlegel, producer Ronaldo Rolim and visual artist Jeong Im Yi, who created the original artwork for the cover.", "de": "Frame of Mind, erschienen am 12. Juni 2020, ist Oliver Herberts Debütalbum, aufgenommen mit Xiaohui Yang am Klavier. Das unabhängige Projekt entstand mit Drew Schlegel (Ton), Ronaldo Rolim (Produktion) und Jeong Im Yi (bildende Kunst, Originalkunstwerk für das Cover).", "de_from": "Frame of Mind, released on 12 June 2020, is Oliver Herbert’s debut album, recorded with pianist Xiaohui Yang. An independent project, it was made with audio engineer Drew Schlegel, producer Ronaldo Rolim and visual artist Jeong Im Yi, who created the original artwork for the cover.", "es": "Frame of Mind, publicado el 12 de junio de 2020, es el álbum debut de Oliver Herbert, grabado con Xiaohui Yang al piano. Es un proyecto independiente, realizado con Drew Schlegel (ingeniería de sonido), Ronaldo Rolim (producción) y Jeong Im Yi (artes visuales, obra original de la portada).", "es_from": "Frame of Mind, released on 12 June 2020, is Oliver Herbert’s debut album, recorded with pianist Xiaohui Yang. An independent project, it was made with audio engineer Drew Schlegel, producer Ronaldo Rolim and visual artist Jeong Im Yi, who created the original artwork for the cover."}
    ],
    "quote": [
-    {"en": "Both Fauré and Janáček’s music is otherworldly, yet profoundly human… My hope is that listeners will be taken by surprise, finding themselves on a journey within their own minds.", "de": "Die Musik von Fauré wie von Janáček ist nicht von dieser Welt und doch zutiefst menschlich … Ich hoffe, dass die Hörer überrascht werden und sich auf einer Reise in ihrem eigenen Inneren wiederfinden.", "de_from": "Both Fauré and Janáček’s music is otherworldly, yet profoundly human… My hope is that listeners will be taken by surprise, finding themselves on a journey within their own minds."},
+    {"en": "Both Fauré and Janáček’s music is otherworldly, yet profoundly human… My hope is that listeners will be taken by surprise, finding themselves on a journey within their own minds.", "de": "Die Musik von Fauré wie von Janáček ist nicht von dieser Welt und doch zutiefst menschlich … Ich hoffe, dass die Hörer überrascht werden und sich auf einer Reise in ihrem eigenen Inneren wiederfinden.", "de_from": "Both Fauré and Janáček’s music is otherworldly, yet profoundly human… My hope is that listeners will be taken by surprise, finding themselves on a journey within their own minds.", "es": "La música de Fauré y la de Janáček son de otro mundo y, sin embargo, profundamente humanas… Mi esperanza es que el público se deje sorprender y se encuentre en un viaje dentro de su propia mente.", "es_from": "Both Fauré and Janáček’s music is otherworldly, yet profoundly human… My hope is that listeners will be taken by surprise, finding themselves on a journey within their own minds."},
     "Oliver Herbert"
    ]
   }
  },
  {
   "cover": "triple",
-  "title": {"en": "Beethoven: Triple Concerto", "de": "Beethoven: Tripelkonzert", "de_from": "Beethoven: Triple Concerto"},
-  "detail": {"en": "Live · MaPhil Records, 2026", "de": "Live · MaPhil Records, 2026", "de_from": "Live · MaPhil Records, 2026"},
-  "with": {"en": "Dora Bratchkova, Olga Zado, Mannheimer Philharmoniker, Boian Videnoff", "de": "Dora Bratchkova, Olga Zado, Mannheimer Philharmoniker, Boian Videnoff", "de_from": "Dora Bratchkova, Olga Zado, Mannheimer Philharmoniker, Boian Videnoff"},
+  "title": {"en": "Beethoven: Triple Concerto", "de": "Beethoven: Tripelkonzert", "de_from": "Beethoven: Triple Concerto", "es": "Beethoven: Triple concierto", "es_from": "Beethoven: Triple Concerto"},
+  "detail": {"en": "Live · MaPhil Records, 2026", "de": "Live · MaPhil Records, 2026", "de_from": "Live · MaPhil Records, 2026", "es": "En vivo · MaPhil Records, 2026", "es_from": "Live · MaPhil Records, 2026"},
+  "with": {"en": "Dora Bratchkova, Olga Zado, Mannheimer Philharmoniker, Boian Videnoff", "de": "Dora Bratchkova, Olga Zado, Mannheimer Philharmoniker, Boian Videnoff", "de_from": "Dora Bratchkova, Olga Zado, Mannheimer Philharmoniker, Boian Videnoff", "es": "Dora Bratchkova, Olga Zado, Mannheimer Philharmoniker, Boian Videnoff", "es_from": "Dora Bratchkova, Olga Zado, Mannheimer Philharmoniker, Boian Videnoff"},
   "links": [
    [
     "Spotify",

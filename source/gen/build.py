@@ -18,7 +18,7 @@ import html, json, os, re, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SRC = os.path.join(ROOT, 'source', 'oliver-herbert-dot.html')
 TEXT = os.path.join(ROOT, 'source', 'text')
-LANGS = os.environ.get('LANGS', 'en de').split()   # published languages, English first. Later: 'en de es'
+LANGS = os.environ.get('LANGS', 'en de es').split()   # published languages, English first
 ALL_LANGS = ['en', 'de', 'es']
 URL = 'https://oliverherbertcello.com/'
 DATA = ['concerts', 'films', 'albums', 'projects', 'chrono', 'tracks']
