@@ -1,8 +1,8 @@
 """The downloadable Biography PDF, drawn from the bio text (source/text/bio.json) by build.py.
 
 Matches the look of the earlier hand-made PDF: A4, off-white page, the OH monogram and name, a large
-"Biography" heading, the bio in Castoro, and a one-line footer. Titles marked <cite> in the
-bio are set in Castoro Italic. If a language runs long, the type
+"Biography" heading, the bio in Gelasio, and a one-line footer. Titles marked <cite> in the
+bio are set in Gelasio Italic. If a language runs long, the type
 steps down a little to keep one page, and only then flows onto a second page.
 Needs the Python package reportlab. The fonts are in source/gen/fonts (static copies of the site's web fonts).
 """
@@ -24,8 +24,8 @@ SIZES = [9.75, 9.5, 9.25, 9.0]  # 9.75 pt (13 px) is the original; smaller only 
 _fonts = False
 
 
-# Left side bearings of Castoro Regular capitals, as a share of the em (from Castoro-Regular.ttf)
-LSB_HEAD = {"A": -0.029, "B": 0.031, "C": 0.05, "D": 0.031, "E": 0.031, "F": 0.028, "G": 0.05, "H": 0.028, "I": 0.027, "J": -0.09, "K": 0.028, "L": 0.031, "M": 0.019, "N": 0.017, "O": 0.05, "P": 0.028, "Q": 0.05, "R": 0.027, "S": 0.047, "T": 0.012, "U": 0.011, "V": -0.026, "W": -0.019, "X": -0.021, "Y": -0.026, "Z": 0.025}
+# Left side bearings of Gelasio Regular capitals, as a share of the em (from Gelasio-Regular.ttf)
+LSB_HEAD = {"A": -0.013, "B": 0.028, "C": 0.032, "D": 0.047, "E": 0.047, "F": 0.047, "G": 0.041, "H": 0.047, "I": 0.053, "J": 0.021, "K": 0.047, "L": 0.047, "M": 0.04, "N": 0.026, "O": 0.046, "P": 0.047, "Q": 0.046, "R": 0.047, "S": 0.054, "T": 0.019, "U": 0.036, "V": -0.019, "W": -0.002, "X": 0.006, "Y": -0.021, "Z": 0.032}
 def lsb(text, size):
     """How far the first letter's ink sits right of its origin, in points."""
     return LSB_HEAD.get(text[:1].upper(), 0) * size
@@ -33,7 +33,7 @@ def lsb(text, size):
 def fonts():
     global _fonts
     if _fonts: return
-    for name, f in [('OH-Head', 'Castoro-SemiBold'), ('OH-Sans', 'Castoro-Regular'), ('OH-Sans-It', 'Castoro-Italic')]:  # OH-Sans is the text face (Castoro since Dec 2026)
+    for name, f in [('OH-Head', 'Gelasio-SemiBold'), ('OH-Sans', 'Gelasio-Regular'), ('OH-Sans-It', 'Gelasio-Italic')]:  # OH-Sans is the text face (Gelasio since Dec 2026)
         pdfmetrics.registerFont(TTFont(name, os.path.join(HERE, 'fonts', f + '.ttf')))
     addMapping('OH-Sans', 0, 0, 'OH-Sans'); addMapping('OH-Sans', 0, 1, 'OH-Sans-It')
     addMapping('OH-Sans', 1, 0, 'OH-Sans'); addMapping('OH-Sans', 1, 1, 'OH-Sans-It')
@@ -82,7 +82,7 @@ def build(paragraphs, out_path, title, note, mono, lang='en', name='Oliver Herbe
             c.drawString(x, H - 811.46, t); x += w + gap
         if doc.page == 1:
             draw_mono(c, ops, viewbox, LEFT, 49.08, 24.7)
-            # Name (Castoro 600) and title (Castoro 400), as on the site; the title drawn back by its first letter's
+            # Name (Gelasio 600) and title (Gelasio 400), as on the site; the title drawn back by its first letter's
             # left side bearing so its edge lines up with the text below, and tracked a little tighter at size.
             c.setFillColor(INK); c.setFont('OH-Head', 15); c.drawString(94.02, H - 63.75, name)
             c.setFont('OH-Sans', 30); c.drawString(LEFT - lsb(title, 30), H - 111.72, title, charSpace=-0.3)

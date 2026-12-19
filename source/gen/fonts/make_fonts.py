@@ -1,6 +1,6 @@
 """Make the PDF fonts from the site's own web fonts (run only if those change; needs: pip install fonttools brotli).
 
-The site serves Castoro (since Dec 2026 its one typeface) as variable woff2 files, split into latin and latin-ext.
+The site serves Gelasio (since Dec 2026 its one typeface) as variable woff2 files, split into latin and latin-ext.
 The PDF builder (reportlab) needs one static TrueType file per style, so this merges the two halves and fixes the
 weight: Regular (400) for the text and the title, Italic (400) for titles of works, SemiBold (600) for the name.
 Advance widths are tightened by 0.6 %, which stands in for the kerning that reportlab does not apply, so lines
@@ -30,7 +30,7 @@ def named(f, style, full, ps):
         if rec.nameID == 6: rec.string = ps
     return f
 for style, fam, w in (('Regular', 'normal', 400), ('Italic', 'italic', 400), ('SemiBold', 'normal', 600)):
-    f = named(merged('castoro-%s-wght-' + fam, w), style, 'Castoro ' + style, 'Castoro-' + style)
+    f = named(merged('gelasio-%s-wght-' + fam, w), style, 'Gelasio ' + style, 'Gelasio-' + style)
     if style == 'Italic': f['post'].italicAngle = -10.0
-    f.save(os.path.join(HERE, 'Castoro-%s.ttf' % style))
+    f.save(os.path.join(HERE, 'Gelasio-%s.ttf' % style))
 print('fonts written')

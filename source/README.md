@@ -22,11 +22,11 @@ The design and the words are kept apart, so English, German and Spanish can shar
   `de_from` and `es_from` hold the English each translation was made from. A plain string (a name, date, link or file name)
   is the same in every language; wrap it as `{"en": …}` the day it needs a translation.
 - Images in `public/img/`, fonts in `public/webfonts/` (self-hosted; no Google requests), downloads in `public/files/`.
-- **Type (Dec 2026):** one typeface, Castoro (SIL Open Font License), for everything. One fixed scale, a perfect fourth up from the
+- **Type (Dec 2026):** one typeface, Gelasio (SIL Open Font License; Castoro before, briefly), for everything. One fixed scale, a perfect fourth up from the
   17px text: 13 · 17 · 23 · 30 · 40 · 54 · 72 (variables `--fs-*` in the design's `:root`; phones one step lower at the top).
   Tiers: page title 72, section heading 54, sub-heading 30, item title 23, text and buttons 17, labels 13. No text larger than
   the heading above it. Line heights on a 4px grid. Headings are drawn back by their first letter's side bearing so their
-  edges line up with the text (script "Optical left edge" at the end of the design; its table is measured from Castoro).
+  edges line up with the text (script "Optical left edge" at the end of the design; its table is measured from Gelasio).
   The other font files in `public/webfonts/` are no longer used by the page.
 
 ## How a text change reaches every language and the PDF
@@ -54,7 +54,7 @@ where the layouts use it. Translations keep the same tags.
 `source/gen/bio_pdf.py` draws `public/files/Oliver-Herbert-Biography.pdf` (other languages: the file name in `page.json` `pdf.file`)
 with reportlab: A4, the monogram (taken from the design's footer logo) and name, "Biography", the bio paragraphs, and the footer
 (site · email · "Please do not alter without permission."). Fonts: `source/gen/fonts/`, static copies of the site's own fonts made by
-`make_fonts.py` (Castoro Regular, Italic for titles of works, SemiBold for the name). Output is deterministic, so the file is only
+`make_fonts.py` (Gelasio Regular, Italic for titles of works, SemiBold for the name). Output is deterministic, so the file is only
 rewritten when its text changes. If a language runs long, the type steps down slightly to stay on one page before flowing to a second.
 
 ## Publishing
