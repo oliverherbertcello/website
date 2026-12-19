@@ -127,6 +127,9 @@ def lang_links(T, lang, where):
     links = ''.join('<a href="%s" hreflang="%s" lang="%s" data-lang="%s" aria-label="%s"%s>%s</a>' % (
         lang_href(lang, l), l, l, l, LANG_NAMES[l], ' aria-current="page"' if l == lang else '', l.upper()) for l in LANGS)
     if where == 'top': return '<span class="top-langs" role="group" aria-label="%s">%s</span>' % (T.text('nav.language', lang), links)
+    if where == 'hero':   # phones: on the landing photo, with dots between
+        dot = '<span class="sep" aria-hidden="true">·</span>'
+        return '<nav class="hero-langs" aria-label="%s">%s</nav>' % (T.text('nav.language', lang), dot.join(re.findall(r'<a [^>]*>[A-Z]{2}</a>', links)))
     return links
 
 
@@ -170,7 +173,7 @@ def render(T, lang):
     have = {(s, str(i + 1)) for s, ps in site.items() for i in range(len(ps))}
     if used != have: sys.exit('build: bio paragraphs in the template %s and in bio.json "site" %s differ' % (sorted(used - have), sorted(have - used)))
     markup = re.sub(r'\{\{bio:(\w+) (\d+)\}\}', bio_par, markup)
-    markup = re.sub(r'\{\{langs:(top|menu)\}\}', lambda m: lang_links(T, lang, m.group(1)), markup)
+    markup = re.sub(r'\{\{langs:(top|menu|hero)\}\}', lambda m: lang_links(T, lang, m.group(1)), markup)
     markup = re.sub(r'\{\{([\w.-]+)\}\}', lambda m: T.text(m.group(1), lang), markup)
     script = re.sub(r'\{\{data:(\w+)\}\}', lambda m: js_value(m.group(1), T.resolve(T.data[m.group(1)], lang, m.group(1))), script)
     script = re.sub(r'\{\{([\w.-]+)\}\}', lambda m: js_str(T.text(m.group(1), lang)), script)
