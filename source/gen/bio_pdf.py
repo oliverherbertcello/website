@@ -1,7 +1,7 @@
 """The downloadable Biography PDF, drawn from the bio text (source/text/bio.json) by build.py.
 
 Matches the look of the earlier hand-made PDF: A4, off-white page, the OH monogram and name, a large
-"Biography" heading, the bio in Gelasio, and a one-line footer. Titles marked <cite> in the
+"Biography" heading (Radio Canada Big), the name in DM Serif Display, the bio in Gelasio, and a one-line footer. Titles marked <cite> in the
 bio are set in Gelasio Italic. If a language runs long, the type
 steps down a little to keep one page, and only then flows onto a second page.
 Needs the Python package reportlab. The fonts are in source/gen/fonts (static copies of the site's web fonts).
@@ -24,8 +24,8 @@ SIZES = [9.75, 9.5, 9.25, 9.0]  # 9.75 pt (13 px) is the original; smaller only 
 _fonts = False
 
 
-# Left side bearings of Gelasio Regular capitals, as a share of the em (from Gelasio-Regular.ttf)
-LSB_HEAD = {"A": -0.013, "B": 0.028, "C": 0.032, "D": 0.047, "E": 0.047, "F": 0.047, "G": 0.041, "H": 0.047, "I": 0.053, "J": 0.021, "K": 0.047, "L": 0.047, "M": 0.04, "N": 0.026, "O": 0.046, "P": 0.047, "Q": 0.046, "R": 0.047, "S": 0.054, "T": 0.019, "U": 0.036, "V": -0.019, "W": -0.002, "X": 0.006, "Y": -0.021, "Z": 0.032}
+# Left side bearings of Radio Canada Big Medium capitals (the title's face), as a share of the em
+LSB_HEAD = {"A": 0.01, "B": 0.071, "C": 0.041, "D": 0.071, "E": 0.071, "F": 0.071, "G": 0.041, "H": 0.071, "I": 0.071, "J": 0.018, "K": 0.071, "L": 0.071, "M": 0.071, "N": 0.071, "O": 0.041, "P": 0.071, "Q": 0.041, "R": 0.071, "S": 0.028, "T": 0.019, "U": 0.065, "V": 0.01, "W": 0.013, "X": 0.009, "Y": 0.001, "Z": 0.031}
 def lsb(text, size):
     """How far the first letter's ink sits right of its origin, in points."""
     return LSB_HEAD.get(text[:1].upper(), 0) * size
@@ -33,7 +33,7 @@ def lsb(text, size):
 def fonts():
     global _fonts
     if _fonts: return
-    for name, f in [('OH-Head', 'Gelasio-SemiBold'), ('OH-Sans', 'Gelasio-Regular'), ('OH-Sans-It', 'Gelasio-Italic')]:  # OH-Sans is the text face (Gelasio since Dec 2026)
+    for name, f in [('OH-Head', 'DMSerifDisplay-Regular'), ('OH-Title', 'RadioCanadaBig-Medium'), ('OH-Sans', 'Gelasio-Regular'), ('OH-Sans-It', 'Gelasio-Italic')]:  # OH-Sans is the text face (Gelasio since Dec 2026)
         pdfmetrics.registerFont(TTFont(name, os.path.join(HERE, 'fonts', f + '.ttf')))
     addMapping('OH-Sans', 0, 0, 'OH-Sans'); addMapping('OH-Sans', 0, 1, 'OH-Sans-It')
     addMapping('OH-Sans', 1, 0, 'OH-Sans'); addMapping('OH-Sans', 1, 1, 'OH-Sans-It')
@@ -82,10 +82,10 @@ def build(paragraphs, out_path, title, note, mono, lang='en', name='Oliver Herbe
             c.drawString(x, H - 811.46, t); x += w + gap
         if doc.page == 1:
             draw_mono(c, ops, viewbox, LEFT, 49.08, 24.7)
-            # Name (Gelasio 600) and title (Gelasio 400), as on the site; the title drawn back by its first letter's
-            # left side bearing so its edge lines up with the text below, and tracked a little tighter at size.
-            c.setFillColor(INK); c.setFont('OH-Head', 15); c.drawString(94.02, H - 63.75, name)
-            c.setFont('OH-Sans', 30); c.drawString(LEFT - lsb(title, 30), H - 111.72, title, charSpace=-0.3)
+            # Name in DM Serif Display (the wordmark) and title in Radio Canada Big 500, as on the site; the title drawn
+            # back by its first letter's left side bearing so its edge lines up with the text below, tracked a little tighter.
+            c.setFillColor(INK); c.setFont('OH-Head', 15.5); c.drawString(94.02, H - 63.75, name)
+            c.setFont('OH-Title', 30); c.drawString(LEFT - lsb(title, 30), H - 111.72, title, charSpace=-0.3)
         c.restoreState()
 
     for i, size in enumerate(SIZES):
