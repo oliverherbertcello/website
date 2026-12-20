@@ -104,8 +104,24 @@
    {
     "figs": [
      [
+      "michael/mtt-04",
+      "After my debut at the All San Francisco Concert, September 2018.",
+      1080,
+      1080
+     ],
+     [
+      "michael/mtt-02",
+      "Bows at the All San Francisco Concert.",
+      1080,
+      1080
+     ]
+    ]
+   },
+   {
+    "figs": [
+     [
       "michael/mtt-playing",
-      "Playing with Michael and the San Francisco Symphony.",
+      "Playing with Michael and the San Francisco Symphony, 2019.",
       1080,
       720
      ],
@@ -114,16 +130,6 @@
       "On stage with Michael at Davies Symphony Hall.",
       1440,
       1440
-     ]
-    ]
-   },
-   {
-    "figs": [
-     [
-      "michael/mtt-04",
-      "After my debut at the All San Francisco Concert, September 2018.",
-      1080,
-      1080
      ]
     ]
    },
@@ -173,12 +179,6 @@
    }
   ],
   "gallery": [
-   [
-    "michael/mtt-02",
-    "Bows at the All San Francisco Concert.",
-    1080,
-    1080
-   ],
    [
     "michael/mtt-01",
     "Backstage with Michael.",
