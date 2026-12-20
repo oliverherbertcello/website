@@ -2425,6 +2425,7 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
 /* C. Open stage: section titles stay on the outer edge as anchors; what follows is placed across the full width
    on a 12-column grid, each block where it reads best. About page: text and pictures alternate sides. */
 @media (min-width: 900px) {
+  html:root .about .ab-rest { max-width: none; }
   html:root .about .ab-entry { margin-left: 50%; width: 400px; }
   html:root .list h3, html:root .list .vhead, html:root .list-more-row { margin-left: calc(var(--rail) + var(--rail-gap)); }
   html:root .xlist { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); }

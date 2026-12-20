@@ -2426,6 +2426,7 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
    The left column keeps only small things (dates, covers, labels). On the About page the names sit above their text,
    and the pictures stand between paragraphs instead of being wrapped. */
 @media (min-width: 900px) {
+  html:root .about .ab-rest { max-width: none; }
   html:root section.list > h2, html:root section.close > h2.big, html:root .list h3, html:root .list .vhead,
   html:root .list-more-row, html:root section.quote .quotes, html:root section.quote .qdots,
   html:root .about .ab-entry { margin-left: calc(var(--rail) + var(--rail-gap)); }

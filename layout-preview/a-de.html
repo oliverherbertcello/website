@@ -2425,6 +2425,7 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
 /* A. Centered frame: equal margins on both sides; the reading column sits on the page's axis.
    Left margin: dates, covers and names, set flush right against the column. Right margin: places, pictures. */
 @media (min-width: 900px) {
+  html:root .about .ab-rest { max-width: none; }
   html:root { --rail: 316px; --rail-gap: 32px; }
   /* everything that leads a section starts on the column's line */
   html:root section.list > h2, html:root section.close > h2.big, html:root .list h3, html:root .list .vhead,
@@ -2441,7 +2442,6 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
   html:root .xlist { margin-left: calc(var(--rail) + var(--rail-gap)); grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   /* press quote and contact on the column */
   html:root .quote blockquote { max-width: 13em; }
-  html:root .cform { max-width: none; }
   /* About page: names flush right in the left margin, text on the axis, pictures in the right margin */
   html:root #aboutpage .bb { grid-template-columns: var(--rail) minmax(0, 1fr) !important; column-gap: var(--rail-gap); }
   html:root #aboutpage .bb-lab { justify-self: end; text-align: right; text-indent: 0 !important; max-width: 260px; hyphens: auto; }
