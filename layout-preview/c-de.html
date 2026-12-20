@@ -2432,11 +2432,11 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
   html:root .xrow { padding-left: calc(var(--off, 0%) * 3.2); }
   html:root section.quote .quotes, html:root section.quote .qdots { margin-left: calc(100% / 12 * 4); }
   html:root .quote blockquote { max-width: 12em; }
-  html:root section.close { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 32px; align-items: start; }
+  html:root section.close { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto auto auto auto 1fr; column-gap: 32px; align-items: start; }
   html:root section.close > * { grid-column: 1 / -1; }
   html:root section.close > h2.big { grid-column: 1 / 6; }
   html:root section.close > .railed { grid-column: 1 / 7; grid-template-columns: 180px minmax(0, 1fr); }
-  html:root section.close > .railed:has(.cform) { grid-column: 7 / 13; grid-row: 2 / span 3; grid-template-columns: minmax(0, 1fr); margin-top: 0; }
+  html:root section.close > .railed:has(.cform) { grid-column: 7 / 13; grid-row: 2 / 6; grid-template-columns: minmax(0, 1fr); margin-top: 0; }
   html:root section.close > .railed:has(.cform) > .lab { display: block; margin-bottom: 8px; }
   html:root section.close > .railed:has(.cform) > :not(.lab) { grid-column: 1; }
   /* About page: twelve columns; text in the middle, pictures to alternate sides */
