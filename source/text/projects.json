@@ -4,11 +4,11 @@
   "essay": true,
   "lang": "en",
   "title": {
-   "en": "MTT",
-   "de": "MTT",
-   "de_from": "MTT",
-   "es": "MTT",
-   "es_from": "MTT"
+   "en": "Remembering MTT",
+   "de": "In Erinnerung an MTT",
+   "de_from": "Remembering MTT",
+   "es": "En recuerdo de MTT",
+   "es_from": "Remembering MTT"
   },
   "sub": {
    "en": "December 2026",
@@ -19,7 +19,7 @@
   },
   "img": "michael/mtt-09",
   "ratio": "1200 / 1600",
-  "head": "For Michael",
+  "head": "Remembering MTT",
   "date": "2026-12-20",
   "dateline": "December 20, 2026",
   "lead": [

@@ -1828,6 +1828,7 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
         '<div class="page-end rise"><button class="pe-home pe-explore" type="button"><svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M7 1 L2 6 L7 11 M2 6 H16" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg><span>{{common.explore}}</span></button><button class="p-next loop-next" data-id="' + next.id + '"><span class="label muted">{{common.next}}</span>' + loopLine(next.title) + '</button></div></div>';
       watch(project); return;
     }
+    if (renderEssay.t) document.title = renderEssay.t;
     if (p.essay) { renderEssay(p, next); return; }
     var shot = p.img ? '<div class="p-shot"><img id="p-img" src="img/' + p.img + '.jpg" alt="' + esc(p.title) + '" style="aspect-ratio:' + p.ratio + ';object-fit:cover">' +
       '</div>' : '<div></div>';
@@ -1850,6 +1851,8 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
   /* An essay in Oliver's own words (For Michael): the text stays in its own language (p.lang) on every version of the
      site, so the article carries that lang; only the Explore title and date are translated. Photos keep their own shape. */
   function renderEssay(p, next) {
+    if (!renderEssay.t) renderEssay.t = document.title;
+    document.title = p.head + ' · Oliver Herbert';
     var BACK = '<svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M7 1 L2 6 L7 11 M2 6 H16" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg>';
     var OUT = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 L11 3 M4.5 3 H11 V9.5" stroke="currentColor" stroke-width="1.6" fill="none"></path></svg>';
     function img(f, id) { return '<img' + (id ? ' id="p-img"' : '') + ' src="img/' + f[0] + '.jpg" alt="' + esc(f[1]) + '" width="' + f[2] + '" height="' + f[3] + '"' + (id ? '' : ' loading="lazy"') + '>'; }
@@ -1898,6 +1901,7 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
     if (!same && from) from.style.viewTransitionName = '';
     var t = change(function () {
       project.hidden = true; cal.hidden = true; ab.hidden = true; $('impressum').hidden = true; $('privacy').hidden = true; home.hidden = false; project.innerHTML = ''; cal.innerHTML = '';
+      if (renderEssay.t) document.title = renderEssay.t;
       if (location.hash === '#biography' || EXPLORE.test(location.hash)) { try { history.replaceState(null, '', location.pathname + location.search); } catch (err) {} }
       document.body.dataset.tone = lastCard ? 'dark' : 'light';
       if (same) to.style.viewTransitionName = 'shot';
