@@ -1033,7 +1033,15 @@ button.p-listen { background: none; border-left: 0; border-right: 0; border-bott
 .e-gallery { display: flex; flex-wrap: wrap; gap: 16px; margin-top: var(--section); }
 .e-gallery figure { flex: calc(var(--r) * 100) 1 calc(var(--r) * 200px); min-width: 0; }
 .e-gallery::after { content: ""; flex: 10000 1 0; }
-@media (max-width: 599px) { .e-figs { flex-direction: column; gap: 28px; } .e-figs figure, .e-figs.one figure { flex: none; width: 100%; } }
+/* The closing photos come in pairs; wider screens lay them out in one flowing row, phones as an even grid of two by two */
+.e-grow { display: contents; }
+@media (max-width: 599px) {
+  .e-figs { flex-direction: column; gap: 28px; } .e-figs figure, .e-figs.one figure { flex: none; width: 100%; }
+  .e-gallery { display: block; }
+  .e-grow { display: flex; gap: 12px; align-items: flex-start; }
+  .e-grow + .e-grow { margin-top: 24px; }
+  .e-grow figure { flex: var(--r) 1 0; }
+}
 @media (min-width: 900px) {
   .e-lead { position: sticky; top: calc(var(--bar) + 24px); }
   .e-lead img { width: auto; max-width: 100%; max-height: calc(100vh - var(--bar) - 96px); }
@@ -2006,7 +2014,7 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
       '<div class="p-head" lang="' + p.lang + '"><h1 class="rise">' + esc(p.head) + '</h1><p class="p-sub e-date rise"><time datetime="' + p.date + '">' + esc(p.dateline) + '</time></p></div></div>' +
       '<div class="p-cols e-cols" lang="' + p.lang + '"><figure class="p-shot e-lead">' + img(p.lead, true) + '<figcaption class="p-cap muted">' + esc(p.lead[1]) + '</figcaption></figure>' +
       '<div class="wrap p-body e-body">' + body + '</div></div>' +
-      (p.gallery ? '<div class="wrap" lang="' + p.lang + '"><div class="e-gallery rise">' + p.gallery.map(fig).join('') + '</div></div>' : '') +
+      (p.gallery ? '<div class="wrap" lang="' + p.lang + '"><div class="e-gallery rise">' + p.gallery.map(function (f, i, a) { return i % 2 ? '' : '<div class="e-grow">' + fig(f) + (a[i + 1] ? fig(a[i + 1]) : '') + '</div>'; }).join('') + '</div></div>' : '') +
       '<div class="wrap"><div class="page-end rise"><button class="pe-home pe-explore" type="button">' + BACK + '<span>Explore</span></button><button class="p-next loop-next" data-id="' + next.id + '"><span class="label muted">Next</span>' + loopLine(next.title) + '</button></div></div>';
     watch(project);
   }
