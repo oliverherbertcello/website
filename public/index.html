@@ -1288,6 +1288,8 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
 :root :is(.ab-door, .xt, .xlist .xt, .nx b, .p-next b, .ch-y, .p-prog .pp-h) { font-family: var(--ui); font-weight: 500; letter-spacing: -0.01em; }
 :root :is(.label, .topnav a, .top-langs, .menu-btn, .menu-langs, .hero-langs, .listen, .pl-close, .pl-comp, .pl-num, .pl-dur, .pl-time, .pl-note, .row-when, .cal-years, .pe-home, .back, .list-more, .more-toggle, .a-more summary, .fullbio summary, .btn, .vhead .yt-more, .a-links, .kit-links a, .social a, .foot-links, .qdots button, .field label, .today, .spec dt, .ch-items .k, .pp-forces, .p-cap, .pr-ctx, .c-link, .p-watch, .ob summary) { font-family: var(--ui); }
 :root .name { font-family: var(--mark); font-weight: 400; font-synthesis: none; letter-spacing: 0; }
+/* About page title in the left margin, on the line of the section names beside the bio (desktop; Dec 2026) */
+@media (min-width: 900px) { :root article#aboutpage > h1 { margin-left: 0 !important; max-width: none !important; } }
 </style>
 
 <header class="bar">
