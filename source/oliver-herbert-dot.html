@@ -1009,6 +1009,31 @@ button.p-listen { background: none; border-left: 0; border-right: 0; border-bott
   .p-body p:first-child { margin-top: 0; }
 }
 
+/* An essay in Oliver's words (For Michael): one reading column, the lead photo beside it on wide screens,
+   every photo in its own shape (pairs share a height, nothing cropped) */
+.e-date { margin: 0; font-family: var(--ui); }
+.e-cols figure, .e-gallery figure { margin: 0; }
+.e-lead img { display: block; width: 100%; height: auto; }
+.e-lead figcaption { padding-inline: var(--edge); }
+.e-figs { display: flex; gap: 16px; align-items: flex-start; margin: 40px 0 0; }
+.e-figs figure { flex: var(--r) 1 0; min-width: 0; }
+.e-figs.one figure { flex: 0 1 calc(var(--r) * 560px); }
+.e-figs img, .e-gallery img { display: block; width: 100%; height: auto; }
+.e-poem { margin: 32px 0 0; padding-left: 22px; border-left: 1px solid color-mix(in srgb, currentColor 28%, transparent); font-style: italic; }
+.e-poem p { margin: 0 0 1.1em; line-height: 1.55; }
+.e-poem p:last-child { margin-bottom: 0; }
+.e-gallery { display: flex; flex-wrap: wrap; gap: 16px; margin-top: var(--section); }
+.e-gallery figure { flex: calc(var(--r) * 100) 1 calc(var(--r) * 200px); min-width: 0; }
+.e-gallery::after { content: ""; flex: 10000 1 0; }
+@media (max-width: 599px) { .e-figs { flex-direction: column; gap: 28px; } .e-figs figure, .e-figs.one figure { flex: none; width: 100%; } }
+@media (min-width: 900px) {
+  .e-lead { position: sticky; top: calc(var(--bar) + 24px); }
+  .e-lead img { width: auto; max-width: 100%; max-height: calc(100vh - var(--bar) - 96px); }
+  .e-lead figcaption { padding-inline: 0; }
+  .e-figs { margin-top: 48px; }
+  .e-gallery figure { flex-basis: calc(var(--r) * 300px); }
+}
+
 /* Phrase-like arrival */
 .js .rise { opacity: 0; transform: translateY(18px); transition: opacity var(--slow) var(--ease), transform var(--slow) var(--ease); transition-delay: calc(var(--i, 0) * 75ms); }
 .js .rise.in { opacity: 1; transform: none; }
@@ -1635,7 +1660,7 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
     }).join('');
   })();
   /* Explore: titles in a loose stagger; each takes the colour of its photo */
-  var XC = { wolicht: '#E7E3D6', schnittke: '#E8867C', wiebitte: '#CDB297', desenne: '#E49680', pressure: '#97C3CD', beethoven: '#D4B090', trio: '#CDAF97', williams: '#CDAD97', tica: '#CDC297', raderberg: '#CDA197', sf: '#DD9D87', stop: '#E8867C', timeline: '#D9D6CC' };
+  var XC = { michael: '#C9B9A5', wolicht: '#E7E3D6', schnittke: '#E8867C', wiebitte: '#CDB297', desenne: '#E49680', pressure: '#97C3CD', beethoven: '#D4B090', trio: '#CDAF97', williams: '#CDAD97', tica: '#CDC297', raderberg: '#CDA197', sf: '#DD9D87', stop: '#E8867C', timeline: '#D9D6CC' };
   var XOFF = ['0%', '9%', '3%', '13%', '6%', '1%', '11%', '4%', '14%', '2%', '8%', '12%'];
   $('grid').innerHTML = PROJECTS.map(function (p, n) {
     var th = p.img ? '<img src="img/' + p.img + '.jpg" alt="" loading="lazy">' : '';
@@ -1790,7 +1815,9 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
   function loopLine(t) {
     return '<span class="nx"><b>' + esc(t) + '</b><svg width="28" height="16" viewBox="0 0 28 16" aria-hidden="true"><path d="M19 1 L26 8 L19 15 M26 8 H1" stroke="currentColor" stroke-width="1.6" fill="none"></path></svg></span>';
   }
+  var renderedId = null;
   function renderProject(p) {
+    renderedId = p.id;
     var idx = PROJECTS.indexOf(p), next = PROJECTS[(idx + 1) % PROJECTS.length];
     if (p.chrono) {
       project.innerHTML =
@@ -1801,6 +1828,7 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
         '<div class="page-end rise"><button class="pe-home pe-explore" type="button"><svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M7 1 L2 6 L7 11 M2 6 H16" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg><span>{{common.explore}}</span></button><button class="p-next loop-next" data-id="' + next.id + '"><span class="label muted">{{common.next}}</span>' + loopLine(next.title) + '</button></div></div>';
       watch(project); return;
     }
+    if (p.essay) { renderEssay(p, next); return; }
     var shot = p.img ? '<div class="p-shot"><img id="p-img" src="img/' + p.img + '.jpg" alt="' + esc(p.title) + '" style="aspect-ratio:' + p.ratio + ';object-fit:cover">' +
       '</div>' : '<div></div>';
     project.innerHTML =
@@ -1819,12 +1847,40 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
       '</div></div><div class="wrap">' + '<div class="page-end rise"><button class="pe-home pe-explore" type="button"><svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M7 1 L2 6 L7 11 M2 6 H16" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg><span>{{common.explore}}</span></button><button class="p-next loop-next" data-id="' + next.id + '"><span class="label muted">{{common.next}}</span>' + loopLine(next.title) + '</button></div></div>';
     watch(project);
   }
-  function openProject(id, card, fromImg) {
+  /* An essay in Oliver's own words (For Michael): the text stays in its own language (p.lang) on every version of the
+     site, so the article carries that lang; only the Explore title and date are translated. Photos keep their own shape. */
+  function renderEssay(p, next) {
+    var BACK = '<svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M7 1 L2 6 L7 11 M2 6 H16" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg>';
+    var OUT = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 L11 3 M4.5 3 H11 V9.5" stroke="currentColor" stroke-width="1.6" fill="none"></path></svg>';
+    function img(f, id) { return '<img' + (id ? ' id="p-img"' : '') + ' src="img/' + f[0] + '.jpg" alt="' + esc(f[1]) + '" width="' + f[2] + '" height="' + f[3] + '"' + (id ? '' : ' loading="lazy"') + '>'; }
+    function fig(f) { return '<figure style="--r:' + (f[2] / f[3]).toFixed(4) + '">' + img(f) + '<figcaption class="p-cap muted">' + esc(f[1]) + '</figcaption></figure>'; }
+    var body = p.body.map(function (b) {
+      if (b.figs) return '<div class="e-figs rise' + (b.figs.length === 1 ? ' one' : '') + '">' + b.figs.map(fig).join('') + '</div>';
+      if (b.poem) return '<div class="e-poem rise">' + b.poem.split('\n\n').map(function (s) { return '<p>' + s.split('\n').map(esc).join('<br>') + '</p>'; }).join('') + '</div>';
+      return '<p class="rise">' + esc(b.p) + '</p>' +
+        (b.watch ? '<a class="p-watch film rise" href="' + YT + b.watch[1] + '&amp;t=' + b.watch[2] + '" target="_blank" rel="noopener" data-title="' + esc(b.watch[0]) + '"><span class="dot">' + TRI + '</span><span>' + esc(b.watch[0]) + '</span></a>' : '') +
+        (b.link ? '<a class="p-watch film e-out rise" href="' + esc(b.link[1]) + '" target="_blank" rel="noopener"><span class="dot">' + OUT + '</span><span>' + esc(b.link[0]) + '</span></a>' : '');
+    }).join('');
+    project.innerHTML =
+      '<div class="wrap"><button class="back" id="back">' + BACK + '<span>{{common.explore}}</span></button>' +
+      '<div class="p-head" lang="' + p.lang + '"><h1 class="rise">' + esc(p.head) + '</h1><p class="p-sub e-date rise"><time datetime="' + p.date + '">' + esc(p.dateline) + '</time></p></div></div>' +
+      '<div class="p-cols e-cols" lang="' + p.lang + '"><figure class="p-shot e-lead">' + img(p.lead, true) + '<figcaption class="p-cap muted">' + esc(p.lead[1]) + '</figcaption></figure>' +
+      '<div class="wrap p-body e-body">' + body + '</div></div>' +
+      (p.gallery ? '<div class="wrap" lang="' + p.lang + '"><div class="e-gallery rise">' + p.gallery.map(fig).join('') + '</div></div>' : '') +
+      '<div class="wrap"><div class="page-end rise"><button class="pe-home pe-explore" type="button">' + BACK + '<span>{{common.explore}}</span></button><button class="p-next loop-next" data-id="' + next.id + '"><span class="label muted">{{common.next}}</span>' + loopLine(next.title) + '</button></div></div>';
+    watch(project);
+  }
+  /* Each Explore page has its own address: /#explore/<id> (Netlify sends /explore/<id> there) */
+  var EXPLORE = /^#explore\/([\w-]+)$/;
+  function openProject(id, card, fromImg, fromHistory) {
     var p = PROJECTS.filter(function (x) { return x.id === id; })[0];
     if (!p) return;
     var from = fromImg || (card ? card.querySelector('img') : null);
     if (card) { lastScroll = window.scrollY; lastCard = card; }
     if (from) from.style.viewTransitionName = 'shot';
+    if (!fromHistory && location.hash !== '#explore/' + id) {
+      try { if (EXPLORE.test(location.hash)) history.replaceState({ view: 'project' }, '', '#explore/' + id); else history.pushState({ view: 'project' }, '', '#explore/' + id); } catch (err) {}
+    }
     change(function () {
       if (from) from.style.viewTransitionName = '';
       renderProject(p);
@@ -1842,7 +1898,7 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
     if (!same && from) from.style.viewTransitionName = '';
     var t = change(function () {
       project.hidden = true; cal.hidden = true; ab.hidden = true; $('impressum').hidden = true; $('privacy').hidden = true; home.hidden = false; project.innerHTML = ''; cal.innerHTML = '';
-      if (location.hash === '#biography') { try { history.replaceState(null, '', location.pathname + location.search); } catch (err) {} }
+      if (location.hash === '#biography' || EXPLORE.test(location.hash)) { try { history.replaceState(null, '', location.pathname + location.search); } catch (err) {} }
       document.body.dataset.tone = lastCard ? 'dark' : 'light';
       if (same) to.style.viewTransitionName = 'shot';
       root.style.scrollBehavior = 'auto'; window.scrollTo(0, lastScroll); root.style.scrollBehavior = '';
@@ -1926,6 +1982,17 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
   window.addEventListener('popstate', function () { if (location.hash === '#biography') { if (ab.hidden) openAbout(true); } else if (!ab.hidden) closeProject(); });
   if (location.hash === '#biography') setTimeout(function () { window.scrollTo(0, 0); openAbout(true); lastScroll = 0; }, 60);
   if (location.hash === '#impressum' || location.hash === '#privacy') setTimeout(function () { openPage(location.hash.slice(1)); }, 60);
+  /* An Explore page as its own address: back goes home; arriving there, closing it lands on the Explore list */
+  window.addEventListener('popstate', function () {
+    var m = location.hash.match(EXPLORE);
+    if (m) { if (project.hidden || renderedId !== m[1]) openProject(m[1], null, null, true); }
+    else if (!project.hidden && location.hash !== '#biography') closeProject();
+  });
+  (function () {
+    var m = location.hash.match(EXPLORE);
+    if (!m || !PROJECTS.some(function (x) { return x.id === m[1]; })) return;
+    setTimeout(function () { var x = $('projects'); lastScroll = x ? Math.max(0, x.getBoundingClientRect().top + window.scrollY - 24) : 0; openProject(m[1], null, null, true); }, 60);
+  })();
 
   /* More videos / More reviews: the strongest first, the rest one tap away */
   document.addEventListener('click', function (e) {
@@ -2213,7 +2280,7 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
       if (!$('impressum').hidden) return '#impressum';
       if (!$('privacy').hidden) return '#privacy';
       if (!cal.hidden) return '#concerts';
-      if (!project.hidden) return '#projects';
+      if (!project.hidden) return EXPLORE.test(location.hash) ? location.hash : '#projects';
       var at = '', best = -Infinity;
       ['concerts', 'projects', 'recordings', 'contact'].forEach(function (id) {
         var el = $(id), top = el ? el.getBoundingClientRect().top : Infinity;

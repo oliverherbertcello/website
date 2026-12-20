@@ -73,6 +73,20 @@
   to = "/#contact"
   status = 301
 
+# Explore pages have their own address (the page opens them from the #): /explore/michael, /de/explore/michael ...
+[[redirects]]
+  from = "/explore/:id"
+  to = "/#explore/:id"
+  status = 301
+[[redirects]]
+  from = "/de/explore/:id"
+  to = "/de/#explore/:id"
+  status = 301
+[[redirects]]
+  from = "/es/explore/:id"
+  to = "/es/#explore/:id"
+  status = 301
+
 # Anything else that no longer exists goes to the homepage
 [[redirects]]
   from = "/*"
