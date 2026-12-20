@@ -144,6 +144,36 @@ def remember_script(lang):
             'location.replace(u+location.hash)}catch(e){}</script>' % (to, lang))
 
 
+def share_pages(T):
+    """For an Explore page with "share" in projects.json: a small page at /explore/<id>/ (and /de/, /es/) whose head gives
+    link previews (title, text, photo) and which sends a visitor on to the page itself (/#explore/<id>). Link previews read
+    this head and run no script; people are sent on by the script at once."""
+    for p in T.data['projects']:
+        sh = p.get('share')
+        if not sh: continue
+        for lang in LANGS:
+            base = '/' if lang == 'en' else '/' + lang + '/'
+            here = URL.rstrip('/') + base + 'explore/' + p['id']
+            to = base + '#explore/' + p['id']
+            e = lambda x: html.escape(x, quote=True)
+            title = p.get('head') or T.pick(p['title'], lang, 'projects')
+            page = ('<!doctype html><html lang="%s"><head><meta charset="utf-8">'
+                    '<meta name="viewport" content="width=device-width, initial-scale=1">'
+                    '<title>%s · Oliver Herbert</title><meta name="description" content="%s">'
+                    '<link rel="canonical" href="%s"><link rel="icon" href="/img/favicon.svg" type="image/svg+xml">'
+                    '<meta property="og:type" content="article"><meta property="og:site_name" content="Oliver Herbert">'
+                    '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">'
+                    '<meta property="og:image" content="%simg/%s"><meta property="og:image:width" content="%d"><meta property="og:image:height" content="%d">'
+                    '<meta property="og:image:alt" content="%s"><meta name="twitter:card" content="summary_large_image">'
+                    '<script>location.replace(%s)</script></head>'
+                    '<body style="font-family:Georgia,serif;margin:40px"><p><a href="%s">%s</a></p></body></html>\n') % (
+                p.get('lang', lang), e(title), e(sh['description']), here, e(title), e(sh['description']), here,
+                URL, sh['image'], sh['w'], sh['h'], e(sh['alt']), json.dumps(to), e(to), e(title))
+            out = os.path.join(ROOT, 'public', *([] if lang == 'en' else [lang]), 'explore', p['id'], 'index.html')
+            os.makedirs(os.path.dirname(out), exist_ok=True)
+            if not os.path.exists(out) or open(out, encoding='utf-8').read() != page: open(out, 'w', encoding='utf-8').write(page)
+
+
 def sitemap():
     url = lambda l: URL if l == 'en' else URL + l + '/'
     if len(LANGS) < 2:
@@ -240,6 +270,7 @@ def main():
         open(out, 'w', encoding='utf-8').write(page)
         pdf, changed = make_pdf(T, lang)
         print('built %s%s' % (os.path.relpath(out, ROOT), ', updated ' + os.path.relpath(pdf, ROOT) if changed else ''))
+    share_pages(T)
     sm = os.path.join(ROOT, 'public', 'sitemap.xml')
     if open(sm, encoding='utf-8').read() != sitemap(): open(sm, 'w', encoding='utf-8').write(sitemap())
     bad = {l: p for l, p in T.problems.items() if l in LANGS}

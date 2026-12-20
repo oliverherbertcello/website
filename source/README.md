@@ -25,6 +25,9 @@ The design and the words are kept apart, so English, German and Spanish can shar
     `body` is a list of blocks: `{"p": text}` (optionally with `"watch": [label, YouTube id, start seconds]` or `"link": [label, url]`
     after it), `{"figs": [[img, caption, w, h], ...]}` (one row, photos share a height, never cropped), `{"poem": text}`
     (stanzas split by blank lines); then `gallery` (same photo format) and `lead`. Photos in `public/img/michael/`.
+  - `"share"` (image, w, h, alt, description) makes the build write `public/explore/<id>/index.html` (and `/de/`, `/es/`): a small page
+    whose head gives link previews (title, text, a 1200x630 photo) and whose script sends visitors on to `/#explore/<id>`.
+    Netlify serves that file before the `/explore/:id` redirect.
 - **A text that can differ by language** is an object:
   `{"en": "Concerts", "de": "Konzerte", "de_from": "Concerts", "es": "Conciertos", "es_from": "Concerts"}`.
   `de_from` and `es_from` hold the English each translation was made from. A plain string (a name, date, link or file name)

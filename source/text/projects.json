@@ -197,7 +197,14 @@
     1200,
     1600
    ]
-  ]
+  ],
+  "share": {
+   "image": "michael/share-mtt.jpg",
+   "w": 1200,
+   "h": 630,
+   "alt": "Oliver Herbert and Michael Tilson Thomas shaking hands on stage with the San Francisco Symphony",
+   "description": "Once, when I was visiting him, he told me that a great piece of music is like a national park, and we performers are the tour guides."
+  }
  },
  {
   "id": "schnittke",
