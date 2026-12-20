@@ -1,6 +1,9 @@
 [
  {
-  "id": "michael",
+  "id": "mtt",
+  "aliases": [
+   "michael"
+  ],
   "essay": true,
   "lang": "en",
   "title": {

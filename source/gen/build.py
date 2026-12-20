@@ -147,11 +147,12 @@ def remember_script(lang):
 def share_pages(T):
     """For an Explore page with "share" in projects.json: a small page at /explore/<id>/ (and /de/, /es/) whose head gives
     link previews (title, text, photo) and which sends a visitor on to the page itself (/#explore/<id>). Link previews read
-    this head and run no script; people are sent on by the script at once."""
+    this head and run no script; people are sent on by the script at once. An old address of the page ("aliases") gets the
+    same page, which points previews and visitors to the current address."""
     for p in T.data['projects']:
         sh = p.get('share')
         if not sh: continue
-        for lang in LANGS:
+        for lang, name in [(l, n) for l in LANGS for n in [p['id']] + p.get('aliases', [])]:
             base = '/' if lang == 'en' else '/' + lang + '/'
             here = URL.rstrip('/') + base + 'explore/' + p['id']
             to = base + '#explore/' + p['id']
@@ -169,7 +170,7 @@ def share_pages(T):
                     '<body style="font-family:Georgia,serif;margin:40px"><p><a href="%s">%s</a></p></body></html>\n') % (
                 p.get('lang', lang), e(title), e(sh['description']), here, e(title), e(sh['description']), here,
                 URL, sh['image'], sh['w'], sh['h'], e(sh['alt']), json.dumps(to), e(to), e(title))
-            out = os.path.join(ROOT, 'public', *([] if lang == 'en' else [lang]), 'explore', p['id'], 'index.html')
+            out = os.path.join(ROOT, 'public', *([] if lang == 'en' else [lang]), 'explore', name, 'index.html')
             os.makedirs(os.path.dirname(out), exist_ok=True)
             if not os.path.exists(out) or open(out, encoding='utf-8').read() != page: open(out, 'w', encoding='utf-8').write(page)
 

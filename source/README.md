@@ -19,7 +19,7 @@ The design and the words are kept apart, so English, German and Spanish can shar
   - `bio.json`: the biography, shared by the About page and the Biography PDF (below).
   - Explore pages have their own address: `/#explore/<id>` (Netlify sends `/explore/<id>`, `/de/explore/<id>`, `/es/explore/<id>` there).
     The browser's Back returns home; arriving at one directly, its Explore button lands on the Explore list.
-  - An essay in Oliver's own words (`"essay": true`, first: "For Michael", Dec 2026): the page stays in its own language
+  - An essay in Oliver's own words (`"essay": true`, first: "Remembering MTT" at /explore/mtt, Dec 2026): the page stays in its own language
     (`"lang": "en"`) on every version of the site, so its texts are plain strings (the same everywhere, nothing to translate) and
     the article carries `lang="en"`. Only the Explore title and line under it (`title`, `sub`) are translated.
     `body` is a list of blocks: `{"p": text}` (optionally with `"watch": [label, YouTube id, start seconds]` or `"link": [label, url]`
@@ -28,6 +28,8 @@ The design and the words are kept apart, so English, German and Spanish can shar
   - `"share"` (image, w, h, alt, description) makes the build write `public/explore/<id>/index.html` (and `/de/`, `/es/`): a small page
     whose head gives link previews (title, text, a 1200x630 photo) and whose script sends visitors on to `/#explore/<id>`.
     Netlify serves that file before the `/explore/:id` redirect.
+  - `"aliases"` lists a page's old ids (the MTT essay was `michael` until Dec 20, now `mtt`). The build writes the same share page at
+    each old address, pointing to the current one, and the site turns `#explore/<old id>` into `#explore/<id>`.
 - **A text that can differ by language** is an object:
   `{"en": "Concerts", "de": "Konzerte", "de_from": "Concerts", "es": "Conciertos", "es_from": "Concerts"}`.
   `de_from` and `es_from` hold the English each translation was made from. A plain string (a name, date, link or file name)

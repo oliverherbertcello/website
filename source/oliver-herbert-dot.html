@@ -1660,7 +1660,7 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
     }).join('');
   })();
   /* Explore: titles in a loose stagger; each takes the colour of its photo */
-  var XC = { michael: '#C9B9A5', wolicht: '#E7E3D6', schnittke: '#E8867C', wiebitte: '#CDB297', desenne: '#E49680', pressure: '#97C3CD', beethoven: '#D4B090', trio: '#CDAF97', williams: '#CDAD97', tica: '#CDC297', raderberg: '#CDA197', sf: '#DD9D87', stop: '#E8867C', timeline: '#D9D6CC' };
+  var XC = { mtt: '#C9B9A5', wolicht: '#E7E3D6', schnittke: '#E8867C', wiebitte: '#CDB297', desenne: '#E49680', pressure: '#97C3CD', beethoven: '#D4B090', trio: '#CDAF97', williams: '#CDAD97', tica: '#CDC297', raderberg: '#CDA197', sf: '#DD9D87', stop: '#E8867C', timeline: '#D9D6CC' };
   var XOFF = ['0%', '9%', '3%', '13%', '6%', '1%', '11%', '4%', '14%', '2%', '8%', '12%'];
   $('grid').innerHTML = PROJECTS.map(function (p, n) {
     var th = p.img ? '<img src="img/' + p.img + '.jpg" alt="" loading="lazy">' : '';
@@ -1992,6 +1992,12 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
     if (m) { if (project.hidden || renderedId !== m[1]) openProject(m[1], null, null, true); }
     else if (!project.hidden && location.hash !== '#biography') closeProject();
   });
+  /* An old address of a page (its "aliases" in projects.json) turns into its current one */
+  (function () {
+    var m = location.hash.match(EXPLORE);
+    var p = m && PROJECTS.filter(function (x) { return (x.aliases || []).indexOf(m[1]) >= 0; })[0];
+    if (p) { try { history.replaceState(null, '', '#explore/' + p.id); } catch (err) {} }
+  })();
   (function () {
     var m = location.hash.match(EXPLORE);
     if (!m || !PROJECTS.some(function (x) { return x.id === m[1]; })) return;

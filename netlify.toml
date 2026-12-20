@@ -73,7 +73,7 @@
   to = "/#contact"
   status = 301
 
-# Explore pages have their own address (the page opens them from the #): /explore/michael, /de/explore/michael ...
+# Explore pages have their own address (the page opens them from the #): /explore/mtt, /de/explore/mtt ...
 [[redirects]]
   from = "/explore/:id"
   to = "/#explore/:id"
