@@ -17,6 +17,14 @@ The design and the words are kept apart, so English, German and Spanish can shar
     Upcoming/past and the homepage "next concert" are computed from today's date. Upcoming links read "Details and tickets", past ones "Presenter".
   - `films.json` (videos), `albums.json`, `tracks.json` (audio player; files in `public/audio/`), `projects.json` (Explore pages), `chrono.json` (timeline).
   - `bio.json`: the biography, shared by the About page and the Biography PDF (below).
+  - Explore pages have their own address: `/#explore/<id>` (Netlify sends `/explore/<id>`, `/de/explore/<id>`, `/es/explore/<id>` there).
+    The browser's Back returns home; arriving at one directly, its Explore button lands on the Explore list.
+  - An essay in Oliver's own words (`"essay": true`, first: "For Michael", Dec 2026): the page stays in its own language
+    (`"lang": "en"`) on every version of the site, so its texts are plain strings (the same everywhere, nothing to translate) and
+    the article carries `lang="en"`. Only the Explore title and line under it (`title`, `sub`) are translated.
+    `body` is a list of blocks: `{"p": text}` (optionally with `"watch": [label, YouTube id, start seconds]` or `"link": [label, url]`
+    after it), `{"figs": [[img, caption, w, h], ...]}` (one row, photos share a height, never cropped), `{"poem": text}`
+    (stanzas split by blank lines); then `gallery` (same photo format) and `lead`. Photos in `public/img/michael/`.
 - **A text that can differ by language** is an object:
   `{"en": "Concerts", "de": "Konzerte", "de_from": "Concerts", "es": "Conciertos", "es_from": "Concerts"}`.
   `de_from` and `es_from` hold the English each translation was made from. A plain string (a name, date, link or file name)
