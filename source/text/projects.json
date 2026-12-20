@@ -3,8 +3,20 @@
   "id": "michael",
   "essay": true,
   "lang": "en",
-  "title": {"en": "MTT", "de": "MTT", "de_from": "MTT", "es": "MTT", "es_from": "MTT"},
-  "sub": {"en": "December 2026", "de": "Dezember 2026", "de_from": "December 2026", "es": "Diciembre de 2026", "es_from": "December 2026"},
+  "title": {
+   "en": "MTT",
+   "de": "MTT",
+   "de_from": "MTT",
+   "es": "MTT",
+   "es_from": "MTT"
+  },
+  "sub": {
+   "en": "December 2026",
+   "de": "Dezember 2026",
+   "de_from": "December 2026",
+   "es": "Diciembre de 2026",
+   "es_from": "December 2026"
+  },
   "img": "michael/mtt-09",
   "ratio": "1200 / 1600",
   "head": "For Michael",
@@ -88,6 +100,16 @@
    },
    {
     "p": "Concertos with him and the San Francisco Symphony followed."
+   },
+   {
+    "figs": [
+     [
+      "michael/mtt-playing",
+      "Playing with Michael and the San Francisco Symphony.",
+      1080,
+      720
+     ]
+    ]
    },
    {
     "figs": [
