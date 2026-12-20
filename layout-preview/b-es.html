@@ -2422,28 +2422,42 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
 })();
 </script>
 <style id="layout-preview">
-/* B. One line: every heading, title and paragraph starts on one vertical line.
-   The left column keeps only small things (dates, covers, labels). On the About page the names sit above their text,
-   and the pictures stand between paragraphs instead of being wrapped. */
+/* B. Centered axis: titles sit on the middle of the page, the lists keep their columns beneath them.
+   On the About page the text is one centered column, and the pictures step out of it, left and right in turn. */
 @media (min-width: 900px) {
   html:root .about .ab-rest { max-width: none; }
-  html:root section.list > h2, html:root section.close > h2.big, html:root .list h3, html:root .list .vhead,
-  html:root .list-more-row, html:root section.quote .quotes, html:root section.quote .qdots,
-  html:root .about .ab-entry { margin-left: calc(var(--rail) + var(--rail-gap)); }
-  html:root .xlist { margin-left: calc(var(--rail) + var(--rail-gap)); }
-  html:root .quote blockquote { max-width: 15em; }
+  html:root .about .ab-entry { margin-inline: auto; width: 380px; }
+  html:root section.list > h2, html:root section.close > h2.big, html:root .list h3 { text-align: center; text-indent: 0 !important; }
+  html:root .list .vhead { justify-content: center; position: relative; }
+  html:root .list .vhead .yt-more { position: absolute; right: 0; bottom: 0; }
+  html:root .list-more-row { display: flex; justify-content: center; }
+  /* Explore: one centered column of titles, the picture beside it on the right */
+  html:root .xlist { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); }
+  html:root .xrows { grid-column: 2; }
+  html:root .xpeek { grid-column: 3; }
+  html:root .xrow { justify-content: center; text-align: center; padding-left: 0 !important; }
+  html:root .xrow::before { display: none !important; }
+  html:root .xrow > * { flex-basis: 100%; }
+  /* press quote centered */
+  html:root section.quote .quotes { justify-items: center; text-align: center; }
+  html:root .quote blockquote { margin-inline: auto; max-width: 15em; }
+  html:root section.quote .qdots { justify-content: center; margin-left: 0; }
+  /* contact: a centered block */
+  html:root section.close > .railed { max-width: 860px; margin-inline: auto; grid-template-columns: 220px minmax(0, 1fr); }
+  html:root section.close > .railed > .lab { justify-self: end; text-align: right; }
   /* About page */
-  html:root #aboutpage .bb { display: block !important; padding-top: 72px !important; margin-left: calc(var(--rail) + var(--rail-gap)); max-width: 820px; }
-  html:root #aboutpage .bb:first-child { padding-top: 40px !important; }
-  html:root #aboutpage .bb-lab { margin: 0 0 24px !important; text-align: left; }
-  html:root #aboutpage .bb-text { max-width: 36em !important; }
-  html:root #aboutpage .wf.l, html:root #aboutpage .wf.r { float: none !important; margin: 32px 0 32px !important; }
-  html:root #aboutpage .wf.r { width: 72% !important; margin-left: 28% !important; }
-  html:root #aboutpage .wf.l { width: 72% !important; margin-left: -10% !important; }
-  html:root #aboutpage .bb-text > .wf:first-child { margin-top: 0 !important; }
-  html:root #aboutpage .wf.wide, html:root #aboutpage .wstrip { width: calc(100% + 240px) !important; max-width: none; }
-  html:root #aboutpage .wcovers { width: 60% !important; margin-left: 0 !important; }
-  html:root #aboutpage .bbwrap .bb-strip, html:root #aboutpage .bbwrap .bb-wide { margin-left: 0; }
+  html:root article#aboutpage > h1 { margin-left: auto !important; margin-right: auto !important; text-align: center; text-indent: 0 !important; max-width: 36em !important; }
+  html:root #aboutpage .bb { display: block !important; padding-top: 88px !important; max-width: 36em; margin-inline: auto; }
+  html:root #aboutpage .bb:first-child { padding-top: 48px !important; }
+  html:root #aboutpage .bb-lab { margin: 0 0 28px !important; text-align: center; text-indent: 0 !important; }
+  html:root #aboutpage .bb-text { max-width: none !important; }
+  html:root #aboutpage .wf.r { float: right !important; width: 46% !important; margin: 6px -22% 20px 36px !important; }
+  html:root #aboutpage .wf.l { float: left !important; width: 46% !important; margin: 6px 36px 20px -22% !important; }
+  html:root #aboutpage .wf.wide { width: 144% !important; margin: 32px -22% 40px !important; max-width: none; }
+  html:root #aboutpage .wstrip { margin-top: 24px; }
+  html:root #aboutpage .wcovers { width: 46% !important; }
+  html:root #aboutpage > .np-sec, html:root #aboutpage > .railed, html:root #aboutpage > .btn-row { margin-left: auto !important; margin-right: auto !important; max-width: 36em !important; }
+  html:root #aboutpage > .railed > .lab, html:root #aboutpage .np-h, html:root #aboutpage .pr-group { text-align: center; text-indent: 0 !important; }
 }
 </style>
 </body></html>
