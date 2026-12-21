@@ -64,6 +64,14 @@
     {"en": "Janáček: Pohádka (Fairy Tale)", "de": "Janáček: Pohádka (Märchen)", "de_from": "Janáček: Pohádka (Fairy Tale)", "es": "Janáček: Pohádka (Cuento de hadas)", "es_from": "Janáček: Pohádka (Fairy Tale)"},
     {"en": "Fauré: Cello Sonata No. 2 in G minor, Op. 117", "de": "Fauré: Cellosonate Nr. 2 g-Moll op. 117", "de_from": "Fauré: Cello Sonata No. 2 in G minor, Op. 117", "es": "Fauré: Sonata para violonchelo n.º 2 en sol menor, op. 117", "es_from": "Fauré: Cello Sonata No. 2 in G minor, Op. 117"}
    ],
+   "films": [
+    [
+     "s_lDfbhrEGc",
+     {"en": "Janáček: Pohádka, I. Con moto", "de": "Janáček: Pohádka, I. Con moto", "de_from": "Janáček: Pohádka, I. Con moto", "es": "Janáček: Pohádka, I. Con moto", "es_from": "Janáček: Pohádka, I. Con moto"},
+     {"en": "Film by Mimi Pfahler", "de": "Film von Mimi Pfahler", "de_from": "Film by Mimi Pfahler", "es": "Película de Mimi Pfahler", "es_from": "Film by Mimi Pfahler"},
+     "v-pohadka"
+    ]
+   ],
    "text": [
     {"en": "Frame of Mind, released on 12 June 2020, is Oliver Herbert’s debut album, recorded with pianist Xiaohui Yang. An independent project, it was made with audio engineer Drew Schlegel, producer Ronaldo Rolim and visual artist Jeong Im Yi, who created the original artwork for the cover.", "de": "Frame of Mind, erschienen am 12. Juni 2020, ist Oliver Herberts Debütalbum, aufgenommen mit Xiaohui Yang am Klavier. Das unabhängige Projekt entstand mit Drew Schlegel (Ton), Ronaldo Rolim (Produktion) und Jeong Im Yi (bildende Kunst, Originalkunstwerk für das Cover).", "de_from": "Frame of Mind, released on 12 June 2020, is Oliver Herbert’s debut album, recorded with pianist Xiaohui Yang. An independent project, it was made with audio engineer Drew Schlegel, producer Ronaldo Rolim and visual artist Jeong Im Yi, who created the original artwork for the cover.", "es": "Frame of Mind, publicado el 12 de junio de 2020, es el álbum debut de Oliver Herbert, grabado con Xiaohui Yang al piano. Es un proyecto independiente, realizado con Drew Schlegel (ingeniería de sonido), Ronaldo Rolim (producción) y Jeong Im Yi (artes visuales, obra original de la portada).", "es_from": "Frame of Mind, released on 12 June 2020, is Oliver Herbert’s debut album, recorded with pianist Xiaohui Yang. An independent project, it was made with audio engineer Drew Schlegel, producer Ronaldo Rolim and visual artist Jeong Im Yi, who created the original artwork for the cover."}
    ],
