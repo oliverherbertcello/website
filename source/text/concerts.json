@@ -29,11 +29,11 @@
  {
   "start": "2027-02-12",
   "end": "",
-  "title": {"en": "Details to be announced", "de": "Details folgen", "de_from": "Details to be announced", "es": "Detalles por anunciar", "es_from": "Details to be announced"},
+  "title": {"en": "Alma Concerts", "de": "Alma Concerts", "de_from": "Alma Concerts", "es": "Alma Concerts", "es_from": "Alma Concerts"},
   "place": {"en": "Wrocław, Poland", "de": "Wrocław, Polen", "de_from": "Wrocław, Poland", "es": "Breslavia, Polonia", "es_from": "Wrocław, Poland"},
-  "program": "",
-  "details": "",
-  "url": ""
+  "program": {"en": "(Nie)Pieśni: recital with Jerzy Chwastyk, guitar", "de": "(Nie)Pieśni: Duoabend mit Jerzy Chwastyk, Gitarre", "de_from": "(Nie)Pieśni: recital with Jerzy Chwastyk, guitar", "es": "(Nie)Pieśni: recital con Jerzy Chwastyk, guitarra", "es_from": "(Nie)Pieśni: recital with Jerzy Chwastyk, guitar"},
+  "details": {"en": "Schubert: Arpeggione Sonata in A minor, D. 821. Also songs by Schubert, Schumann and Rachmaninoff, and music by Bach. Oratorium Marianum, University of Wrocław.", "de": "Schubert: Arpeggione-Sonate a-Moll D 821. Außerdem Lieder von Schubert, Schumann und Rachmaninow sowie Musik von Bach. Oratorium Marianum, Universität Wrocław.", "de_from": "Schubert: Arpeggione Sonata in A minor, D. 821. Also songs by Schubert, Schumann and Rachmaninoff, and music by Bach. Oratorium Marianum, University of Wrocław.", "es": "Schubert: Sonata Arpeggione en la menor, D. 821. También canciones de Schubert, Schumann y Rajmáninov, y música de Bach. Oratorium Marianum, Universidad de Breslavia.", "es_from": "Schubert: Arpeggione Sonata in A minor, D. 821. Also songs by Schubert, Schumann and Rachmaninoff, and music by Bach. Oratorium Marianum, University of Wrocław."},
+  "url": "https://goingapp.pl/wydarzenie/alma-concerts-nie-piesni-oliver-herbert-wiolonczela-jerzy-chwastyk-gitara/wroclaw-luty-2027"
  },
  {
   "start": "2027-02-06",
