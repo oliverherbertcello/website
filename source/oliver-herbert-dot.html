@@ -9,11 +9,13 @@
 (function () {
   var r = document.documentElement, b = document.body, h = location.hash, seen = false;
   r.classList.add('js');
+  if (/^#(biography|impressum|privacy|explore\/[\w-]+)$/.test(h)) { r.classList.add('deep'); r.style.setProperty('--p', '1'); }
+  else if (b && (!h || h === '#intro' || h === '#top')) b.dataset.tone = 'portrait';
+  /* (the ground is set first: asking about reduced motion can make the browser work out the page's styles, and a ground
+     set after that would fade in from white) */
   try { seen = sessionStorage.getItem('oh-intro') === '1'; } catch (e) {}
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if ((!seen || h === '#intro') && !reduce && 'animate' in r) r.classList.add('overture');
-  if (/^#(biography|impressum|privacy|explore\/[\w-]+)$/.test(h)) { r.classList.add('deep'); r.style.setProperty('--p', '1'); }
-  else if (b && (!h || h === '#intro' || h === '#top')) b.dataset.tone = 'portrait';
   setTimeout(function () {
     if (document.body.classList.contains('landed')) return;
     r.classList.remove('overture', 'deep'); document.body.classList.remove('overture'); document.body.classList.add('landed');
