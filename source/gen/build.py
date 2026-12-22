@@ -243,7 +243,12 @@ def render(T, lang):
         '<meta property="og:image" content="%sog.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="%s">' % (URL, title),
         '<meta name="twitter:card" content="summary_large_image">',
         '<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Oliver Herbert","jobTitle":"Cellist","url":"%s","sameAs":["https://www.youtube.com/@OliverHerbertCello","https://www.instagram.com/oliverherbert_/"]}</script>' % URL,
-        '<style>[hidden]{display:none!important}body{margin:0}</style></head><body>']
+        # Before any frame: the ground at the top of the homepage is the portrait's from the start (oh-start), and the ground
+        # does not fade while the page loads (oh-still); the design's script lifts both once the page is drawn
+        '<style>[hidden]{display:none!important}body{margin:0}html.oh-start{background:#343426}'
+        'html.oh-still body,html.oh-still .bar,html.oh-still .mono{transition:none!important}</style>',
+        '<script>(function(){var r=document.documentElement,h=location.hash;r.classList.add("oh-still");'
+        'if(!h||h==="#intro"||h==="#top")r.classList.add("oh-start")})()</script></head><body>']
     page = '\n'.join(head) + '\n' + body + ('' if body.endswith('\n') else '\n') + '</body></html>\n'
     return page if lang == 'en' else relocate(page)
 

@@ -7,7 +7,8 @@
 <meta property="og:image" content="https://oliverherbertcello.com/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Oliver Herbert, cellist">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Oliver Herbert","jobTitle":"Cellist","url":"https://oliverherbertcello.com/","sameAs":["https://www.youtube.com/@OliverHerbertCello","https://www.instagram.com/oliverherbert_/"]}</script>
-<style>[hidden]{display:none!important}body{margin:0}</style></head><body>
+<style>[hidden]{display:none!important}body{margin:0}html.oh-start{background:#343426}html.oh-still body,html.oh-still .bar,html.oh-still .mono{transition:none!important}</style>
+<script>(function(){var r=document.documentElement,h=location.hash;r.classList.add("oh-still");if(!h||h==="#intro"||h==="#top")r.classList.add("oh-start")})()</script></head><body>
 <script>
 /* Before the first frame is drawn. The page is set up here, so nothing shows that the script at the end then changes:
    "js" on <html> (styles that wait for the script), and on a first visit "overture", which keeps the page hidden until the
@@ -26,7 +27,7 @@
   if ((!seen || h === '#intro') && !reduce && 'animate' in r) r.classList.add('overture');
   setTimeout(function () {
     if (document.body.classList.contains('landed')) return;
-    r.classList.remove('overture', 'deep'); document.body.classList.remove('overture'); document.body.classList.add('landed');
+    r.classList.remove('overture', 'deep', 'oh-still', 'oh-start'); document.body.classList.remove('overture'); document.body.classList.add('landed');
   }, 4000);
 })();
 </script>
@@ -1627,6 +1628,8 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
     var mono = document.getElementById('mono'), nameEl = document.getElementById('top-link');
     function land() { root.classList.remove('overture'); document.body.classList.remove('overture'); document.body.classList.add('landed'); nameEl.classList.add('go'); }
     /* Whether to play it was decided before the first frame (the script at the top of the page) */
+    /* The page is drawn: the ground may fade again, and the page's own ground takes over from the one set in the head */
+    requestAnimationFrame(function () { requestAnimationFrame(function () { root.classList.remove('oh-still', 'oh-start'); }); });
     try { sessionStorage.setItem('oh-intro', '1'); } catch (e) {}
     if (!root.classList.contains('overture') || !mono.animate) { land(); return; }
     var r = mono.getBoundingClientRect();

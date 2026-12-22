@@ -79,7 +79,8 @@ Nothing the script changes may be visible in the first frame. A small script at 
 anything is drawn: `js` on `<html>`; `overture` on a first visit in a browser session (or with `#intro`; never with reduced
 motion), which hides the page and the monogram until the monogram animation opens it; `deep` when arriving at `#biography`,
 an Explore page, Impressum or Privacy, which hides the homepage until that page opens; and the portrait's ground at the top of
-the homepage. The overture script at the end only plays what was decided there. If the page has not landed after 4 seconds
+the homepage. Before that, the page head (written by `build.py`) gives the window the portrait's ground and stops the
+ground from fading while the page loads (`oh-start`, `oh-still`), so a frame drawn early is never white with a dark top bar. The overture script at the end only plays what was decided there. If the page has not landed after 4 seconds
 (a script error), it shows anyway. The next concert on the portrait and in the menu is written by `build.py` from
 `concerts.json` (`{{next:what}}`, `{{next:where}}`, `{{next:menu}}`); the script still updates it from today's date.
 Never type a concert into the design.

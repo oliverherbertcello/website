@@ -18,7 +18,7 @@
   if ((!seen || h === '#intro') && !reduce && 'animate' in r) r.classList.add('overture');
   setTimeout(function () {
     if (document.body.classList.contains('landed')) return;
-    r.classList.remove('overture', 'deep'); document.body.classList.remove('overture'); document.body.classList.add('landed');
+    r.classList.remove('overture', 'deep', 'oh-still', 'oh-start'); document.body.classList.remove('overture'); document.body.classList.add('landed');
   }, 4000);
 })();
 </script>
@@ -1619,6 +1619,8 @@ article#aboutpage > h1 { border-bottom: 0; padding-bottom: 0; }
     var mono = document.getElementById('mono'), nameEl = document.getElementById('top-link');
     function land() { root.classList.remove('overture'); document.body.classList.remove('overture'); document.body.classList.add('landed'); nameEl.classList.add('go'); }
     /* Whether to play it was decided before the first frame (the script at the top of the page) */
+    /* The page is drawn: the ground may fade again, and the page's own ground takes over from the one set in the head */
+    requestAnimationFrame(function () { requestAnimationFrame(function () { root.classList.remove('oh-still', 'oh-start'); }); });
     try { sessionStorage.setItem('oh-intro', '1'); } catch (e) {}
     if (!root.classList.contains('overture') || !mono.animate) { land(); return; }
     var r = mono.getBoundingClientRect();
