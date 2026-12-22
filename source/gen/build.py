@@ -13,7 +13,7 @@ Texts: any text that can differ by language is an object {"en": ..., "de": ..., 
 "de_from" holds the English the German was made from; when "en" changes, the German counts as out of date until it is
 updated and "de_from" set to the new English. Plain strings (names, dates, links) are the same in every language.
 """
-import html, json, os, re, sys
+import datetime, html, json, os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SRC = os.path.join(ROOT, 'source', 'oliver-herbert-dot.html')
@@ -166,7 +166,8 @@ def share_pages(T):
                     '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">'
                     '<meta property="og:image" content="%simg/%s"><meta property="og:image:width" content="%d"><meta property="og:image:height" content="%d">'
                     '<meta property="og:image:alt" content="%s"><meta name="twitter:card" content="summary_large_image">'
-                    '<script>location.replace(%s)</script></head>'
+                    '<style>.js body{visibility:hidden;animation:show 0s 3s forwards}@keyframes show{to{visibility:visible}}</style>'
+                    '<script>document.documentElement.className="js";location.replace(%s)</script></head>'
                     '<body style="font-family:Georgia,serif;margin:40px"><p><a href="%s">%s</a></p></body></html>\n') % (
                 p.get('lang', lang), e(title), e(sh['description']), here, e(title), e(sh['description']), here,
                 URL, sh['image'], sh['w'], sh['h'], e(sh['alt']), json.dumps(to), e(to), e(title))
@@ -190,6 +191,20 @@ def relocate(page):
     return page
 
 
+def next_concert(T, lang):
+    """The next concert, for the portrait and the menu, written as the page's script writes it ("10 Jan · Title" and the place).
+    Filled in at build time so the page never holds an old one; the script still updates it from today's date as concerts pass."""
+    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    up = [c for c in T.data['concerts'] if (c['end'] or c['start']) >= today]
+    if not up: return {'what': '', 'where': '', 'menu': ''}
+    c = up[-1]
+    y, mo, d = (int(x) for x in c['start'].split('-'))
+    month = T.text('date.' + ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'][mo - 1], lang)
+    when = T.text('date.day', lang).replace('{d}', str(d)) + ' ' + month
+    title, place = T.pick(c['title'], lang, 'concerts'), T.pick(c['place'], lang, 'concerts')
+    return {'what': when + ' · ' + title, 'where': place, 'menu': when + ' · ' + title + ', ' + place}
+
+
 def render(T, lang):
     tpl = open(SRC, encoding='utf-8').read()
     cut = tpl.index('<script>\n(function')
@@ -205,6 +220,8 @@ def render(T, lang):
     if used != have: sys.exit('build: bio paragraphs in the template %s and in bio.json "site" %s differ' % (sorted(used - have), sorted(have - used)))
     markup = re.sub(r'\{\{bio:(\w+) (\d+)\}\}', bio_par, markup)
     markup = re.sub(r'\{\{langs:(top|menu|hero)\}\}', lambda m: lang_links(T, lang, m.group(1)), markup)
+    nxt = next_concert(T, lang)
+    markup = re.sub(r'\{\{next:(what|where|menu)\}\}', lambda m: html.escape(nxt[m.group(1)], quote=False), markup)
     markup = re.sub(r'\{\{([\w.-]+)\}\}', lambda m: T.text(m.group(1), lang), markup)
     script = re.sub(r'\{\{data:(\w+)\}\}', lambda m: js_value(m.group(1), T.resolve(T.data[m.group(1)], lang, m.group(1))), script)
     script = re.sub(r'\{\{([\w.-]+)\}\}', lambda m: js_str(T.text(m.group(1), lang)), script)
