@@ -37,7 +37,8 @@
  },
  "site": {
   "orchestras": [
-   ["intro", "reviews-found", "orchestras", "conductors"],
+   ["intro", "reviews-found"],
+   ["orchestras", "conductors"],
    ["concerto-repertoire"]
   ],
   "chamber": [
